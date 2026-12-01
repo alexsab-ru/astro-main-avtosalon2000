@@ -8,14 +8,14 @@
   {
     "brand": "Haval",
     "model": "DARGO",
-    "price": 3399000,
+    "price": 3199000,
     "benefit": 300000
   },
   {
     "brand": "Haval",
     "model": "F7",
-    "price": 2749000,
-    "benefit": 250000
+    "price": 2799000,
+    "benefit": 350000
   },
   {
     "brand": "Haval",
@@ -26,13 +26,13 @@
   {
     "brand": "Haval",
     "model": "JOLION",
-    "price": 1849000,
-    "benefit": 250000
+    "price": 1899000,
+    "benefit": 300000
   },
   {
     "brand": "Haval",
     "model": "M6",
-    "price": 1849000,
-    "benefit": 250000
+    "price": 1899000,
+    "benefit": 300000
   }
 ]
