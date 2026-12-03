@@ -1,5 +1,107 @@
 [
   {
+    "brand": "Changan",
+    "model": "CS35 MAX",
+    "price": 2569900,
+    "benefit": 220000
+  },
+  {
+    "brand": "Changan",
+    "model": "CS35PLUS",
+    "price": 2439900,
+    "benefit": 400000
+  },
+  {
+    "brand": "Changan",
+    "model": "CS75 PRO",
+    "price": 2835000,
+    "benefit": 220000
+  },
+  {
+    "brand": "Changan",
+    "model": "CS75PLUS",
+    "price": 2900000,
+    "benefit": 1129900
+  },
+  {
+    "brand": "Changan",
+    "model": "HUNTER PLUS",
+    "price": 3879900,
+    "benefit": 220000
+  },
+  {
+    "brand": "Changan",
+    "model": "UNI-K",
+    "price": 3937611,
+    "benefit": 992289
+  },
+  {
+    "brand": "Changan",
+    "model": "UNI-S",
+    "price": 2689900,
+    "benefit": 490000
+  },
+  {
+    "brand": "Changan",
+    "model": "UNI-T",
+    "price": 2919900,
+    "benefit": 540000
+  },
+  {
+    "brand": "Changan",
+    "model": "UNI-V",
+    "price": 3309900,
+    "benefit": 270000
+  },
+  {
+    "brand": "Changan",
+    "model": "UNI-Z",
+    "price": 3099900,
+    "benefit": 250000
+  },
+  {
+    "brand": "Chery",
+    "model": "Тигго 4 Про (TIGGO 4 PRO)",
+    "price": 1570000,
+    "benefit": 0
+  },
+  {
+    "brand": "Chery",
+    "model": "Тигго 7 Про Макс (TIGGO 7 PRO MAX)",
+    "price": 1720000,
+    "benefit": 0
+  },
+  {
+    "brand": "Datsun",
+    "model": "Он до (on-DO)",
+    "price": 690000,
+    "benefit": 0
+  },
+  {
+    "brand": "Ford",
+    "model": "Куга (Kuga)",
+    "price": 1390000,
+    "benefit": 0
+  },
+  {
+    "brand": "Geely",
+    "model": "Atlas",
+    "price": 1780000,
+    "benefit": 0
+  },
+  {
+    "brand": "Geely",
+    "model": "Coolray",
+    "price": 1590000,
+    "benefit": 0
+  },
+  {
+    "brand": "Geely",
+    "model": "Monjaro",
+    "price": 3100000,
+    "benefit": 0
+  },
+  {
     "brand": "Great Wall",
     "model": "GWM POER",
     "price": 3999000,
@@ -20,19 +122,181 @@
   {
     "brand": "Haval",
     "model": "F7x",
-    "price": 3349000,
+    "price": 1770000,
     "benefit": 250000
   },
   {
     "brand": "Haval",
+    "model": "H3",
+    "price": 2270000,
+    "benefit": 0
+  },
+  {
+    "brand": "Haval",
     "model": "JOLION",
-    "price": 1899000,
+    "price": 1840000,
     "benefit": 300000
   },
   {
     "brand": "Haval",
     "model": "M6",
-    "price": 1899000,
+    "price": 1650000,
     "benefit": 300000
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Крета (Creta)",
+    "price": 1730000,
+    "benefit": 0
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Солярис (Solaris)",
+    "price": 1160000,
+    "benefit": 0
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Тюсан (Tucson)",
+    "price": 2160000,
+    "benefit": 0
+  },
+  {
+    "brand": "Jaguar",
+    "model": "Ф-Пейс (F-Pace)",
+    "price": 4950000,
+    "benefit": 0
+  },
+  {
+    "brand": "Jetour",
+    "model": "T2",
+    "price": 3100000,
+    "benefit": 0
+  },
+  {
+    "brand": "Kia",
+    "model": "Seltos",
+    "price": 2390000,
+    "benefit": 0
+  },
+  {
+    "brand": "Kia",
+    "model": "Sorento",
+    "price": 1610000,
+    "benefit": 0
+  },
+  {
+    "brand": "Kia",
+    "model": "Sportage",
+    "price": 1760000,
+    "benefit": 0
+  },
+  {
+    "brand": "Kia",
+    "model": "Рио (Rio)",
+    "price": 955000,
+    "benefit": 0
+  },
+  {
+    "brand": "Kia",
+    "model": "Соул (Soul)",
+    "price": 1550000,
+    "benefit": 0
+  },
+  {
+    "brand": "Lexus",
+    "model": "NX",
+    "price": 2990000,
+    "benefit": 0
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-5",
+    "price": 1330000,
+    "benefit": 0
+  },
+  {
+    "brand": "Mitsubishi",
+    "model": "Аутлендер (Outlander)",
+    "price": 2150000,
+    "benefit": 0
+  },
+  {
+    "brand": "Nissan",
+    "model": "Джук (Juke)",
+    "price": 1700000,
+    "benefit": 0
+  },
+  {
+    "brand": "Nissan",
+    "model": "Кашкай (Qashqai)",
+    "price": 1100000,
+    "benefit": 0
+  },
+  {
+    "brand": "Omoda",
+    "model": "C5",
+    "price": 1680000,
+    "benefit": 0
+  },
+  {
+    "brand": "Renault",
+    "model": "Каптюр (Kaptur)",
+    "price": 1450000,
+    "benefit": 0
+  },
+  {
+    "brand": "Renault",
+    "model": "Сандеро (Sandero)",
+    "price": 700000,
+    "benefit": 0
+  },
+  {
+    "brand": "Tenet",
+    "model": "T7",
+    "price": 2400000,
+    "benefit": 0
+  },
+  {
+    "brand": "Toyota",
+    "model": "Camry",
+    "price": 2180000,
+    "benefit": 0
+  },
+  {
+    "brand": "Toyota",
+    "model": "Corolla",
+    "price": 1000000,
+    "benefit": 0
+  },
+  {
+    "brand": "Toyota",
+    "model": "RAV4",
+    "price": 1725000,
+    "benefit": 0
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Джетта (Jetta)",
+    "price": 1180000,
+    "benefit": 0
+  },
+  {
+    "brand": "Ваз (Lada)",
+    "model": "Веста (Vesta)",
+    "price": 1090000,
+    "benefit": 0
+  },
+  {
+    "brand": "Ваз (Lada)",
+    "model": "Гранта (Granta)",
+    "price": 600000,
+    "benefit": 0
+  },
+  {
+    "brand": "Ваз (Lada)",
+    "model": "Ларгус (Largus)",
+    "price": 1135000,
+    "benefit": 0
   }
 ]
