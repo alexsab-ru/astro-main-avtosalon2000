@@ -511,7 +511,7 @@
     <model>M6</model>
     <year>2026</year>
     <title>Haval M6 Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A54TA024064/0/full.webp?v=a25ca56cf434</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A54TA024064/0/full.webp?v=e2d14a15377d</image_link>
     <price>2349000 RUB</price>
     <sale_price>2149000 RUB</sale_price>
     <min_price>2149000 RUB</min_price>
@@ -655,7 +655,7 @@
     <model>M6</model>
     <year>2026</year>
     <title>Haval M6 Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A54TA034349/0/full.webp?v=f1d52c8c4d61</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A54TA034349/0/full.webp?v=5d4274d45f8e</image_link>
     <price>2349000 RUB</price>
     <sale_price>2049000 RUB</sale_price>
     <min_price>2049000 RUB</min_price>
@@ -865,37 +865,13 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>EC2EF4A56TA034305</id>
-    <link>https://avtosalon2000.ru/cars/haval-m6-15-amt-143-hp-optimum-20t-at-black-2026/</link>
-    <brand>Haval</brand>
-    <model>M6</model>
-    <year>2026</year>
-    <title>Haval M6 Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A56TA034305/0/full.webp?v=12a08a4d55c8</image_link>
-    <price>2349000 RUB</price>
-    <sale_price>2049000 RUB</sale_price>
-    <min_price>2049000 RUB</min_price>
-    <max_price>2349000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval M6, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EC2EF4A56TA034305</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EC2EF4A57TA032630</id>
     <link>https://avtosalon2000.ru/cars/haval-m6-15-amt-143-hp-optimum-20t-at-black-2026/</link>
     <brand>Haval</brand>
     <model>M6</model>
     <year>2026</year>
     <title>Haval M6 Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA032630/0/full.webp?v=3a3c447f921d</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA032630/0/full.webp?v=cd76a875147d</image_link>
     <price>2349000 RUB</price>
     <sale_price>2049000 RUB</sale_price>
     <min_price>2049000 RUB</min_price>
@@ -919,7 +895,7 @@
     <model>M6</model>
     <year>2026</year>
     <title>Haval M6 Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA032899/0/full.webp?v=c654f49c4dcd</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA032899/0/full.webp?v=53255b077cf1</image_link>
     <price>2349000 RUB</price>
     <sale_price>2049000 RUB</sale_price>
     <min_price>2049000 RUB</min_price>
@@ -1231,7 +1207,7 @@
     <model>M6</model>
     <year>2026</year>
     <title>Haval M6 Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A5XTA034114/0/full.webp?v=73e95b3086c7</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A5XTA034114/0/full.webp?v=07f253125a90</image_link>
     <price>2349000 RUB</price>
     <sale_price>2149000 RUB</sale_price>
     <min_price>2149000 RUB</min_price>
@@ -1255,7 +1231,7 @@
     <model>UNI-S</model>
     <year>2026</year>
     <title>Changan UNI-S Luxe 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE0TA016743/0/full.webp?v=24a66e567f82</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE0TA016743/0/full.webp?v=fcb029aa90ac</image_link>
     <price>3079900 RUB</price>
     <sale_price>2819900 RUB</sale_price>
     <min_price>2819900 RUB</min_price>
@@ -1663,7 +1639,7 @@
     <model>UNI-S</model>
     <year>2025</year>
     <title>Changan UNI-S Tech 2025</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM6S0001553/0/full.webp?v=4d8304cec11f</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM6S0001553/0/full.webp?v=e82c58ca20c5</image_link>
     <price>3179900 RUB</price>
     <sale_price>2689900 RUB</sale_price>
     <min_price>2689900 RUB</min_price>
@@ -1897,10 +1873,10 @@
     <year>2011</year>
     <title>Toyota Corolla Elegance Plus 2011</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/JTNBV58E40J161707/0/full.webp?v=3f4f8b48a0dc</image_link>
-    <price>1000000 RUB</price>
-    <sale_price>1000000 RUB</sale_price>
-    <min_price>1000000 RUB</min_price>
-    <max_price>1000000 RUB</max_price>
+    <price>970000 RUB</price>
+    <sale_price>970000 RUB</sale_price>
+    <min_price>970000 RUB</min_price>
+    <max_price>970000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota Corolla, Elegance Plus, 1.6 AT (124 л.с.), 2011 г.</description>
     <exterior_color>Серый</exterior_color>
@@ -1920,10 +1896,10 @@
     <year>2022</year>
     <title>Geely Coolray Flagship 2022</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LB37622Z7NX412442/0/full.webp?v=0bdba0b6b257</image_link>
-    <price>1780000 RUB</price>
-    <sale_price>1780000 RUB</sale_price>
-    <min_price>1780000 RUB</min_price>
-    <max_price>1780000 RUB</max_price>
+    <price>1720000 RUB</price>
+    <sale_price>1720000 RUB</sale_price>
+    <min_price>1720000 RUB</min_price>
+    <max_price>1720000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Geely Coolray, Flagship, 1.5 AMT (150 л.с.), 2022 г.</description>
     <exterior_color>Красный</exterior_color>
@@ -3093,18 +3069,18 @@
   </item>
   <item>
     <id>SJNFBAF15U8016665</id>
-    <link>https://avtosalon2000.ru/cars/nissan-juke-16-cvt-117-hp-blue-2018-used-1ed801ea781d7f1f/</link>
+    <link>https://avtosalon2000.ru/cars/nissan-juke-16-cvt-117-hp-se-blue-2018-used-1ed801ea781d7f1f/</link>
     <brand>Nissan</brand>
     <model>Juke</model>
     <year>2018</year>
-    <title>Nissan Juke 2018</title>
+    <title>Nissan Juke SE 2018</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SJNFBAF15U8016665/0/full.webp?v=d896e9d4d424</image_link>
     <price>1700000 RUB</price>
     <sale_price>1700000 RUB</sale_price>
     <min_price>1700000 RUB</min_price>
     <max_price>1700000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Nissan Juke, 1.6 CVT (117 л.с.), 2018 г.</description>
+    <description>Автомобиль Nissan Juke, SE, 1.6 CVT (117 л.с.), 2018 г.</description>
     <exterior_color>Голубой</exterior_color>
     <mileage>
       <value>93822</value>
@@ -3258,7 +3234,7 @@
     <model>Passat</model>
     <year>2015</year>
     <title>Volkswagen Passat Highline 2015</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/WVWZZZ3CZGE104018/0/full.webp?v=24c76e13e0d9</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/WVWZZZ3CZGE104018/0/full.webp?v=7396c2c4cc31</image_link>
     <price>1770000 RUB</price>
     <sale_price>1770000 RUB</sale_price>
     <min_price>1770000 RUB</min_price>
@@ -3419,10 +3395,10 @@
     <year>2022</year>
     <title>Ваз (Lada) Niva Travel Classic 2022</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA212300P0829125/0/full.webp?v=9cf5017c75c6</image_link>
-    <price>950000 RUB</price>
-    <sale_price>950000 RUB</sale_price>
-    <min_price>950000 RUB</min_price>
-    <max_price>950000 RUB</max_price>
+    <price>930000 RUB</price>
+    <sale_price>930000 RUB</sale_price>
+    <min_price>930000 RUB</min_price>
+    <max_price>930000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Ваз (Lada) Niva Travel, Classic, 1.7 MT (80 л.с.), 2022 г.</description>
     <exterior_color>Зелёный</exterior_color>
@@ -3501,29 +3477,6 @@
     </mileage>
     <body_style>sedan</body_style>
     <vin>XTA219070J0556251</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XTA219120M0423359</id>
-    <link>https://avtosalon2000.ru/cars/vaz-lada-granta-16-at-98-hp-luxe-white-2021-used-47f137f56374b013/</link>
-    <brand>Ваз (Lada)</brand>
-    <model>Granta</model>
-    <year>2021</year>
-    <title>Ваз (Lada) Granta Luxe 2021</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219120M0423359/0/full.webp?v=2d3f6c5dc609</image_link>
-    <price>799000 RUB</price>
-    <sale_price>799000 RUB</sale_price>
-    <min_price>799000 RUB</min_price>
-    <max_price>799000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Ваз (Lada) Granta, Luxe, 1.6 AT (98 л.с.), 2021 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>70686</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>лифтбек</body_style>
-    <vin>XTA219120M0423359</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -4563,30 +4516,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGEE04A3TA592164</id>
-    <link>https://avtosalon2000.ru/cars/haval-jolion-15t-dct-143-hp-premium-15t-smoky-pearls-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion</model>
-    <year>2026</year>
-    <title>Haval Jolion Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A3TA592164/0/full.webp?v=145d4214c82f</image_link>
-    <price>2699000 RUB</price>
-    <sale_price>2499000 RUB</sale_price>
-    <min_price>2499000 RUB</min_price>
-    <max_price>2699000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, Премиум, 1.5T DCT (143 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGEE04A3TA592164</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGEE04A3TA596912</id>
     <link>https://avtosalon2000.ru/cars/haval-jolion-15t-dct-143-hp-optimum-15t-noble-agate-2026/</link>
     <brand>Haval</brand>
@@ -4667,8 +4596,8 @@
     <title>Haval Jolion Комфорт 2026</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A6TA596306/0/full.webp?v=c336cf6839e2</image_link>
     <price>2099000 RUB</price>
-    <sale_price>1899000 RUB</sale_price>
-    <min_price>1899000 RUB</min_price>
+    <sale_price>1649000 RUB</sale_price>
+    <min_price>1649000 RUB</min_price>
     <max_price>2099000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Haval Jolion, Комфорт, 1.5T MT (143 л.с.), 2026 г.</description>
@@ -4822,30 +4751,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>XZGEF04A0TA312388</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGEF04A0TA320667</id>
-    <link>https://avtosalon2000.ru/cars/haval-f7-15t-dct-150-hp-premium-26my-galactic-black-2026/</link>
-    <brand>Haval</brand>
-    <model>F7</model>
-    <year>2026</year>
-    <title>Haval F7 Премиум 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A0TA320667/1/full.webp?v=d25aa69e81d6</image_link>
-    <price>3199000 RUB</price>
-    <sale_price>2999000 RUB</sale_price>
-    <min_price>2999000 RUB</min_price>
-    <max_price>3199000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval F7, Премиум 26MY, 1.5T DCT (150 л.с.), 2026 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGEF04A0TA320667</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -5074,8 +4979,8 @@
     <title>Haval F7 Оптимум 26MY 2026</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A5TA314315/0/full.webp?v=f0152d33877b</image_link>
     <price>2999000 RUB</price>
-    <sale_price>2799000 RUB</sale_price>
-    <min_price>2799000 RUB</min_price>
+    <sale_price>2399000 RUB</sale_price>
+    <min_price>2399000 RUB</min_price>
     <max_price>2999000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Haval F7, Оптимум 26MY, 1.5T DCT (150 л.с.), 2026 г.</description>
@@ -5386,8 +5291,8 @@
     <title>Haval Jolion Техно+ 2026</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A1TA501641/0/full.webp?v=58c1d1f17d97</image_link>
     <price>2949000 RUB</price>
-    <sale_price>2649000 RUB</sale_price>
-    <min_price>2649000 RUB</min_price>
+    <sale_price>2349000 RUB</sale_price>
+    <min_price>2349000 RUB</min_price>
     <max_price>2949000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Haval Jolion, Техно+, 1.5T 4WD DCT (150 л.с.), 2026 г.</description>
@@ -5546,30 +5451,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGFE04A1TA597576</id>
-    <link>https://avtosalon2000.ru/cars/haval-jolion-15t-4wd-dct-150-hp-premium-15t-galactic-black-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion</model>
-    <year>2026</year>
-    <title>Haval Jolion Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A1TA597576/0/full.webp?v=6ee0ddbb86fa</image_link>
-    <price>2849000 RUB</price>
-    <sale_price>2599000 RUB</sale_price>
-    <min_price>2599000 RUB</min_price>
-    <max_price>2849000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, Премиум, 1.5T 4WD DCT (150 л.с.), 2026 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGFE04A1TA597576</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGFE04A1TA597612</id>
     <link>https://avtosalon2000.ru/cars/haval-jolion-15t-4wd-dct-150-hp-premium-15t-noble-agate-2026/</link>
     <brand>Haval</brand>
@@ -5696,7 +5577,7 @@
     <model>Jolion</model>
     <year>2026</year>
     <title>Haval Jolion Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A2TA505133/0/full.webp?v=932ae35141e7</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A2TA505133/0/full.webp?v=fdfb309c5349</image_link>
     <price>2649000 RUB</price>
     <sale_price>2399000 RUB</sale_price>
     <min_price>2399000 RUB</min_price>
@@ -5710,30 +5591,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>XZGFE04A2TA505133</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGFE04A2TA556311</id>
-    <link>https://avtosalon2000.ru/cars/haval-jolion-15t-4wd-dct-150-hp-optimum-15t-galactic-black-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion</model>
-    <year>2026</year>
-    <title>Haval Jolion Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A2TA556311/0/full.webp?v=8779dd2a0266</image_link>
-    <price>2649000 RUB</price>
-    <sale_price>2449000 RUB</sale_price>
-    <min_price>2449000 RUB</min_price>
-    <max_price>2649000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, Оптимум, 1.5T 4WD DCT (150 л.с.), 2026 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGFE04A2TA556311</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -6265,30 +6122,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGFE04A8TA505346</id>
-    <link>https://avtosalon2000.ru/cars/haval-jolion-15t-4wd-dct-150-hp-optimum-15t-smoky-pearls-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion</model>
-    <year>2026</year>
-    <title>Haval Jolion Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A8TA505346/0/full.webp?v=cd206697b7f3</image_link>
-    <price>2649000 RUB</price>
-    <sale_price>2399000 RUB</sale_price>
-    <min_price>2399000 RUB</min_price>
-    <max_price>2649000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, Оптимум, 1.5T 4WD DCT (150 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGFE04A8TA505346</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGFE04A8TA548844</id>
     <link>https://avtosalon2000.ru/cars/haval-jolion-15t-4wd-dct-150-hp-optimum-15t-galactic-black-2026/</link>
     <brand>Haval</brand>
@@ -6361,30 +6194,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGFE04A9SA527208</id>
-    <link>https://avtosalon2000.ru/cars/haval-jolion-15-4wd-dct-150-hp-premium-15t-galactic-black-2025/</link>
-    <brand>Haval</brand>
-    <model>Jolion</model>
-    <year>2025</year>
-    <title>Haval Jolion Премиум 2025</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A9SA527208/0/full.webp?v=b6ff17521ba7</image_link>
-    <price>2749000 RUB</price>
-    <sale_price>2549000 RUB</sale_price>
-    <min_price>2549000 RUB</min_price>
-    <max_price>2749000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, Премиум, 1.5 4WD DCT (150 л.с.), 2025 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGFE04A9SA527208</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGFE04A9TA500138</id>
     <link>https://avtosalon2000.ru/cars/haval-jolion-15t-4wd-dct-150-hp-optimum-15t-heavenly-topaz-2026/</link>
     <brand>Haval</brand>
@@ -6415,7 +6224,7 @@
     <model>Jolion</model>
     <year>2026</year>
     <title>Haval Jolion Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA502061/0/full.webp?v=0cdc4b226220</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA502061/0/full.webp?v=90d096dcae18</image_link>
     <price>2849000 RUB</price>
     <sale_price>2599000 RUB</sale_price>
     <min_price>2599000 RUB</min_price>
@@ -6648,30 +6457,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGFF06A2TA309705</id>
-    <link>https://avtosalon2000.ru/cars/haval-f7-20t-4wd-dct-200-hp-techno-plus-26my-oceanic-lapis-lazuli-2026/</link>
-    <brand>Haval</brand>
-    <model>F7</model>
-    <year>2026</year>
-    <title>Haval F7 Техно+ 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA309705/0/full.webp?v=0accbaec5c16</image_link>
-    <price>3799000 RUB</price>
-    <sale_price>3599000 RUB</sale_price>
-    <min_price>3599000 RUB</min_price>
-    <max_price>3799000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval F7, Техно+ 26MY, 2.0T 4WD DCT (200 л.с.), 2026 г.</description>
-    <exterior_color>Синий</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGFF06A2TA309705</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGFF06A2TA320297</id>
     <link>https://avtosalon2000.ru/cars/haval-f7-20t-4wd-dct-200-hp-techno-plus-26my-galactic-black-2026/</link>
     <brand>Haval</brand>
@@ -6864,30 +6649,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGFF06A4TA308829</id>
-    <link>https://avtosalon2000.ru/cars/haval-f7-20t-4wd-dct-200-hp-optimum-20t-at-26my-smoky-pearls-2026/</link>
-    <brand>Haval</brand>
-    <model>F7</model>
-    <year>2026</year>
-    <title>Haval F7 Оптимум 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A4TA308829/0/full.webp?v=5b6e9bfc0a1b</image_link>
-    <price>3399000 RUB</price>
-    <sale_price>3199000 RUB</sale_price>
-    <min_price>3199000 RUB</min_price>
-    <max_price>3399000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval F7, Оптимум 26MY, 2.0T 4WD DCT (200 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGFF06A4TA308829</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGFF06A5TA309018</id>
     <link>https://avtosalon2000.ru/cars/haval-f7-20t-4wd-dct-200-hp-optimum-20t-at-26my-galactic-black-2026/</link>
     <brand>Haval</brand>
@@ -6908,30 +6669,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>XZGFF06A5TA309018</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGFF06A5TA309889</id>
-    <link>https://avtosalon2000.ru/cars/haval-f7-20t-4wd-dct-200-hp-optimum-20t-at-26my-noble-agate-2026/</link>
-    <brand>Haval</brand>
-    <model>F7</model>
-    <year>2026</year>
-    <title>Haval F7 Оптимум 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A5TA309889/0/full.webp?v=793d80c40666</image_link>
-    <price>3399000 RUB</price>
-    <sale_price>3199000 RUB</sale_price>
-    <min_price>3199000 RUB</min_price>
-    <max_price>3399000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval F7, Оптимум 26MY, 2.0T 4WD DCT (200 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGFF06A5TA309889</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -6968,8 +6705,8 @@
     <title>Haval F7 Техно+ 26MY 2026</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A5TA321038/0/full.webp?v=3875c4e6beae</image_link>
     <price>3799000 RUB</price>
-    <sale_price>3449000 RUB</sale_price>
-    <min_price>3449000 RUB</min_price>
+    <sale_price>2999000 RUB</sale_price>
+    <min_price>2999000 RUB</min_price>
     <max_price>3799000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Haval F7, Техно+ 26MY, 2.0T 4WD DCT (200 л.с.), 2026 г.</description>
@@ -7848,6 +7585,29 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>Z94G2813DKR185753</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Z94K241CAKR117641</id>
+    <link>https://avtosalon2000.ru/cars/hyundai-solaris-16-mt-123-hp-super-series-white-2018-used-f8a897684d332a71/</link>
+    <brand>Hyundai</brand>
+    <model>Solaris</model>
+    <year>2018</year>
+    <title>Hyundai Solaris Super Series 2018</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241CAKR117641/0/full.webp?v=58ae5c84da45</image_link>
+    <price>1390000 RUB</price>
+    <sale_price>1390000 RUB</sale_price>
+    <min_price>1390000 RUB</min_price>
+    <max_price>1390000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Hyundai Solaris, Super Series, 1.6 MT (123 л.с.), 2018 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>96565</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>Z94K241CAKR117641</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
