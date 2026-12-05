@@ -1351,7 +1351,7 @@
     <model>UNI-S</model>
     <year>2026</year>
     <title>Changan UNI-S Техно 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE2TA018185/0/full.webp?v=cd9f5c6c3acf</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE2TA018185/0/full.webp?v=edb2fa0d83f4</image_link>
     <price>3249900 RUB</price>
     <sale_price>2989900 RUB</sale_price>
     <min_price>2989900 RUB</min_price>
@@ -1687,7 +1687,7 @@
     <model>UNI-S</model>
     <year>2026</year>
     <title>Changan UNI-S Tech 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM8S0008634/0/full.webp?v=e1a4798add2d</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM8S0008634/0/full.webp?v=9eaf7b4989e4</image_link>
     <price>3229900 RUB</price>
     <sale_price>2739900 RUB</sale_price>
     <min_price>2739900 RUB</min_price>
@@ -1872,7 +1872,7 @@
     <model>Corolla</model>
     <year>2011</year>
     <title>Toyota Corolla Elegance Plus 2011</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/JTNBV58E40J161707/0/full.webp?v=af68f49ea2f8</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/JTNBV58E40J161707/0/full.webp?v=3f4f8b48a0dc</image_link>
     <price>970000 RUB</price>
     <sale_price>970000 RUB</sale_price>
     <min_price>970000 RUB</min_price>
@@ -2537,7 +2537,7 @@
     <model>UNI-S</model>
     <year>2026</year>
     <title>Changan UNI-S Техно 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKE8TA234507/0/full.webp?v=7a70dc126339</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKE8TA234507/0/full.webp?v=f9349db01d37</image_link>
     <price>3249900 RUB</price>
     <sale_price>2989900 RUB</sale_price>
     <min_price>2989900 RUB</min_price>
@@ -2752,7 +2752,7 @@
     <model>Tiggo 4 Pro</model>
     <year>2023</year>
     <title>Chery Tiggo 4 Pro Style 2023</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/0/full.webp?v=4aad93920f73</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/0/full.webp?v=f795d96034e3</image_link>
     <price>1570000 RUB</price>
     <sale_price>1570000 RUB</sale_price>
     <min_price>1570000 RUB</min_price>
@@ -3051,7 +3051,7 @@
     <model>Qashqai</model>
     <year>2012</year>
     <title>Nissan Qashqai 360 2012</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SJNFAAJ10U2485162/0/full.webp?v=4763f31a1741</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SJNFAAJ10U2485162/0/full.webp?v=edcc169d2742</image_link>
     <price>1100000 RUB</price>
     <sale_price>1100000 RUB</sale_price>
     <min_price>1100000 RUB</min_price>
@@ -4005,29 +4005,6 @@
     </mileage>
     <body_style>sedan</body_style>
     <vin>XW8ZZZ61ZCG050819</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XW8ZZZ61ZEG071594</id>
-    <link>https://avtosalon2000.ru/cars/volkswagen-polo-16-mpi-mt-105-hp-style-brown-2014-used-def0eeb52cac168c/</link>
-    <brand>Volkswagen</brand>
-    <model>Polo</model>
-    <year>2014</year>
-    <title>Volkswagen Polo Style 2014</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ61ZEG071594/0/full.webp?v=a373a7eeabaf</image_link>
-    <price>990000 RUB</price>
-    <sale_price>990000 RUB</sale_price>
-    <min_price>990000 RUB</min_price>
-    <max_price>990000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Volkswagen Polo, Style, 1.6 MPI MT (105 л.с.), 2014 г.</description>
-    <exterior_color>Коричневый</exterior_color>
-    <mileage>
-      <value>139439</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>XW8ZZZ61ZEG071594</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
