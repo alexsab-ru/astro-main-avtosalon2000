@@ -26,8 +26,8 @@
   {
     "brand": "Changan",
     "model": "HUNTER PLUS",
-    "price": 3879900,
-    "benefit": 270000
+    "price": 3098911,
+    "benefit": 1000989
   },
   {
     "brand": "Changan",
@@ -60,12 +60,6 @@
     "benefit": 250000
   },
   {
-    "brand": "Great Wall",
-    "model": "GWM POER",
-    "price": 4199000,
-    "benefit": 0
-  },
-  {
     "brand": "Haval",
     "model": "DARGO",
     "price": 3199000,
@@ -75,7 +69,7 @@
     "brand": "Haval",
     "model": "F7",
     "price": 2399000,
-    "benefit": 800000
+    "benefit": 600000
   },
   {
     "brand": "Haval",
