@@ -511,7 +511,7 @@
     <model>M6</model>
     <year>2026</year>
     <title>Haval M6 Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A54TA024064/0/full.webp?v=a25ca56cf434</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A54TA024064/0/full.webp?v=e2d14a15377d</image_link>
     <price>2349000 RUB</price>
     <sale_price>2149000 RUB</sale_price>
     <min_price>2149000 RUB</min_price>
@@ -2930,29 +2930,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>RUMGJ5238GV023019</id>
-    <link>https://avtosalon2000.ru/cars/mazda-6-25-at-192-hp-supreme-plus-grey-2016-used-d928ec117f2f1a43/</link>
-    <brand>Mazda</brand>
-    <model>6</model>
-    <year>2016</year>
-    <title>Mazda 6 Supreme+ 2016</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/RUMGJ5238GV023019/0/full.webp?v=5d81bd43300f</image_link>
-    <price>1870000 RUB</price>
-    <sale_price>1870000 RUB</sale_price>
-    <min_price>1870000 RUB</min_price>
-    <max_price>1870000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Mazda 6, Supreme+, 2.5 AT (192 л.с.), 2016 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>82525</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>RUMGJ5238GV023019</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>RUMKE1978EV020348</id>
     <link>https://avtosalon2000.ru/cars/mazda-cx-5-20-at-150-hp-drive-pearlescent-white-2013-used-b7a5f392c2bb10d9/</link>
     <brand>Mazda</brand>
@@ -3853,7 +3830,7 @@
     <model>Rapid</model>
     <year>2018</year>
     <title>Skoda Rapid Hockey Edition Ambition 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AG2NH4KK111866/0/full.webp?v=d6512855ab7d</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AG2NH4KK111866/0/full.webp?v=31848ae522c4</image_link>
     <price>1390000 RUB</price>
     <sale_price>1390000 RUB</sale_price>
     <min_price>1390000 RUB</min_price>
@@ -4061,10 +4038,10 @@
     <year>2018</year>
     <title>Kia Stinger Prestige 2018</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEE251ADJ0000518/0/full.webp?v=cd33ca8f9bc2</image_link>
-    <price>2299000 RUB</price>
-    <sale_price>2299000 RUB</sale_price>
-    <min_price>2299000 RUB</min_price>
-    <max_price>2299000 RUB</max_price>
+    <price>2249000 RUB</price>
+    <sale_price>2249000 RUB</sale_price>
+    <min_price>2249000 RUB</min_price>
+    <max_price>2249000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Kia Stinger, Prestige, 2.0 4WD AT (197 л.с.), 2018 г.</description>
     <exterior_color>Белый</exterior_color>
@@ -4220,7 +4197,7 @@
     <model>Soul</model>
     <year>2020</year>
     <title>Kia Soul 2020</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEJ381EBM0005437/0/full.webp?v=3b50971807c2</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEJ381EBM0005437/0/full.webp?v=60cd4147caed</image_link>
     <price>1550000 RUB</price>
     <sale_price>1550000 RUB</sale_price>
     <min_price>1550000 RUB</min_price>
@@ -4289,7 +4266,7 @@
     <model>Sorento Prime</model>
     <year>2018</year>
     <title>Kia Sorento Prime Luxe 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEPH813DK0003818/0/full.webp?v=44a41c143e56</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEPH813DK0003818/0/full.webp?v=80af5c61e945</image_link>
     <price>2410000 RUB</price>
     <sale_price>2410000 RUB</sale_price>
     <min_price>2410000 RUB</min_price>
@@ -4450,7 +4427,7 @@
     <model>Jolion</model>
     <year>2024</year>
     <title>Haval Jolion Comfort 2024</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XZGEE04A1RA505306/0/full.webp?v=4d18f61febef</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XZGEE04A1RA505306/0/full.webp?v=f7f4aa09cb20</image_link>
     <price>1850000 RUB</price>
     <sale_price>1850000 RUB</sale_price>
     <min_price>1850000 RUB</min_price>
@@ -5046,7 +5023,7 @@
     <model>F7</model>
     <year>2026</year>
     <title>Haval F7 Оптимум 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A6TA318339/0/full.webp?v=be2bca6de4f6</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A6TA318339/0/full.webp?v=c252c5d8e54a</image_link>
     <price>2999000 RUB</price>
     <sale_price>2799000 RUB</sale_price>
     <min_price>2799000 RUB</min_price>
@@ -5526,7 +5503,7 @@
     <model>Jolion</model>
     <year>2026</year>
     <title>Haval Jolion Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A2TA504659/0/full.webp?v=7ab80faf28d3</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A2TA504659/0/full.webp?v=96b12da424d7</image_link>
     <price>2649000 RUB</price>
     <sale_price>2399000 RUB</sale_price>
     <min_price>2399000 RUB</min_price>
@@ -7012,7 +6989,7 @@
     <model>Coolray</model>
     <year>2023</year>
     <title>Geely Coolray Flagship Sport 2023</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Y4K8622Z4PB910079/0/full.webp?v=a04696e6de2f</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Y4K8622Z4PB910079/0/full.webp?v=e50d161d621e</image_link>
     <price>1790000 RUB</price>
     <sale_price>1790000 RUB</sale_price>
     <min_price>1790000 RUB</min_price>
@@ -7357,7 +7334,7 @@
     <model>Rio X-Line</model>
     <year>2019</year>
     <title>Kia Rio X-Line Luxe 2019</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94C251BBLR067784/0/full.webp?v=49b23008fec3</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94C251BBLR067784/0/full.webp?v=6fcfc0f7ad1d</image_link>
     <price>1560000 RUB</price>
     <sale_price>1560000 RUB</sale_price>
     <min_price>1560000 RUB</min_price>
