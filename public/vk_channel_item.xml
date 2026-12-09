@@ -6413,7 +6413,7 @@
     <model>F7x</model>
     <year>2026</year>
     <title>Haval F7x Техно+ 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA604822/0/full.webp?v=f26f65d887fa</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA604822/0/full.webp?v=5d39c85dbfa0</image_link>
     <price>3799000 RUB</price>
     <sale_price>3549000 RUB</sale_price>
     <min_price>3549000 RUB</min_price>
@@ -6845,7 +6845,7 @@
     <model>F7</model>
     <year>2026</year>
     <title>Haval F7 Техно+ 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA309466/0/full.webp?v=eeffef6423b0</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA309466/0/full.webp?v=2cdb530625f0</image_link>
     <price>3799000 RUB</price>
     <sale_price>3599000 RUB</sale_price>
     <min_price>3599000 RUB</min_price>
@@ -6893,7 +6893,7 @@
     <model>F7</model>
     <year>2026</year>
     <title>Haval F7 Премиум 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA314215/0/full.webp?v=658278c52999</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA314215/0/full.webp?v=6dedf4062812</image_link>
     <price>3599000 RUB</price>
     <sale_price>3399000 RUB</sale_price>
     <min_price>3399000 RUB</min_price>
@@ -7035,7 +7035,7 @@
     <model>Kuga</model>
     <year>2016</year>
     <title>Ford Kuga Titanium 2016</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6FAXXESMAGG44155/0/full.webp?v=e81758e8bfb8</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6FAXXESMAGG44155/0/full.webp?v=b1dcf5558d07</image_link>
     <price>1390000 RUB</price>
     <sale_price>1390000 RUB</sale_price>
     <min_price>1390000 RUB</min_price>
@@ -7127,7 +7127,7 @@
     <model>X-Trail</model>
     <year>2017</year>
     <title>Nissan X-Trail SE 2017</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTAAT32ES044264/0/full.webp?v=62054d60c646</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTAAT32ES044264/0/full.webp?v=271aaacaa0dd</image_link>
     <price>1570000 RUB</price>
     <sale_price>1570000 RUB</sale_price>
     <min_price>1570000 RUB</min_price>
@@ -7416,29 +7416,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>Z94G2813DKR185753</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>Z94K241CAKR117641</id>
-    <link>https://avtosalon2000.ru/cars/hyundai-solaris-16-mt-123-hp-super-series-white-2018-used-f8a897684d332a71/</link>
-    <brand>Hyundai</brand>
-    <model>Solaris</model>
-    <year>2018</year>
-    <title>Hyundai Solaris Super Series 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241CAKR117641/0/full.webp?v=58ae5c84da45</image_link>
-    <price>1390000 RUB</price>
-    <sale_price>1390000 RUB</sale_price>
-    <min_price>1390000 RUB</min_price>
-    <max_price>1390000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Hyundai Solaris, Super Series, 1.6 MT (123 л.с.), 2018 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>96565</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>Z94K241CAKR117641</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
