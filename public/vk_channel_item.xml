@@ -2537,7 +2537,7 @@
     <model>CS75 Pro</model>
     <year>2026</year>
     <title>Changan CS75 Pro Техно 5 мест 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2EXTA705330/0/full.webp?v=37c7582f5746</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2EXTA705330/0/full.webp?v=2d7caa01cc6e</image_link>
     <price>3055000 RUB</price>
     <sale_price>2835000 RUB</sale_price>
     <min_price>2835000 RUB</min_price>
@@ -2980,29 +2980,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>RUMGJ5238GV022931</id>
-    <link>https://avtosalon2000.ru/cars/mazda-6-25-at-192-hp-supreme-plus-red-2016-used-f7323dd10f63fef7/</link>
-    <brand>Mazda</brand>
-    <model>6</model>
-    <year>2016</year>
-    <title>Mazda 6 Supreme+ 2016</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/RUMGJ5238GV022931/0/full.webp?v=1e2ddf114e32</image_link>
-    <price>2130000 RUB</price>
-    <sale_price>2130000 RUB</sale_price>
-    <min_price>2130000 RUB</min_price>
-    <max_price>2130000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Mazda 6, Supreme+, 2.5 AT (192 л.с.), 2016 г.</description>
-    <exterior_color>Красный</exterior_color>
-    <mileage>
-      <value>30313</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>RUMGJ5238GV022931</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>RUMKE1978EV020348</id>
     <link>https://avtosalon2000.ru/cars/mazda-cx-5-20-at-150-hp-drive-pearlescent-white-2013-used-b7a5f392c2bb10d9/</link>
     <brand>Mazda</brand>
@@ -3101,11 +3078,11 @@
     <model>Qashqai</model>
     <year>2012</year>
     <title>Nissan Qashqai 360 2012</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SJNFAAJ10U2485162/0/full.webp?v=edcc169d2742</image_link>
-    <price>1100000 RUB</price>
-    <sale_price>1100000 RUB</sale_price>
-    <min_price>1100000 RUB</min_price>
-    <max_price>1100000 RUB</max_price>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SJNFAAJ10U2485162/0/full.webp?v=4763f31a1741</image_link>
+    <price>1029000 RUB</price>
+    <sale_price>1029000 RUB</sale_price>
+    <min_price>1029000 RUB</min_price>
+    <max_price>1029000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Nissan Qashqai, 360, 1.6 CVT (117 л.с.), 2012 г.</description>
     <exterior_color>Красный</exterior_color>
@@ -3216,11 +3193,11 @@
     <model>Talisman</model>
     <year>2018</year>
     <title>Renault Talisman 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/VF1RFD00961063290/0/full.webp?v=a36a8a2ed1a5</image_link>
-    <price>1620000 RUB</price>
-    <sale_price>1620000 RUB</sale_price>
-    <min_price>1620000 RUB</min_price>
-    <max_price>1620000 RUB</max_price>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/VF1RFD00961063290/0/full.webp?v=304ea7aaccae</image_link>
+    <price>1669000 RUB</price>
+    <sale_price>1669000 RUB</sale_price>
+    <min_price>1669000 RUB</min_price>
+    <max_price>1669000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Renault Talisman, 1.6 D AMT (130 л.с.), 2018 г.</description>
     <exterior_color>Синий</exterior_color>
@@ -3445,10 +3422,10 @@
     <year>2018</year>
     <title>Renault Duster Luxe Privilege 2018</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/X7LHSRDDG60532454/0/full.webp?v=0a1554b6eecd</image_link>
-    <price>1850000 RUB</price>
-    <sale_price>1850000 RUB</sale_price>
-    <min_price>1850000 RUB</min_price>
-    <max_price>1850000 RUB</max_price>
+    <price>1820000 RUB</price>
+    <sale_price>1820000 RUB</sale_price>
+    <min_price>1820000 RUB</min_price>
+    <max_price>1820000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Renault Duster, Luxe Privilege, 1.5 dCi 4WD MT (109 л.с.), 2018 г.</description>
     <exterior_color>Белый</exterior_color>
@@ -3537,10 +3514,10 @@
     <year>2022</year>
     <title>Ваз (Lada) Niva Travel Classic 2022</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA212300P0829125/0/full.webp?v=9cf5017c75c6</image_link>
-    <price>930000 RUB</price>
-    <sale_price>930000 RUB</sale_price>
-    <min_price>930000 RUB</min_price>
-    <max_price>930000 RUB</max_price>
+    <price>899000 RUB</price>
+    <sale_price>899000 RUB</sale_price>
+    <min_price>899000 RUB</min_price>
+    <max_price>899000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Ваз (Lada) Niva Travel, Classic, 1.7 MT (80 л.с.), 2022 г.</description>
     <exterior_color>Зелёный</exterior_color>
@@ -3560,10 +3537,10 @@
     <year>2023</year>
     <title>Ваз (Lada) Niva Travel [BLACK] 2023</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA212300P0845717/0/full.webp?v=e80884d5ae65</image_link>
-    <price>1030000 RUB</price>
-    <sale_price>1030000 RUB</sale_price>
-    <min_price>1030000 RUB</min_price>
-    <max_price>1030000 RUB</max_price>
+    <price>1015000 RUB</price>
+    <sale_price>1015000 RUB</sale_price>
+    <min_price>1015000 RUB</min_price>
+    <max_price>1015000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Ваз (Lada) Niva Travel, [BLACK], 1.7 MT (80 л.с.), 2023 г.</description>
     <exterior_color>Зелёный</exterior_color>
@@ -3835,7 +3812,7 @@
     <model>Lacetti</model>
     <year>2012</year>
     <title>Chevrolet Lacetti Elite 2012</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUUNA486JC0018388/0/full.webp?v=e5aa44a86d7d</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUUNA486JC0018388/0/full.webp?v=9cce9fff75b8</image_link>
     <price>650000 RUB</price>
     <sale_price>650000 RUB</sale_price>
     <min_price>650000 RUB</min_price>
@@ -3926,7 +3903,7 @@
     <model>RAV4</model>
     <year>2018</year>
     <title>Toyota RAV4 Adventure 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW7RDREV60S032582/0/full.webp?v=adea114bf8a4</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW7RDREV60S032582/0/full.webp?v=49da05d8c006</image_link>
     <price>2650000 RUB</price>
     <sale_price>2650000 RUB</sale_price>
     <min_price>2650000 RUB</min_price>
@@ -4362,7 +4339,7 @@
     <model>Soul</model>
     <year>2019</year>
     <title>Kia Soul Prestige+ 2019</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEJ381UBL0006067/0/full.webp?v=33f89d81355e</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEJ381UBL0006067/0/full.webp?v=3925a2e042e6</image_link>
     <price>1960000 RUB</price>
     <sale_price>1960000 RUB</sale_price>
     <min_price>1960000 RUB</min_price>
@@ -4454,7 +4431,7 @@
     <model>Sportage</model>
     <year>2019</year>
     <title>Kia Sportage 2019</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEPH81ACK0004062/0/full.webp?v=1de04bd44c7f</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEPH81ACK0004062/0/full.webp?v=5f17539b5dce</image_link>
     <price>1890000 RUB</price>
     <sale_price>1890000 RUB</sale_price>
     <min_price>1890000 RUB</min_price>
@@ -4546,11 +4523,11 @@
     <model>Sorento</model>
     <year>2020</year>
     <title>Kia Sorento 2020</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWERH81BHM0002795/0/full.webp?v=7bbee77e2796</image_link>
-    <price>3300000 RUB</price>
-    <sale_price>3300000 RUB</sale_price>
-    <min_price>3300000 RUB</min_price>
-    <max_price>3300000 RUB</max_price>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWERH81BHM0002795/0/full.webp?v=13125c629571</image_link>
+    <price>3260000 RUB</price>
+    <sale_price>3260000 RUB</sale_price>
+    <min_price>3260000 RUB</min_price>
+    <max_price>3260000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Kia Sorento, 2.2 SRDi 4WD DCT (199 л.с.), 2020 г.</description>
     <exterior_color>Серый</exterior_color>
@@ -4612,18 +4589,18 @@
   </item>
   <item>
     <id>XZGEE04A1RA505306</id>
-    <link>https://avtosalon2000.ru/cars/haval-jolion-15-amt-143-hp-comfort-noble-agate-2024-used-2d81e2bad4988764/</link>
+    <link>https://avtosalon2000.ru/cars/haval-jolion-15-amt-143-hp-elite-plus-noble-agate-2024-used-2d81e2bad4988764/</link>
     <brand>Haval</brand>
     <model>Jolion</model>
     <year>2024</year>
-    <title>Haval Jolion Comfort 2024</title>
+    <title>Haval Jolion Elite Plus 2024</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XZGEE04A1RA505306/0/full.webp?v=f7f4aa09cb20</image_link>
     <price>1850000 RUB</price>
     <sale_price>1850000 RUB</sale_price>
     <min_price>1850000 RUB</min_price>
     <max_price>1850000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, Comfort, 1.5 AMT (143 л.с.), 2024 г.</description>
+    <description>Автомобиль Haval Jolion, Elite Plus, 1.5 AMT (143 л.с.), 2024 г.</description>
     <exterior_color>Белый</exterior_color>
     <mileage>
       <value>28361</value>
@@ -5285,7 +5262,7 @@
     <model>F7</model>
     <year>2026</year>
     <title>Haval F7 Премиум 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A4TA320803/0/full.webp?v=080945bec28b</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A4TA320803/0/full.webp?v=d915c53a4dc0</image_link>
     <price>3199000 RUB</price>
     <sale_price>2999000 RUB</sale_price>
     <min_price>2999000 RUB</min_price>
@@ -7393,10 +7370,10 @@
     <year>2018</year>
     <title>Ford Kuga Trend Plus 2018</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6FAXXESMAJB16480/0/full.webp?v=b1d68141fbc8</image_link>
-    <price>1700000 RUB</price>
-    <sale_price>1700000 RUB</sale_price>
-    <min_price>1700000 RUB</min_price>
-    <max_price>1700000 RUB</max_price>
+    <price>1680000 RUB</price>
+    <sale_price>1680000 RUB</sale_price>
+    <min_price>1680000 RUB</min_price>
+    <max_price>1680000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Ford Kuga, Trend Plus, 1.5 EcoBoost 4WD AT (150 л.с.), 2018 г.</description>
     <exterior_color>Белый</exterior_color>
