@@ -1687,7 +1687,7 @@
     <model>UNI-S</model>
     <year>2025</year>
     <title>Changan UNI-S Tech 2025</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM6S0001553/0/full.webp?v=4d8304cec11f</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM6S0001553/0/full.webp?v=e82c58ca20c5</image_link>
     <price>3179900 RUB</price>
     <sale_price>2689900 RUB</sale_price>
     <min_price>2689900 RUB</min_price>
@@ -1711,7 +1711,7 @@
     <model>UNI-S</model>
     <year>2026</year>
     <title>Changan UNI-S Tech 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM7S0001383/0/full.webp?v=36dcb2d3eaf7</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM7S0001383/0/full.webp?v=02d16c076910</image_link>
     <price>3229900 RUB</price>
     <sale_price>2739900 RUB</sale_price>
     <min_price>2739900 RUB</min_price>
@@ -1983,6 +1983,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>LGWDCF192TJ712928</id>
+    <link>https://avtosalon2000.ru/cars/great-wall-poer-20-td-4wd-mt-163-hp-comfort-gray-2026/</link>
+    <brand>Great Wall</brand>
+    <model>Poer</model>
+    <year>2026</year>
+    <title>Great Wall Poer Комфорт 2026</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LGWDCF192TJ712928/0/full.webp?v=6097a70f0c29</image_link>
+    <price>3449000 RUB</price>
+    <sale_price>3449000 RUB</sale_price>
+    <min_price>3449000 RUB</min_price>
+    <max_price>3449000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Great Wall Poer, Комфорт, 2.0 TD 4WD MT (163 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>пикап</body_style>
+    <vin>LGWDCF192TJ712928</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LGWEF4A55PF724397</id>
     <link>https://avtosalon2000.ru/cars/haval-m6-15-amt-143-hp-optimum-20t-at-black-2023-used-8e4c5b2d87b295c2/</link>
     <brand>Haval</brand>
@@ -2226,7 +2250,7 @@
     <model>CS75 Plus</model>
     <year>2024</year>
     <title>Changan CS75 Plus Tech 2024</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A5RD008295/0/full.webp?v=9cf627cbbd51</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A5RD008295/0/full.webp?v=fc939cf3b961</image_link>
     <price>4029900 RUB</price>
     <sale_price>2900000 RUB</sale_price>
     <min_price>2900000 RUB</min_price>
@@ -2298,7 +2322,7 @@
     <model>UNI-S</model>
     <year>2024</year>
     <title>Changan UNI-S Luxe 2024</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LS4ASE2E0RA276479/0/full.webp?v=f3439bcaf1d8</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LS4ASE2E0RA276479/0/full.webp?v=6a2721b4986b</image_link>
     <price>2250000 RUB</price>
     <sale_price>2250000 RUB</sale_price>
     <min_price>2250000 RUB</min_price>
@@ -2513,7 +2537,7 @@
     <model>CS75 Pro</model>
     <year>2026</year>
     <title>Changan CS75 Pro Техно 5 мест 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2EXTA705330/0/full.webp?v=2d7caa01cc6e</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2EXTA705330/0/full.webp?v=37c7582f5746</image_link>
     <price>3055000 RUB</price>
     <sale_price>2835000 RUB</sale_price>
     <min_price>2835000 RUB</min_price>
@@ -2910,29 +2934,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LVVDD21B3PD215981</id>
-    <link>https://avtosalon2000.ru/cars/chery-tiggo-7-pro-max-16-4wd-amt-150-hp-ultimate-white-2023-used-78ff71cfd896b764/</link>
-    <brand>Chery</brand>
-    <model>Tiggo 7 Pro Max</model>
-    <year>2023</year>
-    <title>Chery Tiggo 7 Pro Max Ultimate 2023</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDD21B3PD215981/0/full.webp?v=7af0e56864da</image_link>
-    <price>1720000 RUB</price>
-    <sale_price>1720000 RUB</sale_price>
-    <min_price>1720000 RUB</min_price>
-    <max_price>1720000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Chery Tiggo 7 Pro Max, Ultimate, 1.6 4WD AMT (150 л.с.), 2023 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>92900</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LVVDD21B3PD215981</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LVVDD21B5RD045545</id>
     <link>https://avtosalon2000.ru/cars/omoda-c5-16-tgdi-4wd-dct-150-hp-blue-2024-used-90dd57724de3f210/</link>
     <brand>Omoda</brand>
@@ -3077,7 +3078,7 @@
     <model>F-Pace</model>
     <year>2021</year>
     <title>Jaguar F-Pace SE 2021</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SADCA2BX1MA687770/0/full.webp?v=5901d9ee4db3</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SADCA2BX1MA687770/0/full.webp?v=a108f296b623</image_link>
     <price>4850000 RUB</price>
     <sale_price>4850000 RUB</sale_price>
     <min_price>4850000 RUB</min_price>
@@ -3100,7 +3101,7 @@
     <model>Qashqai</model>
     <year>2012</year>
     <title>Nissan Qashqai 360 2012</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SJNFAAJ10U2485162/0/full.webp?v=4763f31a1741</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SJNFAAJ10U2485162/0/full.webp?v=edcc169d2742</image_link>
     <price>1100000 RUB</price>
     <sale_price>1100000 RUB</sale_price>
     <min_price>1100000 RUB</min_price>
@@ -3192,7 +3193,7 @@
     <model>Fluence</model>
     <year>2012</year>
     <title>Renault Fluence 2012</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/VF1LZBR0546945659/0/full.webp?v=4dbd30139301</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/VF1LZBR0546945659/0/full.webp?v=d638fa8a7579</image_link>
     <price>690000 RUB</price>
     <sale_price>690000 RUB</sale_price>
     <min_price>690000 RUB</min_price>
@@ -3215,7 +3216,7 @@
     <model>Talisman</model>
     <year>2018</year>
     <title>Renault Talisman 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/VF1RFD00961063290/0/full.webp?v=304ea7aaccae</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/VF1RFD00961063290/0/full.webp?v=a36a8a2ed1a5</image_link>
     <price>1620000 RUB</price>
     <sale_price>1620000 RUB</sale_price>
     <min_price>1620000 RUB</min_price>
@@ -3421,7 +3422,7 @@
     <model>Sandero</model>
     <year>2011</year>
     <title>Renault Sandero 2011</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/X7LBSRB1HBH379713/0/full.webp?v=2304f08ccdf4</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/X7LBSRB1HBH379713/0/full.webp?v=f63a032755f6</image_link>
     <price>700000 RUB</price>
     <sale_price>700000 RUB</sale_price>
     <min_price>700000 RUB</min_price>
@@ -3503,6 +3504,29 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>X7LHSREE467826111</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>X7LHSRHGN57791756</id>
+    <link>https://avtosalon2000.ru/cars/renault-duster-20-4wd-mt-143-hp-privilege-green-2017-used-85ff1e3af78b5a44/</link>
+    <brand>Renault</brand>
+    <model>Duster</model>
+    <year>2017</year>
+    <title>Renault Duster Privilege 2017</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/X7LHSRHGN57791756/0/full.webp?v=103167507cb3</image_link>
+    <price>1550000 RUB</price>
+    <sale_price>1550000 RUB</sale_price>
+    <min_price>1550000 RUB</min_price>
+    <max_price>1550000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Renault Duster, Privilege, 2.0 4WD MT (143 л.с.), 2017 г.</description>
+    <exterior_color>Зелёный</exterior_color>
+    <mileage>
+      <value>162000</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>X7LHSRHGN57791756</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -3690,6 +3714,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XTAGFK210P0685750</id>
+    <link>https://avtosalon2000.ru/cars/vaz-lada-vesta-16-mt-90-hp-silver-2023-used-613d09e3f3432997/</link>
+    <brand>Ваз (Lada)</brand>
+    <model>Vesta</model>
+    <year>2023</year>
+    <title>Ваз (Lada) Vesta 2023</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTAGFK210P0685750/0/full.webp?v=8f8b05a9e2b3</image_link>
+    <price>1290000 RUB</price>
+    <sale_price>1290000 RUB</sale_price>
+    <min_price>1290000 RUB</min_price>
+    <max_price>1290000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Ваз (Lada) Vesta, 1.6 MT (90 л.с.), 2023 г.</description>
+    <exterior_color>Серебряный</exterior_color>
+    <mileage>
+      <value>71027</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>XTAGFK210P0685750</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XTAGFK440MY538253</id>
     <link>https://avtosalon2000.ru/cars/vaz-lada-vesta-cross-16-cvt-113-hp-black-white-2021-used-6e08cb07c7baf3b4/</link>
     <brand>Ваз (Lada)</brand>
@@ -3788,7 +3835,7 @@
     <model>Lacetti</model>
     <year>2012</year>
     <title>Chevrolet Lacetti Elite 2012</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUUNA486JC0018388/0/full.webp?v=9cce9fff75b8</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUUNA486JC0018388/0/full.webp?v=e5aa44a86d7d</image_link>
     <price>650000 RUB</price>
     <sale_price>650000 RUB</sale_price>
     <min_price>650000 RUB</min_price>
@@ -3879,7 +3926,7 @@
     <model>RAV4</model>
     <year>2018</year>
     <title>Toyota RAV4 Adventure 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW7RDREV60S032582/0/full.webp?v=49da05d8c006</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW7RDREV60S032582/0/full.webp?v=adea114bf8a4</image_link>
     <price>2650000 RUB</price>
     <sale_price>2650000 RUB</sale_price>
     <min_price>2650000 RUB</min_price>
@@ -4315,7 +4362,7 @@
     <model>Soul</model>
     <year>2019</year>
     <title>Kia Soul Prestige+ 2019</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEJ381UBL0006067/0/full.webp?v=3925a2e042e6</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEJ381UBL0006067/0/full.webp?v=33f89d81355e</image_link>
     <price>1960000 RUB</price>
     <sale_price>1960000 RUB</sale_price>
     <min_price>1960000 RUB</min_price>
@@ -4407,7 +4454,7 @@
     <model>Sportage</model>
     <year>2019</year>
     <title>Kia Sportage 2019</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEPH81ACK0004062/0/full.webp?v=5f17539b5dce</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEPH81ACK0004062/0/full.webp?v=1de04bd44c7f</image_link>
     <price>1890000 RUB</price>
     <sale_price>1890000 RUB</sale_price>
     <min_price>1890000 RUB</min_price>
@@ -4499,7 +4546,7 @@
     <model>Sorento</model>
     <year>2020</year>
     <title>Kia Sorento 2020</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWERH81BHM0002795/0/full.webp?v=13125c629571</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWERH81BHM0002795/0/full.webp?v=7bbee77e2796</image_link>
     <price>3300000 RUB</price>
     <sale_price>3300000 RUB</sale_price>
     <min_price>3300000 RUB</min_price>
@@ -5238,7 +5285,7 @@
     <model>F7</model>
     <year>2026</year>
     <title>Haval F7 Премиум 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A4TA320803/0/full.webp?v=d915c53a4dc0</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A4TA320803/0/full.webp?v=080945bec28b</image_link>
     <price>3199000 RUB</price>
     <sale_price>2999000 RUB</sale_price>
     <min_price>2999000 RUB</min_price>
@@ -6534,10 +6581,10 @@
     <year>2022</year>
     <title>Haval F7x 2022</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XZGFF04A7NA617684/0/full.webp?v=a38cb9ee83c7</image_link>
-    <price>1770000 RUB</price>
-    <sale_price>1770000 RUB</sale_price>
-    <min_price>1770000 RUB</min_price>
-    <max_price>1770000 RUB</max_price>
+    <price>1740000 RUB</price>
+    <sale_price>1740000 RUB</sale_price>
+    <min_price>1740000 RUB</min_price>
+    <max_price>1740000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Haval F7x, 1.5 4WD AMT (150 л.с.), 2022 г.</description>
     <exterior_color>Чёрный</exterior_color>
@@ -7657,29 +7704,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>Z94C251BBLR067784</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>Z94CB41AAGR357704</id>
-    <link>https://avtosalon2000.ru/cars/kia-rio-14-mt-107-hp-comfort-audio-black-2015-used-0ec94a644de3df47/</link>
-    <brand>Kia</brand>
-    <model>Rio</model>
-    <year>2015</year>
-    <title>Kia Rio Comfort Аудио 2015</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41AAGR357704/0/full.webp?v=8d8324c6589f</image_link>
-    <price>920000 RUB</price>
-    <sale_price>920000 RUB</sale_price>
-    <min_price>920000 RUB</min_price>
-    <max_price>920000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Kia Rio, Comfort Аудио, 1.4 MT (107 л.с.), 2015 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>130389</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>Z94CB41AAGR357704</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>

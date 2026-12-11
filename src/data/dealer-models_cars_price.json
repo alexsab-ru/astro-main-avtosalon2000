@@ -60,6 +60,12 @@
     "benefit": 250000
   },
   {
+    "brand": "Great Wall",
+    "model": "GWM POER",
+    "price": 3449000,
+    "benefit": 0
+  },
+  {
     "brand": "Haval",
     "model": "DARGO",
     "price": 3199000,
