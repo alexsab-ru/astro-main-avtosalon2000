@@ -1513,30 +1513,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>ED3STHFM2S0009715</id>
-    <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-star-grey-2026/</link>
-    <brand>Changan</brand>
-    <model>UNI-S</model>
-    <year>2026</year>
-    <title>Changan UNI-S Tech 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM2S0009715/0/full.webp?v=215e31af74d4</image_link>
-    <price>3229900 RUB</price>
-    <sale_price>2739900 RUB</sale_price>
-    <min_price>2739900 RUB</min_price>
-    <max_price>3229900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Changan UNI-S, Tech, 1.5T DCT (181 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>ED3STHFM2S0009715</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>ED3STHFM4T0010494</id>
     <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-star-grey-2026/</link>
     <brand>Changan</brand>
@@ -1933,29 +1909,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LGWEF4A5XPF706414</id>
-    <link>https://avtosalon2000.ru/cars/haval-m6-15-amt-143-hp-optimum-20t-at-black-2023-used-555584e7d8a059ad/</link>
-    <brand>Haval</brand>
-    <model>M6</model>
-    <year>2023</year>
-    <title>Haval M6 Оптимум 2023</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LGWEF4A5XPF706414/0/full.webp?v=362ae3684898</image_link>
-    <price>1650000 RUB</price>
-    <sale_price>1650000 RUB</sale_price>
-    <min_price>1650000 RUB</min_price>
-    <max_price>1650000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval M6, Оптимум, 1.5 AMT (143 л.с.), 2023 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>41576</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWEF4A5XPF706414</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LJ11PAB51RC020554</id>
     <link>https://avtosalon2000.ru/cars/jac-t9-20-4wd-at-224-hp-gray-2024-used-9b11b7953531193f/</link>
     <brand>Jac</brand>
@@ -2314,30 +2267,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LS4ASE2E3TL212982</id>
-    <link>https://avtosalon2000.ru/cars/changan-uni-z-15t-dct-147-hp-techno-black-2026/</link>
-    <brand>Changan</brand>
-    <model>UNI-Z</model>
-    <year>2026</year>
-    <title>Changan UNI-Z Техно 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E3TL212982/0/full.webp?v=35f7d69f9a7d</image_link>
-    <price>3349900 RUB</price>
-    <sale_price>3099900 RUB</sale_price>
-    <min_price>3099900 RUB</min_price>
-    <max_price>3349900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Changan UNI-Z, Техно, 1.5T DCT (147 л.с.), 2026 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LS4ASE2E3TL212982</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LS4ASE2E3TL223206</id>
     <link>https://avtosalon2000.ru/cars/changan-uni-z-15t-dct-147-hp-techno-grey-2026/</link>
     <brand>Changan</brand>
@@ -2482,30 +2411,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LS5A3DKE8TA234507</id>
-    <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-4wd-dct-147-hp-techno-zolotoy-2026/</link>
-    <brand>Changan</brand>
-    <model>UNI-S</model>
-    <year>2026</year>
-    <title>Changan UNI-S Техно 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKE8TA234507/0/full.webp?v=5da2fe574978</image_link>
-    <price>3249900 RUB</price>
-    <sale_price>2989900 RUB</sale_price>
-    <min_price>2989900 RUB</min_price>
-    <max_price>3249900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Changan UNI-S, Техно, 1.5T 4WD DCT (147 л.с.), 2026 г.</description>
-    <exterior_color>Золотой</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LS5A3DKE8TA234507</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LS5A3DKE9TA213424</id>
     <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-4wd-dct-147-hp-techno-pearl-white-2026/</link>
     <brand>Changan</brand>
@@ -2550,30 +2455,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LS5A3DKEXSA700162</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LS5A3DKEXTA234668</id>
-    <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-4wd-dct-147-hp-techno-star-grey-2026/</link>
-    <brand>Changan</brand>
-    <model>UNI-S</model>
-    <year>2026</year>
-    <title>Changan UNI-S Техно 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKEXTA234668/0/full.webp?v=bf6193f89243</image_link>
-    <price>3249900 RUB</price>
-    <sale_price>2989900 RUB</sale_price>
-    <min_price>2989900 RUB</min_price>
-    <max_price>3249900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Changan UNI-S, Техно, 1.5T 4WD DCT (147 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LS5A3DKEXTA234668</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -2814,6 +2695,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>LVVDC21B2PD307635</id>
+    <link>https://avtosalon2000.ru/cars/chery-arrizo-8-16-tgdi-dct-186-hp-ultimate-white-2023-used-f293bffebcc87ec8/</link>
+    <brand>Chery</brand>
+    <model>Arrizo 8</model>
+    <year>2023</year>
+    <title>Chery Arrizo 8 Ultimate 2023</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDC21B2PD307635/0/full.webp?v=0c170b37a708</image_link>
+    <price>1900000 RUB</price>
+    <sale_price>1900000 RUB</sale_price>
+    <min_price>1900000 RUB</min_price>
+    <max_price>1900000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Chery Arrizo 8, Ultimate, 1.6 TGDI DCT (186 л.с.), 2023 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>33014</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>LVVDC21B2PD307635</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LVVDD21B0PD225058</id>
     <link>https://avtosalon2000.ru/cars/chery-tiggo-7-pro-max-16-4wd-amt-150-hp-ultimate-white-2023-used-4fe9ea9e833fa670/</link>
     <brand>Chery</brand>
@@ -2975,6 +2879,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>SALLMAMH4CA373810</id>
+    <link>https://avtosalon2000.ru/cars/land-rover-range-rover-44-td-at-313-hp-westminster-white-2012-used-9652456eaf4d990d/</link>
+    <brand>Land Rover</brand>
+    <model>Range Rover</model>
+    <year>2012</year>
+    <title>Land Rover Range Rover Westminster 2012</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SALLMAMH4CA373810/0/full.webp?v=3e0e35d5ad5d</image_link>
+    <price>2750000 RUB</price>
+    <sale_price>2750000 RUB</sale_price>
+    <min_price>2750000 RUB</min_price>
+    <max_price>2750000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Land Rover Range Rover, Westminster, 4.4 TD AT (313 л.с.), 2012 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>260718</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>SALLMAMH4CA373810</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>SJNFAAJ10U2485162</id>
     <link>https://avtosalon2000.ru/cars/nissan-qashqai-16-cvt-117-hp-360-red-2012-used-6e9a0a2df3a67492/</link>
     <brand>Nissan</brand>
@@ -3018,6 +2945,29 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>SJNFAAJ10U2744845</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>SJNFBAF15U6488541</id>
+    <link>https://avtosalon2000.ru/cars/nissan-juke-16-mt-117-hp-se-plus-white-2014-used-ecb75e4500933d90/</link>
+    <brand>Nissan</brand>
+    <model>Juke</model>
+    <year>2014</year>
+    <title>Nissan Juke SE+ 2014</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SJNFBAF15U6488541/0/full.webp?v=1083b7e5c2b6</image_link>
+    <price>1090000 RUB</price>
+    <sale_price>1090000 RUB</sale_price>
+    <min_price>1090000 RUB</min_price>
+    <max_price>1090000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Nissan Juke, SE+, 1.6 MT (117 л.с.), 2014 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>183427</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>SJNFBAF15U6488541</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -3120,10 +3070,10 @@
     <year>2011</year>
     <title>Opel Corsa Enjoy 2011</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/W0L0SDL68B4335211/0/full.webp?v=97415f4bc99c</image_link>
-    <price>625000 RUB</price>
-    <sale_price>625000 RUB</sale_price>
-    <min_price>625000 RUB</min_price>
-    <max_price>625000 RUB</max_price>
+    <price>595000 RUB</price>
+    <sale_price>595000 RUB</sale_price>
+    <min_price>595000 RUB</min_price>
+    <max_price>595000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Opel Corsa, Enjoy, 1.2 MT (85 л.с.), 2011 г.</description>
     <exterior_color>Жёлтый</exterior_color>
@@ -3224,6 +3174,28 @@
     </mileage>
     <body_style>sedan</body_style>
     <vin>X7L4SRLT663093659</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>X7L5SRAT660566958</id>
+    <link>https://avtosalon2000.ru/cars/renault-sandero-16-at-102-hp-drive-black-2018-used-784b7e9da0a744e6/</link>
+    <brand>Renault</brand>
+    <model>Sandero</model>
+    <year>2018</year>
+    <title>Renault Sandero Drive 2018</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/X7L5SRAT660566958/0/full.webp?v=7702d1235145</image_link>
+    <price>1330000 RUB</price>
+    <sale_price>1330000 RUB</sale_price>
+    <min_price>1330000 RUB</min_price>
+    <max_price>1330000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Renault Sandero, Drive, 1.6 AT (102 л.с.), 2018 г.</description>
+    <exterior_color>Чёрный</exterior_color>
+    <mileage>
+      <value>57344</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>X7L5SRAT660566958</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -3361,6 +3333,29 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>X7LHSRDDG63054267</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>X7LHSRDVN47972531</id>
+    <link>https://avtosalon2000.ru/cars/renault-duster-15-dci-4wd-mt-90-hp-privilege-red-2012-used-0ef3fb78ec0fa84d/</link>
+    <brand>Renault</brand>
+    <model>Duster</model>
+    <year>2012</year>
+    <title>Renault Duster Privilege 2012</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/X7LHSRDVN47972531/0/full.webp?v=db316b7d191d</image_link>
+    <price>1090000 RUB</price>
+    <sale_price>1090000 RUB</sale_price>
+    <min_price>1090000 RUB</min_price>
+    <max_price>1090000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Renault Duster, Privilege, 1.5 dCi 4WD MT (90 л.с.), 2012 г.</description>
+    <exterior_color>Красный</exterior_color>
+    <mileage>
+      <value>152988</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>X7LHSRDVN47972531</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -3509,10 +3504,10 @@
     <year>2024</year>
     <title>Ваз (Lada) Granta 2024</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219140R0561753/0/full.webp?v=4dd58e5c9771</image_link>
-    <price>750000 RUB</price>
-    <sale_price>750000 RUB</sale_price>
-    <min_price>750000 RUB</min_price>
-    <max_price>750000 RUB</max_price>
+    <price>730000 RUB</price>
+    <sale_price>730000 RUB</sale_price>
+    <min_price>730000 RUB</min_price>
+    <max_price>730000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Ваз (Lada) Granta, 1.6 MT (90 л.с.), 2024 г.</description>
     <exterior_color>Серый</exterior_color>
@@ -3731,29 +3726,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XW7BF4FK30S109265</id>
-    <link>https://avtosalon2000.ru/cars/toyota-camry-25-at-181-hp-elegance-ice-cap-2015-used-6d2f681b853461c4/</link>
-    <brand>Toyota</brand>
-    <model>Camry</model>
-    <year>2015</year>
-    <title>Toyota Camry Элеганс 2015</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW7BF4FK30S109265/0/full.webp?v=f0cf234a86b8</image_link>
-    <price>2270000 RUB</price>
-    <sale_price>2270000 RUB</sale_price>
-    <min_price>2270000 RUB</min_price>
-    <max_price>2270000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Toyota Camry, Элеганс, 2.5 AT (181 л.с.), 2015 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>85865</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>XW7BF4FK30S109265</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XW7BF4FK40S176554</id>
     <link>https://avtosalon2000.ru/cars/toyota-camry-25-at-181-hp-exclusive-brown-2017-used-48abd7bbd06443d3/</link>
     <brand>Toyota</brand>
@@ -3915,29 +3887,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XW8ZZZ5NZLG002151</id>
-    <link>https://avtosalon2000.ru/cars/volkswagen-tiguan-20-tsi-4motion-dsg-180-hp-offroad-white-2019-used-919dc48c0420a52d/</link>
-    <brand>Volkswagen</brand>
-    <model>Tiguan</model>
-    <year>2019</year>
-    <title>Volkswagen Tiguan Offroad 2019</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ5NZLG002151/0/full.webp?v=59a7f051fb32</image_link>
-    <price>2490000 RUB</price>
-    <sale_price>2490000 RUB</sale_price>
-    <min_price>2490000 RUB</min_price>
-    <max_price>2490000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Volkswagen Tiguan, Offroad, 2.0 TSI 4MOTION DSG (180 л.с.), 2019 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>160590</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XW8ZZZ5NZLG002151</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XW8ZZZ61ZCG050819</id>
     <link>https://avtosalon2000.ru/cars/volkswagen-polo-16-mpi-mt-105-hp-trendline-grey-2012-used-fbf2c0c9c262e95c/</link>
     <brand>Volkswagen</brand>
@@ -3958,6 +3907,29 @@
     </mileage>
     <body_style>sedan</body_style>
     <vin>XW8ZZZ61ZCG050819</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XW8ZZZ61ZJG000226</id>
+    <link>https://avtosalon2000.ru/cars/volkswagen-polo-14-tsi-dsg-125-hp-gt-white-2017-used-4c765f160b512b1e/</link>
+    <brand>Volkswagen</brand>
+    <model>Polo</model>
+    <year>2017</year>
+    <title>Volkswagen Polo GT 2017</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ61ZJG000226/0/full.webp?v=b97f70a96406</image_link>
+    <price>1350000 RUB</price>
+    <sale_price>1350000 RUB</sale_price>
+    <min_price>1350000 RUB</min_price>
+    <max_price>1350000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volkswagen Polo, GT, 1.4 TSI DSG (125 л.с.), 2017 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>129300</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>XW8ZZZ61ZJG000226</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -4498,7 +4470,7 @@
     <model>Jolion</model>
     <year>2026</year>
     <title>Haval Jolion Комфорт 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A2TA500879/0/full.webp?v=9a58a38a8907</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A2TA500879/0/full.webp?v=653af99095db</image_link>
     <price>2099000 RUB</price>
     <sale_price>1899000 RUB</sale_price>
     <min_price>1899000 RUB</min_price>
@@ -5935,7 +5907,7 @@
     <model>Jolion</model>
     <year>2026</year>
     <title>Haval Jolion Техно+ 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA501181/0/full.webp?v=da9e74fdf70a</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA501181/0/full.webp?v=3d1ba6de36e8</image_link>
     <price>2949000 RUB</price>
     <sale_price>2699000 RUB</sale_price>
     <min_price>2699000 RUB</min_price>
@@ -6055,7 +6027,7 @@
     <model>Jolion</model>
     <year>2026</year>
     <title>Haval Jolion Техно+ 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A5TA587911/0/full.webp?v=1bff599ffa08</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A5TA587911/0/full.webp?v=ff151f69bb38</image_link>
     <price>2949000 RUB</price>
     <sale_price>2699000 RUB</sale_price>
     <min_price>2699000 RUB</min_price>
@@ -6080,10 +6052,10 @@
     <year>2021</year>
     <title>Haval Jolion Premium 2021</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XZGFE04A8MA802893/0/full.webp?v=91d68ef78d91</image_link>
-    <price>1840000 RUB</price>
-    <sale_price>1840000 RUB</sale_price>
-    <min_price>1840000 RUB</min_price>
-    <max_price>1840000 RUB</max_price>
+    <price>1799000 RUB</price>
+    <sale_price>1799000 RUB</sale_price>
+    <min_price>1799000 RUB</min_price>
+    <max_price>1799000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Haval Jolion, Premium, 1.5 4WD AMT (150 л.с.), 2021 г.</description>
     <exterior_color>Серый</exterior_color>
@@ -6413,7 +6385,7 @@
     <model>F7</model>
     <year>2026</year>
     <title>Haval F7 Оптимум 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA308876/0/full.webp?v=e41435872b7c</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA308876/0/full.webp?v=864312878201</image_link>
     <price>3399000 RUB</price>
     <sale_price>3199000 RUB</sale_price>
     <min_price>3199000 RUB</min_price>
@@ -6629,7 +6601,7 @@
     <model>F7</model>
     <year>2026</year>
     <title>Haval F7 Оптимум 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A5TA309018/0/full.webp?v=71d53630de01</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A5TA309018/0/full.webp?v=83c08ef7de8d</image_link>
     <price>3399000 RUB</price>
     <sale_price>3199000 RUB</sale_price>
     <min_price>3199000 RUB</min_price>
@@ -7519,7 +7491,7 @@
     <model>GLS-класс</model>
     <year>2020</year>
     <title>Mercedes-Benz GLS-класс Sport 2020</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z9M1679595L003829/0/full.webp?v=a7b499319dc0</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z9M1679595L003829/0/full.webp?v=ac82bc398f4c</image_link>
     <price>6790000 RUB</price>
     <sale_price>6790000 RUB</sale_price>
     <min_price>6790000 RUB</min_price>
