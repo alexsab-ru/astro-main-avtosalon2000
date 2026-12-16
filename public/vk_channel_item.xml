@@ -1495,7 +1495,7 @@
     <model>UNI-S</model>
     <year>2026</year>
     <title>Changan UNI-S Tech 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0T0011562/1/full.webp?v=4775c89a90bf</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0T0011562/0/full.webp?v=10009ab30cae</image_link>
     <price>3229900 RUB</price>
     <sale_price>2739900 RUB</sale_price>
     <min_price>2739900 RUB</min_price>
@@ -3090,29 +3090,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>VF1LZBR0546945659</id>
-    <link>https://avtosalon2000.ru/cars/renault-fluence-16-mt-106-hp-black-2012-used-6f6f58ad6b0fde5a/</link>
-    <brand>Renault</brand>
-    <model>Fluence</model>
-    <year>2012</year>
-    <title>Renault Fluence 2012</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/VF1LZBR0546945659/0/full.webp?v=d638fa8a7579</image_link>
-    <price>690000 RUB</price>
-    <sale_price>690000 RUB</sale_price>
-    <min_price>690000 RUB</min_price>
-    <max_price>690000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Renault Fluence, 1.6 MT (106 л.с.), 2012 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>164936</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>VF1LZBR0546945659</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>VF1RFD00961063290</id>
     <link>https://avtosalon2000.ru/cars/renault-talisman-16-d-amt-130-hp-blue-2018-used-b999144079943e93/</link>
     <brand>Renault</brand>
@@ -4127,7 +4104,7 @@
     <model>Cerato</model>
     <year>2018</year>
     <title>Kia Cerato Prestige 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/0/full.webp?v=bb46171fb070</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/0/full.webp?v=f671a2c4bd8f</image_link>
     <price>1350000 RUB</price>
     <sale_price>1350000 RUB</sale_price>
     <min_price>1350000 RUB</min_price>
@@ -4150,7 +4127,7 @@
     <model>Ceed</model>
     <year>2017</year>
     <title>Kia Ceed Comfort 2017</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEHM512AJ0010431/0/full.webp?v=4c9f712e6027</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEHM512AJ0010431/0/full.webp?v=b7f99fa3d130</image_link>
     <price>1125000 RUB</price>
     <sale_price>1125000 RUB</sale_price>
     <min_price>1125000 RUB</min_price>
@@ -4566,7 +4543,7 @@
     <model>Jolion</model>
     <year>2026</year>
     <title>Haval Jolion Комфорт 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A2TA500879/0/full.webp?v=653af99095db</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A2TA500879/0/full.webp?v=9a58a38a8907</image_link>
     <price>2099000 RUB</price>
     <sale_price>1899000 RUB</sale_price>
     <min_price>1899000 RUB</min_price>
