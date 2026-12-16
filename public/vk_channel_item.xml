@@ -1489,6 +1489,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>ED3STHFM0T0011562</id>
+    <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-spark-red-2026/</link>
+    <brand>Changan</brand>
+    <model>UNI-S</model>
+    <year>2026</year>
+    <title>Changan UNI-S Tech 2026</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0T0011562/1/full.webp?v=4775c89a90bf</image_link>
+    <price>3229900 RUB</price>
+    <sale_price>2739900 RUB</sale_price>
+    <min_price>2739900 RUB</min_price>
+    <max_price>3229900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Changan UNI-S, Tech, 1.5T DCT (181 л.с.), 2026 г.</description>
+    <exterior_color>Красный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ED3STHFM0T0011562</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>ED3STHFM1T0010355</id>
     <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-star-grey-2026/</link>
     <brand>Changan</brand>
@@ -1533,30 +1557,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>ED3STHFM4T0010494</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>ED3STHFM6S0001553</id>
-    <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-deep-black-2025/</link>
-    <brand>Changan</brand>
-    <model>UNI-S</model>
-    <year>2025</year>
-    <title>Changan UNI-S Tech 2025</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM6S0001553/0/full.webp?v=e82c58ca20c5</image_link>
-    <price>3179900 RUB</price>
-    <sale_price>2689900 RUB</sale_price>
-    <min_price>2689900 RUB</min_price>
-    <max_price>3179900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Changan UNI-S, Tech, 1.5T DCT (181 л.с.), 2025 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>ED3STHFM6S0001553</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -2243,6 +2243,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>LS4ASE2E0TL223695</id>
+    <link>https://avtosalon2000.ru/cars/changan-uni-z-15t-dct-147-hp-techno-white-2026/</link>
+    <brand>Changan</brand>
+    <model>UNI-Z</model>
+    <year>2026</year>
+    <title>Changan UNI-Z Техно 2026</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E0TL223695/0/full.webp?v=47c4ccc6350a</image_link>
+    <price>3349900 RUB</price>
+    <sale_price>3099900 RUB</sale_price>
+    <min_price>3099900 RUB</min_price>
+    <max_price>3349900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Changan UNI-Z, Техно, 1.5T DCT (147 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LS4ASE2E0TL223695</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LS4ASE2E1TB083212</id>
     <link>https://avtosalon2000.ru/cars/changan-cs35-max-15t-dct-147-hp-tech-black-2025/</link>
     <brand>Changan</brand>
@@ -2483,6 +2507,54 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>LS5A3DKR2SA005435</id>
+    <link>https://avtosalon2000.ru/cars/changan-cs35-plus-14t-dct-150-hp-tech-ashen-grey-2025/</link>
+    <brand>Changan</brand>
+    <model>CS35 Plus</model>
+    <year>2025</year>
+    <title>Changan CS35 Plus Tech 2025</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR2SA005435/0/full.webp?v=08bc386b0f7a</image_link>
+    <price>2839900 RUB</price>
+    <sale_price>2439900 RUB</sale_price>
+    <min_price>2439900 RUB</min_price>
+    <max_price>2839900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Changan CS35 Plus, Tech, 1.4T DCT (150 л.с.), 2025 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LS5A3DKR2SA005435</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>LS5A3DKR4SA004562</id>
+    <link>https://avtosalon2000.ru/cars/changan-cs35-plus-14t-dct-150-hp-tech-ashen-grey-2025/</link>
+    <brand>Changan</brand>
+    <model>CS35 Plus</model>
+    <year>2025</year>
+    <title>Changan CS35 Plus Tech 2025</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR4SA004562/0/full.webp?v=807c4b648484</image_link>
+    <price>2839900 RUB</price>
+    <sale_price>2439900 RUB</sale_price>
+    <min_price>2439900 RUB</min_price>
+    <max_price>2839900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Changan CS35 Plus, Tech, 1.4T DCT (150 л.с.), 2025 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LS5A3DKR4SA004562</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LS5A3DKR5SA004604</id>
     <link>https://avtosalon2000.ru/cars/changan-cs35-plus-14t-dct-150-hp-tech-spark-red-2025/</link>
     <brand>Changan</brand>
@@ -2527,6 +2599,30 @@
     </mileage>
     <body_style>пикап</body_style>
     <vin>LSCBBZ2A0TG802059</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>LSCBBZ2A1TG803382</id>
+    <link>https://avtosalon2000.ru/cars/changan-hunter-plus-20-4wd-at-226-hp-luxe-snowy-white-2026/</link>
+    <brand>Changan</brand>
+    <model>Hunter Plus</model>
+    <year>2026</year>
+    <title>Changan Hunter Plus Luxe 2026</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2A1TG803382/0/full.webp?v=54efb183407d</image_link>
+    <price>4099900 RUB</price>
+    <sale_price>3098911 RUB</sale_price>
+    <min_price>3098911 RUB</min_price>
+    <max_price>4099900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Changan Hunter Plus, Luxe, 2.0 4WD AT (226 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>пикап</body_style>
+    <vin>LSCBBZ2A1TG803382</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -3024,10 +3120,10 @@
     <year>2018</year>
     <title>Renault Talisman 2018</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/VF1RFD00961063290/0/full.webp?v=304ea7aaccae</image_link>
-    <price>1559000 RUB</price>
-    <sale_price>1559000 RUB</sale_price>
-    <min_price>1559000 RUB</min_price>
-    <max_price>1559000 RUB</max_price>
+    <price>1500000 RUB</price>
+    <sale_price>1500000 RUB</sale_price>
+    <min_price>1500000 RUB</min_price>
+    <max_price>1500000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Renault Talisman, 1.6 D AMT (130 л.с.), 2018 г.</description>
     <exterior_color>Синий</exterior_color>
@@ -3451,6 +3547,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XTA213100J0197071</id>
+    <link>https://avtosalon2000.ru/cars/vaz-lada-4x4-niva-17-mt-83-hp-grey-2018-used-33ae6fdaf0525c10/</link>
+    <brand>Ваз (Lada)</brand>
+    <model>4x4 (Нива)</model>
+    <year>2018</year>
+    <title>Ваз (Lada) 4x4 (Нива) 2018</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA213100J0197071/0/full.webp?v=10782b22c440</image_link>
+    <price>580000 RUB</price>
+    <sale_price>580000 RUB</sale_price>
+    <min_price>580000 RUB</min_price>
+    <max_price>580000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Ваз (Lada) 4x4 (Нива), 1.7 MT (83 л.с.), 2018 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>100381</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>XTA213100J0197071</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XTA219040R1000053</id>
     <link>https://avtosalon2000.ru/cars/vaz-lada-granta-16-mt-90-hp-standard-plus-white-2023-used-e0825136e3bd783d/</link>
     <brand>Ваз (Lada)</brand>
@@ -3841,29 +3960,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XW8LC4NS4JH406571</id>
-    <link>https://avtosalon2000.ru/cars/skoda-kodiaq-14-tsi-4wd-mt-150-hp-hockey-edition-bezhevyy-2018-used-ac9153be4d79efa6/</link>
-    <brand>Skoda</brand>
-    <model>Kodiaq</model>
-    <year>2018</year>
-    <title>Skoda Kodiaq Hockey Edition 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8LC4NS4JH406571/0/full.webp?v=9e40aeeea20c</image_link>
-    <price>2050000 RUB</price>
-    <sale_price>2050000 RUB</sale_price>
-    <min_price>2050000 RUB</min_price>
-    <max_price>2050000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Skoda Kodiaq, Hockey Edition, 1.4 TSI 4WD MT (150 л.с.), 2018 г.</description>
-    <exterior_color>Бежевый</exterior_color>
-    <mileage>
-      <value>150580</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XW8LC4NS4JH406571</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XW8ZZZ5NZKG237246</id>
     <link>https://avtosalon2000.ru/cars/volkswagen-tiguan-14-tsi-4motion-dsg-150-hp-offroad-silver-2019-used-d6fed0fbaa22ee7d/</link>
     <brand>Volkswagen</brand>
@@ -3963,10 +4059,10 @@
     <year>2021</year>
     <title>Volkswagen Taos JOY! 2021</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZCPZNN900883/0/full.webp?v=1175278ab6a2</image_link>
-    <price>2330000 RUB</price>
-    <sale_price>2330000 RUB</sale_price>
-    <min_price>2330000 RUB</min_price>
-    <max_price>2330000 RUB</max_price>
+    <price>2300000 RUB</price>
+    <sale_price>2300000 RUB</sale_price>
+    <min_price>2300000 RUB</min_price>
+    <max_price>2300000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Volkswagen Taos, JOY!, 1.4 TSI AT (150 л.с.), 2021 г.</description>
     <exterior_color>Оранжевый</exterior_color>
@@ -4031,7 +4127,7 @@
     <model>Cerato</model>
     <year>2018</year>
     <title>Kia Cerato Prestige 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/0/full.webp?v=f671a2c4bd8f</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/0/full.webp?v=bb46171fb070</image_link>
     <price>1350000 RUB</price>
     <sale_price>1350000 RUB</sale_price>
     <min_price>1350000 RUB</min_price>
@@ -4054,7 +4150,7 @@
     <model>Ceed</model>
     <year>2017</year>
     <title>Kia Ceed Comfort 2017</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEHM512AJ0010431/0/full.webp?v=b7f99fa3d130</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEHM512AJ0010431/0/full.webp?v=4c9f712e6027</image_link>
     <price>1125000 RUB</price>
     <sale_price>1125000 RUB</sale_price>
     <min_price>1125000 RUB</min_price>
@@ -5589,30 +5685,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGFE04A2TA500482</id>
-    <link>https://avtosalon2000.ru/cars/haval-jolion-15t-4wd-dct-150-hp-optimum-15t-smoky-pearls-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion</model>
-    <year>2026</year>
-    <title>Haval Jolion Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A2TA500482/0/full.webp?v=555d903630b5</image_link>
-    <price>2649000 RUB</price>
-    <sale_price>2349000 RUB</sale_price>
-    <min_price>2349000 RUB</min_price>
-    <max_price>2649000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, Оптимум, 1.5T 4WD DCT (150 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGFE04A2TA500482</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGFE04A2TA503561</id>
     <link>https://avtosalon2000.ru/cars/haval-jolion-15t-4wd-dct-150-hp-optimum-15t-noble-agate-2026/</link>
     <brand>Haval</brand>
@@ -5907,7 +5979,7 @@
     <model>Jolion</model>
     <year>2026</year>
     <title>Haval Jolion Техно+ 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA501181/0/full.webp?v=3d1ba6de36e8</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA501181/0/full.webp?v=da9e74fdf70a</image_link>
     <price>2949000 RUB</price>
     <sale_price>2699000 RUB</sale_price>
     <min_price>2699000 RUB</min_price>
@@ -5969,30 +6041,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>XZGFE04A4TA504887</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGFE04A4TA504954</id>
-    <link>https://avtosalon2000.ru/cars/haval-jolion-15t-4wd-dct-150-hp-premium-15t-noble-agate-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion</model>
-    <year>2026</year>
-    <title>Haval Jolion Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA504954/0/full.webp?v=d25c9a58b051</image_link>
-    <price>2849000 RUB</price>
-    <sale_price>2599000 RUB</sale_price>
-    <min_price>2599000 RUB</min_price>
-    <max_price>2849000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, Премиум, 1.5T 4WD DCT (150 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGFE04A4TA504954</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -6385,7 +6433,7 @@
     <model>F7</model>
     <year>2026</year>
     <title>Haval F7 Оптимум 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA308876/0/full.webp?v=864312878201</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA308876/0/full.webp?v=e41435872b7c</image_link>
     <price>3399000 RUB</price>
     <sale_price>3199000 RUB</sale_price>
     <min_price>3199000 RUB</min_price>
@@ -7348,29 +7396,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>Z94C241BBKR111364</id>
-    <link>https://avtosalon2000.ru/cars/kia-rio-16-at-123-hp-luxe-brown-2018-used-60d396c45af8010b/</link>
-    <brand>Kia</brand>
-    <model>Rio</model>
-    <year>2018</year>
-    <title>Kia Rio Luxe 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94C241BBKR111364/0/full.webp?v=72abc0efec57</image_link>
-    <price>1490000 RUB</price>
-    <sale_price>1490000 RUB</sale_price>
-    <min_price>1490000 RUB</min_price>
-    <max_price>1490000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Kia Rio, Luxe, 1.6 AT (123 л.с.), 2018 г.</description>
-    <exterior_color>Коричневый</exterior_color>
-    <mileage>
-      <value>56220</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>Z94C241BBKR111364</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>Z94C251BBLR067784</id>
     <link>https://avtosalon2000.ru/cars/kia-rio-x-line-16-at-123-hp-luxe-brown-2019-used-ca6a09b08b5326ff/</link>
     <brand>Kia</brand>
@@ -7491,7 +7516,7 @@
     <model>GLS-класс</model>
     <year>2020</year>
     <title>Mercedes-Benz GLS-класс Sport 2020</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z9M1679595L003829/0/full.webp?v=ac82bc398f4c</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z9M1679595L003829/0/full.webp?v=a7b499319dc0</image_link>
     <price>6790000 RUB</price>
     <sale_price>6790000 RUB</sale_price>
     <min_price>6790000 RUB</min_price>
