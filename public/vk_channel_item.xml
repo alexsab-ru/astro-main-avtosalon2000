@@ -9,10 +9,10 @@
     <year>2022</year>
     <title>Lincoln Navigator 2022</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/5LMJJ3LT2NEL07715/0/full.webp?v=63d4c1f71df7</image_link>
-    <price>7450000 RUB</price>
-    <sale_price>7450000 RUB</sale_price>
-    <min_price>7450000 RUB</min_price>
-    <max_price>7450000 RUB</max_price>
+    <price>7300000 RUB</price>
+    <sale_price>7300000 RUB</sale_price>
+    <min_price>7300000 RUB</min_price>
+    <max_price>7300000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Lincoln Navigator, L 3.5 4WD AT (456 л.с.), 2022 г.</description>
     <exterior_color>Чёрный</exterior_color>
@@ -1632,6 +1632,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>HJRPBGFB2RB190455</id>
+    <link>https://avtosalon2000.ru/cars/jetour-dashing-15-dct-147-hp-comfort-white-2024-used-81fa325274b4013c/</link>
+    <brand>Jetour</brand>
+    <model>Dashing</model>
+    <year>2024</year>
+    <title>Jetour Dashing Комфорт 2024</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/HJRPBGFB2RB190455/0/full.webp?v=3284ac6ec09c</image_link>
+    <price>1950000 RUB</price>
+    <sale_price>1950000 RUB</sale_price>
+    <min_price>1950000 RUB</min_price>
+    <max_price>1950000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Jetour Dashing, Комфорт, 1.5 DCT (147 л.с.), 2024 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>34904</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>HJRPBGFB2RB190455</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>HJRPBGJB7RB143560</id>
     <link>https://avtosalon2000.ru/cars/jetour-t2-20t-4wd-dct-245-hp-gray-2024-used-81d8575ad71e0569/</link>
     <brand>Jetour</brand>
@@ -1767,6 +1790,29 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>JTMZDREV60J044664</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>JTNBV58E00J176995</id>
+    <link>https://avtosalon2000.ru/cars/toyota-corolla-16-at-124-hp-prestige-white-2012-used-6e68825676cca1cd/</link>
+    <brand>Toyota</brand>
+    <model>Corolla</model>
+    <year>2012</year>
+    <title>Toyota Corolla Prestige 2012</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/JTNBV58E00J176995/0/full.webp?v=e9db33570bd1</image_link>
+    <price>1390000 RUB</price>
+    <sale_price>1390000 RUB</sale_price>
+    <min_price>1390000 RUB</min_price>
+    <max_price>1390000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Toyota Corolla, Prestige, 1.6 AT (124 л.с.), 2012 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>114326</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>JTNBV58E00J176995</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -2821,10 +2867,10 @@
     <year>2023</year>
     <title>Chery Tiggo 7 Pro Max Ultimate 2023</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDD21B0PD225058/0/full.webp?v=a6a0a23041d9</image_link>
-    <price>2130000 RUB</price>
-    <sale_price>2130000 RUB</sale_price>
-    <min_price>2130000 RUB</min_price>
-    <max_price>2130000 RUB</max_price>
+    <price>1990000 RUB</price>
+    <sale_price>1990000 RUB</sale_price>
+    <min_price>1990000 RUB</min_price>
+    <max_price>1990000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Chery Tiggo 7 Pro Max, Ultimate, 1.6 4WD AMT (150 л.с.), 2023 г.</description>
     <exterior_color>Белый</exterior_color>
@@ -2844,10 +2890,10 @@
     <year>2024</year>
     <title>Omoda C5 2024</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDD21B5RD045545/0/full.webp?v=866b56c7a15c</image_link>
-    <price>1815000 RUB</price>
-    <sale_price>1815000 RUB</sale_price>
-    <min_price>1815000 RUB</min_price>
-    <max_price>1815000 RUB</max_price>
+    <price>1781000 RUB</price>
+    <sale_price>1781000 RUB</sale_price>
+    <min_price>1781000 RUB</min_price>
+    <max_price>1781000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Omoda C5, 1.6 TGDI 4WD DCT (150 л.с.), 2024 г.</description>
     <exterior_color>Голубой</exterior_color>
@@ -3914,6 +3960,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XW8AD4NH3EK102813</id>
+    <link>https://avtosalon2000.ru/cars/skoda-rapid-16-mpi-at-105-hp-white-2014-used-a798b26d5102f20b/</link>
+    <brand>Skoda</brand>
+    <model>Rapid</model>
+    <year>2014</year>
+    <title>Skoda Rapid 2014</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AD4NH3EK102813/0/full.webp?v=6e7de0050031</image_link>
+    <price>1150000 RUB</price>
+    <sale_price>1150000 RUB</sale_price>
+    <min_price>1150000 RUB</min_price>
+    <max_price>1150000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Skoda Rapid, 1.6 MPI AT (105 л.с.), 2014 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>108895</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>лифтбек</body_style>
+    <vin>XW8AD4NH3EK102813</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XW8AG2NH4KK111866</id>
     <link>https://avtosalon2000.ru/cars/skoda-rapid-16-mpi-mt-90-hp-hockey-edition-ambition-white-2018-used-939feaf51f1b0f66/</link>
     <brand>Skoda</brand>
@@ -3937,26 +4006,26 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XW8ZZZ5NZKG237246</id>
-    <link>https://avtosalon2000.ru/cars/volkswagen-tiguan-14-tsi-4motion-dsg-150-hp-offroad-silver-2019-used-d6fed0fbaa22ee7d/</link>
+    <id>XW8ZZZ5NZJG212066</id>
+    <link>https://avtosalon2000.ru/cars/volkswagen-tiguan-20-tsi-4motion-dsg-180-hp-exclusive-white-2017-used-f47f92650e7f120e/</link>
     <brand>Volkswagen</brand>
     <model>Tiguan</model>
-    <year>2019</year>
-    <title>Volkswagen Tiguan Offroad 2019</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ5NZKG237246/0/full.webp?v=2df893d3b32a</image_link>
-    <price>2449000 RUB</price>
-    <sale_price>2449000 RUB</sale_price>
-    <min_price>2449000 RUB</min_price>
-    <max_price>2449000 RUB</max_price>
+    <year>2017</year>
+    <title>Volkswagen Tiguan Exclusive 2017</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ5NZJG212066/0/full.webp?v=d382dc63ad06</image_link>
+    <price>2750000 RUB</price>
+    <sale_price>2750000 RUB</sale_price>
+    <min_price>2750000 RUB</min_price>
+    <max_price>2750000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Volkswagen Tiguan, Offroad, 1.4 TSI 4MOTION DSG (150 л.с.), 2019 г.</description>
-    <exterior_color>Серебряный</exterior_color>
+    <description>Автомобиль Volkswagen Tiguan, Exclusive, 2.0 TSI 4MOTION DSG (180 л.с.), 2017 г.</description>
+    <exterior_color>Белый</exterior_color>
     <mileage>
-      <value>78979</value>
+      <value>92789</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
-    <vin>XW8ZZZ5NZKG237246</vin>
+    <vin>XW8ZZZ5NZJG212066</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -3980,29 +4049,6 @@
     </mileage>
     <body_style>sedan</body_style>
     <vin>XW8ZZZ61ZCG050819</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XW8ZZZ61ZJG000226</id>
-    <link>https://avtosalon2000.ru/cars/volkswagen-polo-14-tsi-dsg-125-hp-gt-white-2017-used-4c765f160b512b1e/</link>
-    <brand>Volkswagen</brand>
-    <model>Polo</model>
-    <year>2017</year>
-    <title>Volkswagen Polo GT 2017</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ61ZJG000226/0/full.webp?v=b97f70a96406</image_link>
-    <price>1350000 RUB</price>
-    <sale_price>1350000 RUB</sale_price>
-    <min_price>1350000 RUB</min_price>
-    <max_price>1350000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Volkswagen Polo, GT, 1.4 TSI DSG (125 л.с.), 2017 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>129300</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>XW8ZZZ61ZJG000226</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -4104,7 +4150,7 @@
     <model>Cerato</model>
     <year>2018</year>
     <title>Kia Cerato Prestige 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/0/full.webp?v=f671a2c4bd8f</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/0/full.webp?v=bb46171fb070</image_link>
     <price>1350000 RUB</price>
     <sale_price>1350000 RUB</sale_price>
     <min_price>1350000 RUB</min_price>
@@ -4127,7 +4173,7 @@
     <model>Ceed</model>
     <year>2017</year>
     <title>Kia Ceed Comfort 2017</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEHM512AJ0010431/0/full.webp?v=b7f99fa3d130</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEHM512AJ0010431/0/full.webp?v=4c9f712e6027</image_link>
     <price>1125000 RUB</price>
     <sale_price>1125000 RUB</sale_price>
     <min_price>1125000 RUB</min_price>
@@ -4591,7 +4637,7 @@
     <model>Jolion</model>
     <year>2026</year>
     <title>Haval Jolion Комфорт 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A2TA507251/0/full.webp?v=ed066d526147</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A2TA507251/0/full.webp?v=fa4904b5dde7</image_link>
     <price>2099000 RUB</price>
     <sale_price>1899000 RUB</sale_price>
     <min_price>1899000 RUB</min_price>
@@ -4616,10 +4662,10 @@
     <year>2026</year>
     <title>Haval Jolion Оптимум 2026</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XZGEE04A2TA532845/0/full.webp?v=98caca10a229</image_link>
-    <price>2025000 RUB</price>
-    <sale_price>2025000 RUB</sale_price>
-    <min_price>2025000 RUB</min_price>
-    <max_price>2025000 RUB</max_price>
+    <price>1970000 RUB</price>
+    <sale_price>1970000 RUB</sale_price>
+    <min_price>1970000 RUB</min_price>
+    <max_price>1970000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Haval Jolion, Оптимум, 1.5T DCT (143 л.с.), 2026 г.</description>
     <exterior_color>Чёрный</exterior_color>
@@ -5092,7 +5138,7 @@
     <model>F7</model>
     <year>2026</year>
     <title>Haval F7 Оптимум 26MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A3TA315415/0/full.webp?v=2164db3b5dc7</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A3TA315415/0/full.webp?v=447f74c9ebac</image_link>
     <price>2999000 RUB</price>
     <sale_price>2799000 RUB</sale_price>
     <min_price>2799000 RUB</min_price>
@@ -7219,10 +7265,10 @@
     <year>2021</year>
     <title>Nissan X-Trail SE+ 2021</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTAAT32ES151450/0/full.webp?v=7cf6fcf0216c</image_link>
-    <price>2550000 RUB</price>
-    <sale_price>2550000 RUB</sale_price>
-    <min_price>2550000 RUB</min_price>
-    <max_price>2550000 RUB</max_price>
+    <price>2470000 RUB</price>
+    <sale_price>2470000 RUB</sale_price>
+    <min_price>2470000 RUB</min_price>
+    <max_price>2470000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Nissan X-Trail, SE+, 2.0 CVT (144 л.с.), 2021 г.</description>
     <exterior_color>Белый</exterior_color>
@@ -7255,6 +7301,29 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>Z8NTANT32ES104096</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Z8NTBNT32ES145399</id>
+    <link>https://avtosalon2000.ru/cars/nissan-x-trail-25-4wd-cvt-171-hp-black-2021-used-c9359ed44ca522fd/</link>
+    <brand>Nissan</brand>
+    <model>X-Trail</model>
+    <year>2021</year>
+    <title>Nissan X-Trail 2021</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTBNT32ES145399/0/full.webp?v=69df3a57e4e9</image_link>
+    <price>2450000 RUB</price>
+    <sale_price>2450000 RUB</sale_price>
+    <min_price>2450000 RUB</min_price>
+    <max_price>2450000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Nissan X-Trail, 2.5 4WD CVT (171 л.с.), 2021 г.</description>
+    <exterior_color>Чёрный</exterior_color>
+    <mileage>
+      <value>133355</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Z8NTBNT32ES145399</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -7438,6 +7507,29 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>Z94G2813DKR185753</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Z94K241BBJR012471</id>
+    <link>https://avtosalon2000.ru/cars/hyundai-solaris-14-at-100-hp-comfort-blue-2017-used-320c744238074075/</link>
+    <brand>Hyundai</brand>
+    <model>Solaris</model>
+    <year>2017</year>
+    <title>Hyundai Solaris Comfort 2017</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/0/full.webp?v=0801257c771c</image_link>
+    <price>1290000 RUB</price>
+    <sale_price>1290000 RUB</sale_price>
+    <min_price>1290000 RUB</min_price>
+    <max_price>1290000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Hyundai Solaris, Comfort, 1.4 AT (100 л.с.), 2017 г.</description>
+    <exterior_color>Голубой</exterior_color>
+    <mileage>
+      <value>34714</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>Z94K241BBJR012471</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
