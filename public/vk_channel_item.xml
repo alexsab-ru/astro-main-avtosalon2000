@@ -3775,6 +3775,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XUFJA695JC3051735</id>
+    <link>https://avtosalon2000.ru/cars/chevrolet-cruze-18-at-141-hp-black-2012-used-3c982dde263224e6/</link>
+    <brand>Chevrolet</brand>
+    <model>Cruze</model>
+    <year>2012</year>
+    <title>Chevrolet Cruze 2012</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUFJA695JC3051735/0/full.webp?v=2693f2d7a57c</image_link>
+    <price>550000 RUB</price>
+    <sale_price>550000 RUB</sale_price>
+    <min_price>550000 RUB</min_price>
+    <max_price>550000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Chevrolet Cruze, 1.8 AT (141 л.с.), 2012 г.</description>
+    <exterior_color>Чёрный</exterior_color>
+    <mileage>
+      <value>171334</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>XUFJA695JC3051735</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XUUJC7D81E0004559</id>
     <link>https://avtosalon2000.ru/cars/opel-mokka-14-turbo-at-140-hp-cosmo-grey-2013-used-baaa85e1366e4d98/</link>
     <brand>Opel</brand>
@@ -7564,7 +7587,7 @@
     <model>Solaris</model>
     <year>2017</year>
     <title>Hyundai Solaris Comfort 2017</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/0/full.webp?v=7f7327c20a4f</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/0/full.webp?v=e66de2d50ad4</image_link>
     <price>1290000 RUB</price>
     <sale_price>1290000 RUB</sale_price>
     <min_price>1290000 RUB</min_price>
