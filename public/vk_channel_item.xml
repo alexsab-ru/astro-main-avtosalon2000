@@ -9,10 +9,10 @@
     <year>2022</year>
     <title>Lincoln Navigator 2022</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/5LMJJ3LT2NEL07715/0/full.webp?v=63d4c1f71df7</image_link>
-    <price>7300000 RUB</price>
-    <sale_price>7300000 RUB</sale_price>
-    <min_price>7300000 RUB</min_price>
-    <max_price>7300000 RUB</max_price>
+    <price>7100000 RUB</price>
+    <sale_price>7100000 RUB</sale_price>
+    <min_price>7100000 RUB</min_price>
+    <max_price>7100000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Lincoln Navigator, L 3.5 4WD AT (456 л.с.), 2022 г.</description>
     <exterior_color>Чёрный</exterior_color>
@@ -1706,10 +1706,10 @@
     <year>2016</year>
     <title>Toyota RAV4 2016</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/JTMRDREV80D101414/0/full.webp?v=80e341148b6e</image_link>
-    <price>2009000 RUB</price>
-    <sale_price>2009000 RUB</sale_price>
-    <min_price>2009000 RUB</min_price>
-    <max_price>2009000 RUB</max_price>
+    <price>2050000 RUB</price>
+    <sale_price>2050000 RUB</sale_price>
+    <min_price>2050000 RUB</min_price>
+    <max_price>2050000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota RAV4, 2.0 AWD CVT (146 л.с.), 2016 г.</description>
     <exterior_color>Белый</exterior_color>
@@ -3591,6 +3591,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XTA219070N0820304</id>
+    <link>https://avtosalon2000.ru/cars/vaz-lada-granta-16-mt-106-hp-comfort23-plus-gray-2021-used-971efecab006b197/</link>
+    <brand>Ваз (Lada)</brand>
+    <model>Granta</model>
+    <year>2021</year>
+    <title>Ваз (Lada) Granta Comfort'23 Plus 2021</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219070N0820304/0/full.webp?v=79a8d76431aa</image_link>
+    <price>710000 RUB</price>
+    <sale_price>710000 RUB</sale_price>
+    <min_price>710000 RUB</min_price>
+    <max_price>710000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Ваз (Lada) Granta, Comfort'23 Plus, 1.6 MT (106 л.с.), 2021 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>93378</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>XTA219070N0820304</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XTA219140R0561753</id>
     <link>https://avtosalon2000.ru/cars/vaz-lada-granta-16-mt-90-hp-gray-2024-used-489799afa367f7c2/</link>
     <brand>Ваз (Lada)</brand>
@@ -3611,29 +3634,6 @@
     </mileage>
     <body_style>лифтбек</body_style>
     <vin>XTA219140R0561753</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XTA219170R0533899</id>
-    <link>https://avtosalon2000.ru/cars/vaz-lada-granta-16-mt-106-hp-club-black-2023-used-c1526df212818736/</link>
-    <brand>Ваз (Lada)</brand>
-    <model>Granta</model>
-    <year>2023</year>
-    <title>Ваз (Lada) Granta #Club 2023</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219170R0533899/0/full.webp?v=63541ed649ca</image_link>
-    <price>789000 RUB</price>
-    <sale_price>789000 RUB</sale_price>
-    <min_price>789000 RUB</min_price>
-    <max_price>789000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Ваз (Lada) Granta, #Club, 1.6 MT (106 л.с.), 2023 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>27393</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>лифтбек</body_style>
-    <vin>XTA219170R0533899</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -6409,10 +6409,10 @@
     <year>2022</year>
     <title>Haval F7x 2022</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XZGFF04A7NA617684/0/full.webp?v=a38cb9ee83c7</image_link>
-    <price>1740000 RUB</price>
-    <sale_price>1740000 RUB</sale_price>
-    <min_price>1740000 RUB</min_price>
-    <max_price>1740000 RUB</max_price>
+    <price>1699000 RUB</price>
+    <sale_price>1699000 RUB</sale_price>
+    <min_price>1699000 RUB</min_price>
+    <max_price>1699000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Haval F7x, 1.5 4WD AMT (150 л.с.), 2022 г.</description>
     <exterior_color>Чёрный</exterior_color>
@@ -7564,7 +7564,7 @@
     <model>Solaris</model>
     <year>2017</year>
     <title>Hyundai Solaris Comfort 2017</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/0/full.webp?v=2d5b0f6acc8b</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/0/full.webp?v=7f7327c20a4f</image_link>
     <price>1290000 RUB</price>
     <sale_price>1290000 RUB</sale_price>
     <min_price>1290000 RUB</min_price>
