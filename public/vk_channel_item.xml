@@ -3775,29 +3775,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XUFJA695JC3051735</id>
-    <link>https://avtosalon2000.ru/cars/chevrolet-cruze-18-at-141-hp-black-2012-used-3c982dde263224e6/</link>
-    <brand>Chevrolet</brand>
-    <model>Cruze</model>
-    <year>2012</year>
-    <title>Chevrolet Cruze 2012</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUFJA695JC3051735/0/full.webp?v=2693f2d7a57c</image_link>
-    <price>550000 RUB</price>
-    <sale_price>550000 RUB</sale_price>
-    <min_price>550000 RUB</min_price>
-    <max_price>550000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Chevrolet Cruze, 1.8 AT (141 л.с.), 2012 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>171334</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>XUFJA695JC3051735</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XUUJC7D81E0004559</id>
     <link>https://avtosalon2000.ru/cars/opel-mokka-14-turbo-at-140-hp-cosmo-grey-2013-used-baaa85e1366e4d98/</link>
     <brand>Opel</brand>
@@ -3932,29 +3909,6 @@
     </mileage>
     <body_style>лифтбек</body_style>
     <vin>XW8AC4NE3JH029569</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XW8AD4NH3EK102813</id>
-    <link>https://avtosalon2000.ru/cars/skoda-rapid-16-mpi-at-105-hp-white-2014-used-a798b26d5102f20b/</link>
-    <brand>Skoda</brand>
-    <model>Rapid</model>
-    <year>2014</year>
-    <title>Skoda Rapid 2014</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AD4NH3EK102813/0/full.webp?v=6e7de0050031</image_link>
-    <price>1150000 RUB</price>
-    <sale_price>1150000 RUB</sale_price>
-    <min_price>1150000 RUB</min_price>
-    <max_price>1150000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Skoda Rapid, 1.6 MPI AT (105 л.с.), 2014 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>108895</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>лифтбек</body_style>
-    <vin>XW8AD4NH3EK102813</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -7587,7 +7541,7 @@
     <model>Solaris</model>
     <year>2017</year>
     <title>Hyundai Solaris Comfort 2017</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/0/full.webp?v=36bb66547e4d</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/0/full.webp?v=74f1e555a2dc</image_link>
     <price>1290000 RUB</price>
     <sale_price>1290000 RUB</sale_price>
     <min_price>1290000 RUB</min_price>
