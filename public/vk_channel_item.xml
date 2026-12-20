@@ -1814,29 +1814,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LB37852D3PS135773</id>
-    <link>https://avtosalon2000.ru/cars/geely-monjaro-20-4wd-at-238-hp-exclusive-emerald-2023-used-5dd762a1ba5ee029/</link>
-    <brand>Geely</brand>
-    <model>Monjaro</model>
-    <year>2023</year>
-    <title>Geely Monjaro Exclusive 2023</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LB37852D3PS135773/0/full.webp?v=04c9864404c5</image_link>
-    <price>3100000 RUB</price>
-    <sale_price>3100000 RUB</sale_price>
-    <min_price>3100000 RUB</min_price>
-    <max_price>3100000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Geely Monjaro, Exclusive, 2.0 4WD AT (238 л.с.), 2023 г.</description>
-    <exterior_color>Зелёный</exterior_color>
-    <mileage>
-      <value>37758</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LB37852D3PS135773</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LGWDCF192TJ712928</id>
     <link>https://avtosalon2000.ru/cars/great-wall-poer-20-td-4wd-mt-163-hp-comfort-gray-2026/</link>
     <brand>Great Wall</brand>
@@ -7518,7 +7495,7 @@
     <model>Solaris</model>
     <year>2017</year>
     <title>Hyundai Solaris Comfort 2017</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/0/full.webp?v=eef8c64ab531</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/0/full.webp?v=2de412db4db6</image_link>
     <price>1290000 RUB</price>
     <sale_price>1290000 RUB</sale_price>
     <min_price>1290000 RUB</min_price>
