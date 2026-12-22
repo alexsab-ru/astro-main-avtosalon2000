@@ -1177,30 +1177,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>ED3A3DKE2TA018090</id>
-    <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-4wd-dct-147-hp-techno-deep-black-2026/</link>
-    <brand>Changan</brand>
-    <model>UNI-S</model>
-    <year>2026</year>
-    <title>Changan UNI-S Техно 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE2TA018090/0/full.webp?v=35eddb29a5c5</image_link>
-    <price>3249900 RUB</price>
-    <sale_price>2989900 RUB</sale_price>
-    <min_price>2989900 RUB</min_price>
-    <max_price>3249900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Changan UNI-S, Техно, 1.5T 4WD DCT (147 л.с.), 2026 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>ED3A3DKE2TA018090</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>ED3A3DKE2TA018185</id>
     <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-4wd-dct-147-hp-techno-zolotoy-2026/</link>
     <brand>Changan</brand>
@@ -1297,37 +1273,13 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>ED3A3DKE5TA019136</id>
-    <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-4wd-dct-147-hp-techno-deep-black-2026/</link>
-    <brand>Changan</brand>
-    <model>UNI-S</model>
-    <year>2026</year>
-    <title>Changan UNI-S Техно 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE5TA019136/0/full.webp?v=3098e9343d1d</image_link>
-    <price>3249900 RUB</price>
-    <sale_price>2989900 RUB</sale_price>
-    <min_price>2989900 RUB</min_price>
-    <max_price>3249900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Changan UNI-S, Техно, 1.5T 4WD DCT (147 л.с.), 2026 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>ED3A3DKE5TA019136</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>ED3A3DKE7TA019042</id>
+    <id>ED3A3DKE5TA026345</id>
     <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-4wd-dct-147-hp-techno-pearl-white-2026/</link>
     <brand>Changan</brand>
     <model>UNI-S</model>
     <year>2026</year>
     <title>Changan UNI-S Техно 2026</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE7TA019042/0/full.webp?v=3e52c715ef50</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE5TA026345/0/full.webp?v=adbf5c7080f5</image_link>
     <price>3249900 RUB</price>
     <sale_price>2989900 RUB</sale_price>
     <min_price>2989900 RUB</min_price>
@@ -1340,7 +1292,55 @@
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
-    <vin>ED3A3DKE7TA019042</vin>
+    <vin>ED3A3DKE5TA026345</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ED3A3DKE6TA020098</id>
+    <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-4wd-dct-147-hp-luxe-star-grey-2026/</link>
+    <brand>Changan</brand>
+    <model>UNI-S</model>
+    <year>2026</year>
+    <title>Changan UNI-S Luxe 2026</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE6TA020098/0/full.webp?v=1873505b54a6</image_link>
+    <price>3079900 RUB</price>
+    <sale_price>2819900 RUB</sale_price>
+    <min_price>2819900 RUB</min_price>
+    <max_price>3079900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Changan UNI-S, Luxe, 1.5T 4WD DCT (147 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ED3A3DKE6TA020098</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ED3A3DKE7TA017114</id>
+    <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-4wd-dct-147-hp-techno-zolotoy-2026/</link>
+    <brand>Changan</brand>
+    <model>UNI-S</model>
+    <year>2026</year>
+    <title>Changan UNI-S Техно 2026</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE7TA017114/0/full.webp?v=d7c129176f84</image_link>
+    <price>3249900 RUB</price>
+    <sale_price>2989900 RUB</sale_price>
+    <min_price>2989900 RUB</min_price>
+    <max_price>3249900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Changan UNI-S, Техно, 1.5T 4WD DCT (147 л.с.), 2026 г.</description>
+    <exterior_color>Золотой</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ED3A3DKE7TA017114</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -1365,6 +1365,54 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>ED3A3DKE7TA019185</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ED3A3DKE8TA021253</id>
+    <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-4wd-dct-147-hp-techno-star-grey-2026/</link>
+    <brand>Changan</brand>
+    <model>UNI-S</model>
+    <year>2026</year>
+    <title>Changan UNI-S Техно 2026</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE8TA021253/0/full.webp?v=3e25b9b99dd7</image_link>
+    <price>3249900 RUB</price>
+    <sale_price>2989900 RUB</sale_price>
+    <min_price>2989900 RUB</min_price>
+    <max_price>3249900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Changan UNI-S, Техно, 1.5T 4WD DCT (147 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ED3A3DKE8TA021253</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ED3A3DKEXTA021285</id>
+    <link>https://avtosalon2000.ru/cars/changan-uni-s-15t-4wd-dct-147-hp-techno-zolotoy-2026/</link>
+    <brand>Changan</brand>
+    <model>UNI-S</model>
+    <year>2026</year>
+    <title>Changan UNI-S Техно 2026</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKEXTA021285/0/full.webp?v=6c34bae8ef63</image_link>
+    <price>3249900 RUB</price>
+    <sale_price>2989900 RUB</sale_price>
+    <min_price>2989900 RUB</min_price>
+    <max_price>3249900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Changan UNI-S, Техно, 1.5T 4WD DCT (147 л.с.), 2026 г.</description>
+    <exterior_color>Золотой</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ED3A3DKEXTA021285</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -2626,6 +2674,28 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>LSGEN54A8MD042622</id>
+    <link>https://avtosalon2000.ru/cars/chevrolet-onix-10-at-116-hp-grey-2020-used-b1aab00e1c6ce3ad/</link>
+    <brand>Chevrolet</brand>
+    <model>Onix</model>
+    <year>2020</year>
+    <title>Chevrolet Onix 2020</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LSGEN54A8MD042622/0/full.webp?v=5fe21d449693</image_link>
+    <price>1320000 RUB</price>
+    <sale_price>1320000 RUB</sale_price>
+    <min_price>1320000 RUB</min_price>
+    <max_price>1320000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Chevrolet Onix, 1.0 AT (116 л.с.), 2020 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>79622</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>LSGEN54A8MD042622</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LVTDB21B3MD024328</id>
     <link>https://avtosalon2000.ru/cars/chery-tiggo-8-pro-16-tgdi-amt-186-hp-ultimate-white-2021-used-12acfdc0d1053343/</link>
     <brand>Chery</brand>
@@ -2764,29 +2834,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LVVDD21B5RD045545</id>
-    <link>https://avtosalon2000.ru/cars/omoda-c5-16-tgdi-4wd-dct-150-hp-blue-2024-used-90dd57724de3f210/</link>
-    <brand>Omoda</brand>
-    <model>C5</model>
-    <year>2024</year>
-    <title>Omoda C5 2024</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDD21B5RD045545/0/full.webp?v=866b56c7a15c</image_link>
-    <price>1781000 RUB</price>
-    <sale_price>1781000 RUB</sale_price>
-    <min_price>1781000 RUB</min_price>
-    <max_price>1781000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Omoda C5, 1.6 TGDI 4WD DCT (150 л.с.), 2024 г.</description>
-    <exterior_color>Голубой</exterior_color>
-    <mileage>
-      <value>9658</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LVVDD21B5RD045545</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>MX1PV81FDNK058020</id>
     <link>https://avtosalon2000.ru/cars/kia-sportage-25-4wd-at-190-hp-prestige-modern-black-2022-used-9798d74b8b1f9823/</link>
     <brand>Kia</brand>
@@ -2902,29 +2949,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>SALLMAMH4CA373810</id>
-    <link>https://avtosalon2000.ru/cars/land-rover-range-rover-44-td-at-313-hp-westminster-white-2012-used-9652456eaf4d990d/</link>
-    <brand>Land Rover</brand>
-    <model>Range Rover</model>
-    <year>2012</year>
-    <title>Land Rover Range Rover Westminster 2012</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/SALLMAMH4CA373810/0/full.webp?v=3e0e35d5ad5d</image_link>
-    <price>2750000 RUB</price>
-    <sale_price>2750000 RUB</sale_price>
-    <min_price>2750000 RUB</min_price>
-    <max_price>2750000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Land Rover Range Rover, Westminster, 4.4 TD AT (313 л.с.), 2012 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>260718</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>SALLMAMH4CA373810</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>SJNFAAJ10U2485162</id>
     <link>https://avtosalon2000.ru/cars/nissan-qashqai-16-cvt-117-hp-360-red-2012-used-6e9a0a2df3a67492/</link>
     <brand>Nissan</brand>
@@ -3014,29 +3038,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>SJNFBAF15U8016665</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>VF1RFD00961063290</id>
-    <link>https://avtosalon2000.ru/cars/renault-talisman-16-d-amt-130-hp-blue-2018-used-b999144079943e93/</link>
-    <brand>Renault</brand>
-    <model>Talisman</model>
-    <year>2018</year>
-    <title>Renault Talisman 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/VF1RFD00961063290/0/full.webp?v=304ea7aaccae</image_link>
-    <price>1500000 RUB</price>
-    <sale_price>1500000 RUB</sale_price>
-    <min_price>1500000 RUB</min_price>
-    <max_price>1500000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Renault Talisman, 1.6 D AMT (130 л.с.), 2018 г.</description>
-    <exterior_color>Синий</exterior_color>
-    <mileage>
-      <value>177054</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>wagon</body_style>
-    <vin>VF1RFD00961063290</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -3520,6 +3521,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XTA219040T1203500</id>
+    <link>https://avtosalon2000.ru/cars/vaz-lada-granta-16-mt-90-hp-luxe-silver-2025-used-1d7eaf14be4915a7/</link>
+    <brand>Ваз (Lada)</brand>
+    <model>Granta</model>
+    <year>2025</year>
+    <title>Ваз (Lada) Granta Luxe 2025</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219040T1203500/0/full.webp?v=62e3407d699e</image_link>
+    <price>820000 RUB</price>
+    <sale_price>820000 RUB</sale_price>
+    <min_price>820000 RUB</min_price>
+    <max_price>820000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Ваз (Lada) Granta, Luxe, 1.6 MT (90 л.с.), 2025 г.</description>
+    <exterior_color>Серебряный</exterior_color>
+    <mileage>
+      <value>8727</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>XTA219040T1203500</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XTA219070J0556251</id>
     <link>https://avtosalon2000.ru/cars/vaz-lada-granta-16-mt-106-hp-comfort-optima-silver-2018-used-03ff640866826922/</link>
     <brand>Ваз (Lada)</brand>
@@ -3727,6 +3751,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XUFTF69EJDN012681</id>
+    <link>https://avtosalon2000.ru/cars/chevrolet-aveo-16-mt-115-hp-lt-black-2013-used-5c161466c317ec85/</link>
+    <brand>Chevrolet</brand>
+    <model>Aveo</model>
+    <year>2013</year>
+    <title>Chevrolet Aveo LT 2013</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUFTF69EJDN012681/0/full.webp?v=78cb1c27bc2c</image_link>
+    <price>690000 RUB</price>
+    <sale_price>690000 RUB</sale_price>
+    <min_price>690000 RUB</min_price>
+    <max_price>690000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Chevrolet Aveo, LT, 1.6 MT (115 л.с.), 2013 г.</description>
+    <exterior_color>Чёрный</exterior_color>
+    <mileage>
+      <value>121579</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>XUFTF69EJDN012681</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XUUJC7D81E0004559</id>
     <link>https://avtosalon2000.ru/cars/opel-mokka-14-turbo-at-140-hp-cosmo-grey-2013-used-baaa85e1366e4d98/</link>
     <brand>Opel</brand>
@@ -3838,6 +3885,29 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>XW7RDREV60S032582</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XW8AC4NE0GH010924</id>
+    <link>https://avtosalon2000.ru/cars/skoda-octavia-14-tsi-mt-150-hp-ambition-white-2015-used-08adb386d6a454bc/</link>
+    <brand>Skoda</brand>
+    <model>Octavia</model>
+    <year>2015</year>
+    <title>Skoda Octavia Ambition 2015</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AC4NE0GH010924/0/full.webp?v=620429ac453e</image_link>
+    <price>1390000 RUB</price>
+    <sale_price>1390000 RUB</sale_price>
+    <min_price>1390000 RUB</min_price>
+    <max_price>1390000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Skoda Octavia, Ambition, 1.4 TSI MT (150 л.с.), 2015 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>148365</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>лифтбек</body_style>
+    <vin>XW8AC4NE0GH010924</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -4094,6 +4164,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XWEGU411BK0013183</id>
+    <link>https://avtosalon2000.ru/cars/kia-optima-20-mpi-at-150-hp-prestige-blue-2019-used-f3913d302326ccea/</link>
+    <brand>Kia</brand>
+    <model>Optima</model>
+    <year>2019</year>
+    <title>Kia Optima Prestige 2019</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEGU411BK0013183/0/full.webp?v=1f1aec62ae00</image_link>
+    <price>2150000 RUB</price>
+    <sale_price>2150000 RUB</sale_price>
+    <min_price>2150000 RUB</min_price>
+    <max_price>2150000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Kia Optima, Prestige, 2.0 MPI AT (150 л.с.), 2019 г.</description>
+    <exterior_color>Синий</exterior_color>
+    <mileage>
+      <value>112526</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>XWEGU411BK0013183</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XWEHM512AJ0010431</id>
     <link>https://avtosalon2000.ru/cars/kia-ceed-16-mt-130-hp-comfort-white-2017-used-b794d0bc961db2a9/</link>
     <brand>Kia</brand>
@@ -4113,29 +4206,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>XWEHM512AJ0010431</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XWEJ3813BM0016186</id>
-    <link>https://avtosalon2000.ru/cars/hyundai-tucson-20-at-150-hp-lifestyle-white-2020-used-500cbc255d005fa5/</link>
-    <brand>Hyundai</brand>
-    <model>Tucson</model>
-    <year>2020</year>
-    <title>Hyundai Tucson Lifestyle 2020</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEJ3813BM0016186/0/full.webp?v=e6478f9cb0ad</image_link>
-    <price>2160000 RUB</price>
-    <sale_price>2160000 RUB</sale_price>
-    <min_price>2160000 RUB</min_price>
-    <max_price>2160000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Hyundai Tucson, Lifestyle, 2.0 AT (150 л.с.), 2020 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>102318</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XWEJ3813BM0016186</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -7245,6 +7315,52 @@
       <unit>KM</unit>
     </mileage>
     <vin>Z94C251BBLR067784</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Z94CB41ABHR436695</id>
+    <link>https://avtosalon2000.ru/cars/kia-rio-14-at-107-hp-comfort-audio-silver-2017-used-802824054cd84127/</link>
+    <brand>Kia</brand>
+    <model>Rio</model>
+    <year>2017</year>
+    <title>Kia Rio Comfort Аудио 2017</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41ABHR436695/0/full.webp?v=5296d6f67e54</image_link>
+    <price>680000 RUB</price>
+    <sale_price>680000 RUB</sale_price>
+    <min_price>680000 RUB</min_price>
+    <max_price>680000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Kia Rio, Comfort Аудио, 1.4 AT (107 л.с.), 2017 г.</description>
+    <exterior_color>Серебряный</exterior_color>
+    <mileage>
+      <value>243437</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>Z94CB41ABHR436695</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Z94CB41BAGR357255</id>
+    <link>https://avtosalon2000.ru/cars/kia-rio-16-mt-123-hp-luxe-red-2015-used-e1fc490ece934b9c/</link>
+    <brand>Kia</brand>
+    <model>Rio</model>
+    <year>2015</year>
+    <title>Kia Rio Luxe 2015</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41BAGR357255/0/full.webp?v=2da8948c85df</image_link>
+    <price>690000 RUB</price>
+    <sale_price>690000 RUB</sale_price>
+    <min_price>690000 RUB</min_price>
+    <max_price>690000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Kia Rio, Luxe, 1.6 MT (123 л.с.), 2015 г.</description>
+    <exterior_color>Красный</exterior_color>
+    <mileage>
+      <value>202514</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>Z94CB41BAGR357255</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
