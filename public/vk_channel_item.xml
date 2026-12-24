@@ -3918,10 +3918,10 @@
     <year>2018</year>
     <title>Skoda Octavia Hockey Edition 2018</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AC4NE3JH029569/0/full.webp?v=85c678fb385a</image_link>
-    <price>1720000 RUB</price>
-    <sale_price>1720000 RUB</sale_price>
-    <min_price>1720000 RUB</min_price>
-    <max_price>1720000 RUB</max_price>
+    <price>1690000 RUB</price>
+    <sale_price>1690000 RUB</sale_price>
+    <min_price>1690000 RUB</min_price>
+    <max_price>1690000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Skoda Octavia, Hockey Edition, 1.4 TSI DSG (150 л.с.), 2018 г.</description>
     <exterior_color>Белый</exterior_color>
@@ -4138,29 +4138,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>XWEE3811DLC002230</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XWEFX411BJC006773</id>
-    <link>https://avtosalon2000.ru/cars/kia-cerato-16-at-130-hp-prestige-black-2018-used-52ee293d3d7401c4/</link>
-    <brand>Kia</brand>
-    <model>Cerato</model>
-    <year>2018</year>
-    <title>Kia Cerato Prestige 2018</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/0/full.webp?v=f671a2c4bd8f</image_link>
-    <price>1350000 RUB</price>
-    <sale_price>1350000 RUB</sale_price>
-    <min_price>1350000 RUB</min_price>
-    <max_price>1350000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Kia Cerato, Prestige, 1.6 AT (130 л.с.), 2018 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>140480</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>XWEFX411BJC006773</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>

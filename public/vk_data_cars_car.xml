@@ -57,6 +57,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/5LMJJ3LT2NEL07715/36/full.webp?v=db6d8f0ece5c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/5LMJJ3LT2NEL07715/37/full.webp?v=74111933b495</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/5LMJJ3LT2NEL07715/38/full.webp?v=1840fd2e4bd2</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/5LMJJ3LT2NEL07715/39/full.webp?v=dd9fdb0da2a5</image>
       </images>
     </car>
     <car>
@@ -2168,6 +2169,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE0TA016743/35/full.webp?v=4f42ba2ea834</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE0TA016743/36/full.webp?v=4d31bce6ba1b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE0TA016743/37/full.webp?v=0c11f9f269c2</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE0TA016743/38/full.webp?v=c215132669e2</image>
       </images>
     </car>
     <car>
@@ -2313,6 +2315,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE2TA013505/25/full.webp?v=79a10e5a2364</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE2TA013505/26/full.webp?v=5074832fe93f</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE2TA013505/27/full.webp?v=9fc2ace5788e</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE2TA013505/28/full.webp?v=fe3e5c7753e2</image>
       </images>
     </car>
     <car>
@@ -2360,6 +2363,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE2TA018185/25/full.webp?v=988f04d59a18</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE2TA018185/26/full.webp?v=a43854cb3d3c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE2TA018185/27/full.webp?v=4f36b2e2f9de</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE2TA018185/28/full.webp?v=bac01d54d635</image>
       </images>
     </car>
     <car>
@@ -2463,6 +2467,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE3TA018034/36/full.webp?v=9ddc8915c633</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE3TA018034/37/full.webp?v=a70e3281ecde</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE3TA018034/38/full.webp?v=106f8fd92ada</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE3TA018034/39/full.webp?v=ac366c5813c3</image>
       </images>
     </car>
     <car>
@@ -2505,6 +2510,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE5TA026345/0/full.webp?v=adbf5c7080f5</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE5TA026345/1/full.webp?v=1c73327976ce</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE5TA026345/2/full.webp?v=6cedda899213</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE5TA026345/3/full.webp?v=8f3a8a459b31</image>
       </images>
     </car>
     <car>
@@ -2526,6 +2532,7 @@
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE6TA020098/0/full.webp?v=e8158f39153c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE6TA020098/1/full.webp?v=b3268d26f993</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE6TA020098/2/full.webp?v=809f9e25507c</image>
       </images>
     </car>
     <car>
@@ -2548,6 +2555,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE7TA017114/0/full.webp?v=d7c129176f84</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE7TA017114/1/full.webp?v=8b4bd6dcf108</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE7TA017114/2/full.webp?v=d616565367db</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE7TA017114/3/full.webp?v=433fca388465</image>
       </images>
     </car>
     <car>
@@ -2643,6 +2651,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKEXTA021285/0/full.webp?v=6c34bae8ef63</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKEXTA021285/1/full.webp?v=ec3182619f46</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKEXTA021285/2/full.webp?v=d2d1995127cf</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKEXTA021285/3/full.webp?v=3bcd2154b25d</image>
       </images>
     </car>
     <car>
@@ -2667,6 +2676,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3BSE2E4TA005032/2/full.webp?v=345acab9048c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3BSE2E4TA005032/3/full.webp?v=33ab3eb85c09</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3BSE2E4TA005032/4/full.webp?v=6e8228ba6786</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3BSE2E4TA005032/5/full.webp?v=a02a9620ce8f</image>
       </images>
     </car>
     <car>
@@ -2815,6 +2825,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0T0011562/17/full.webp?v=840565d165c7</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0T0011562/18/full.webp?v=2522971b2183</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0T0011562/19/full.webp?v=aee832ccd2dc</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0T0011562/20/full.webp?v=911583d804a5</image>
       </images>
     </car>
     <car>
@@ -2963,6 +2974,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM7S0001383/32/full.webp?v=8c7afe7fa05f</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM7S0001383/33/full.webp?v=063d91b561bc</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM7S0001383/34/full.webp?v=cb194d8a5a22</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM7S0001383/35/full.webp?v=df5808efb53e</image>
       </images>
     </car>
     <car>
@@ -3096,6 +3108,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/HJRPBGFB2RB190455/14/full.webp?v=394e50497aa2</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/HJRPBGFB2RB190455/15/full.webp?v=dc3c08e1f2f8</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/HJRPBGFB2RB190455/16/full.webp?v=04b166ebc7a6</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/HJRPBGFB2RB190455/17/full.webp?v=58d795af50c8</image>
       </images>
     </car>
     <car>
@@ -3629,6 +3642,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LJ11PAB51RC020554/19/full.webp?v=44a6e4aed83f</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LJ11PAB51RC020554/20/full.webp?v=2ebe5bfa226a</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LJ11PAB51RC020554/21/full.webp?v=a72fce5d5e0a</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LJ11PAB51RC020554/22/full.webp?v=356e7c13f57f</image>
       </images>
     </car>
     <car>
@@ -3687,6 +3701,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SA701427/36/full.webp?v=1caa9e9418ee</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SA701427/37/full.webp?v=5036945c4107</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SA701427/38/full.webp?v=4629eb6220f0</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SA701427/39/full.webp?v=8c7bdafb10f0</image>
       </images>
     </car>
     <car>
@@ -4297,6 +4312,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E3TL223206/25/full.webp?v=4a17b8f7e4a0</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E3TL223206/26/full.webp?v=947177eb10d4</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E3TL223206/27/full.webp?v=c7c98f112745</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E3TL223206/28/full.webp?v=23797275d3ec</image>
       </images>
     </car>
     <car>
@@ -4344,6 +4360,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E4TL215034/25/full.webp?v=35f8ee925968</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E4TL215034/26/full.webp?v=eaa0ad8bcf15</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E4TL215034/27/full.webp?v=0f1d8bba157a</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E4TL215034/28/full.webp?v=50c4f6aaf6c2</image>
       </images>
     </car>
     <car>
@@ -4545,6 +4562,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A2DJW0TA201594/32/full.webp?v=7491809e6e2d</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A2DJW0TA201594/33/full.webp?v=11771e9417ab</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A2DJW0TA201594/34/full.webp?v=16da86230b87</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A2DJW0TA201594/35/full.webp?v=b041ba5318eb</image>
       </images>
     </car>
     <car>
@@ -4603,6 +4621,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKE9TA213424/36/full.webp?v=d9e5675cf0f7</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKE9TA213424/37/full.webp?v=80a6fc8214b2</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKE9TA213424/38/full.webp?v=b315a208c376</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKE9TA213424/39/full.webp?v=96f1be61b535</image>
       </images>
     </car>
     <car>
@@ -4739,6 +4758,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR2SA005435/17/full.webp?v=3b156cf025b4</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR2SA005435/18/full.webp?v=9d86c1619e24</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR2SA005435/19/full.webp?v=c8401c64a1ff</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR2SA005435/20/full.webp?v=0b95a2dd7804</image>
       </images>
     </car>
     <car>
@@ -4778,6 +4798,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR4SA004562/17/full.webp?v=da8abf74e30b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR4SA004562/18/full.webp?v=2e99c2ba3e5f</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR4SA004562/19/full.webp?v=509de0bc2a0e</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR4SA004562/20/full.webp?v=9c1c4e57197e</image>
       </images>
     </car>
     <car>
@@ -5015,6 +5036,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2T0TG801270/25/full.webp?v=384b161c3e75</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2T0TG801270/26/full.webp?v=22a90f560d85</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2T0TG801270/27/full.webp?v=4707dfdb76ce</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2T0TG801270/28/full.webp?v=c0594a5f8628</image>
       </images>
     </car>
     <car>
@@ -5036,6 +5058,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LSGEN54A8MD042622/0/full.webp?v=5fe21d449693</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LSGEN54A8MD042622/1/full.webp?v=987683f1299e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LSGEN54A8MD042622/2/full.webp?v=94537a48db8c</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LSGEN54A8MD042622/3/full.webp?v=7e725fa56c07</image>
       </images>
     </car>
     <car>
@@ -5252,6 +5275,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDC21B2PD307635/18/full.webp?v=3ff49bc0bb04</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDC21B2PD307635/19/full.webp?v=83de3827c863</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDC21B2PD307635/20/full.webp?v=2a5bc1834c22</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDC21B2PD307635/21/full.webp?v=ff2488befdfc</image>
       </images>
     </car>
     <car>
@@ -5814,6 +5838,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/WP1AG2955NLB36123/33/full.webp?v=d3c9c8178223</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/WP1AG2955NLB36123/34/full.webp?v=2c0d96abf784</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/WP1AG2955NLB36123/35/full.webp?v=234b5121f964</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/WP1AG2955NLB36123/36/full.webp?v=778112a99847</image>
       </images>
     </car>
     <car>
@@ -5896,6 +5921,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/WVWZZZAUZJP630939/19/full.webp?v=b691bbc19691</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/WVWZZZAUZJP630939/20/full.webp?v=83321ea3b37b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/WVWZZZAUZJP630939/21/full.webp?v=a1a59f7dbec0</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/WVWZZZAUZJP630939/22/full.webp?v=83b21ad22631</image>
       </images>
     </car>
     <car>
@@ -6347,6 +6373,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/X9FLXXEEBLDU88792/2/full.webp?v=29f100027308</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/X9FLXXEEBLDU88792/3/full.webp?v=503b12268968</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/X9FLXXEEBLDU88792/4/full.webp?v=fbd9991eca7b</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/X9FLXXEEBLDU88792/5/full.webp?v=aaef5e220fa9</image>
       </images>
     </car>
     <car>
@@ -6510,6 +6537,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219040T1203500/0/full.webp?v=62e3407d699e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219040T1203500/1/full.webp?v=3709c460e7f2</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219040T1203500/2/full.webp?v=b7bb34ba92fb</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219040T1203500/3/full.webp?v=8656dce14b11</image>
       </images>
     </car>
     <car>
@@ -6579,6 +6607,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219070N0820304/11/full.webp?v=710da7b10122</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219070N0820304/12/full.webp?v=2bfe4cf5f12e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219070N0820304/13/full.webp?v=ad9a4a54bea5</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219070N0820304/14/full.webp?v=d600ce12d8b2</image>
       </images>
     </car>
     <car>
@@ -6859,6 +6888,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUFTF69EJDN012681/0/full.webp?v=78cb1c27bc2c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUFTF69EJDN012681/1/full.webp?v=9d3763c47673</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUFTF69EJDN012681/2/full.webp?v=c56e847f7d1b</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUFTF69EJDN012681/3/full.webp?v=520ee7d9c007</image>
       </images>
     </car>
     <car>
@@ -7083,6 +7113,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AC4NE0GH010924/0/full.webp?v=620429ac453e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AC4NE0GH010924/1/full.webp?v=027f163e5536</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AC4NE0GH010924/2/full.webp?v=b05d34fa9678</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AC4NE0GH010924/3/full.webp?v=9749147439a8</image>
       </images>
     </car>
     <car>
@@ -7092,8 +7123,8 @@
       <folder_id>Octavia</folder_id>
       <year>2018</year>
       <vin>XW8AC4NE3JH029569</vin>
-      <price>1720000</price>
-      <sale_price>1720000</sale_price>
+      <price>1690000</price>
+      <sale_price>1690000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>0</max_benefit>
@@ -7202,6 +7233,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ5NZJG212066/14/full.webp?v=aeb27123684b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ5NZJG212066/15/full.webp?v=06034a281fc1</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ5NZJG212066/16/full.webp?v=74cac7ed240f</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ5NZJG212066/17/full.webp?v=ae7106ca6c72</image>
       </images>
     </car>
     <car>
@@ -7348,6 +7380,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ61ZKG000063/2/full.webp?v=45144ceba4c6</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ61ZKG000063/3/full.webp?v=c0b905e36858</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ61ZKG000063/4/full.webp?v=e38e8e9cd245</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ61ZKG000063/5/full.webp?v=ecf3fc07efbf</image>
       </images>
     </car>
     <car>
@@ -7452,6 +7485,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEE251ADJ0000518/36/full.webp?v=4f837cdb5a58</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEE251ADJ0000518/37/full.webp?v=9e8b56ea0770</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEE251ADJ0000518/38/full.webp?v=3829e1fec722</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEE251ADJ0000518/39/full.webp?v=16816ce302d5</image>
       </images>
     </car>
     <car>
@@ -7497,44 +7531,6 @@
       </images>
     </car>
     <car>
-      <unique_id>XWEFX411BJC006773</unique_id>
-      <url>https://avtosalon2000.ru/cars/kia-cerato-16-at-130-hp-prestige-black-2018-used-52ee293d3d7401c4/</url>
-      <mark_id>Kia</mark_id>
-      <folder_id>Cerato</folder_id>
-      <year>2018</year>
-      <vin>XWEFX411BJC006773</vin>
-      <price>1350000</price>
-      <sale_price>1350000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>черный</color>
-      <body_type>Седан</body_type>
-      <run>140480</run>
-      <description>Автомобиль Kia Cerato, Prestige, 1.6 AT (130 л.с.), 2018 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/0/full.webp?v=f671a2c4bd8f</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/1/full.webp?v=526a27cf6877</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/2/full.webp?v=09236126783b</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/3/full.webp?v=8720b003663b</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/4/full.webp?v=408d2cf2d368</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/5/full.webp?v=4cc34577e0de</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/6/full.webp?v=12a2e5411976</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/7/full.webp?v=0f4f953bb742</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/8/full.webp?v=9b2f233665e6</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/9/full.webp?v=3b720ef82397</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/10/full.webp?v=2df7f99835e0</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/11/full.webp?v=92732306bf9c</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/12/full.webp?v=da55ef339fbb</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/13/full.webp?v=8cf499d4699b</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/14/full.webp?v=f521f92151ec</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/15/full.webp?v=88446d596a1e</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/16/full.webp?v=5ffd56d0933d</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/17/full.webp?v=0180600edaaa</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEFX411BJC006773/18/full.webp?v=83af616b116a</image>
-      </images>
-    </car>
-    <car>
       <unique_id>XWEGU411BK0013183</unique_id>
       <url>https://avtosalon2000.ru/cars/kia-optima-20-mpi-at-150-hp-prestige-blue-2019-used-f3913d302326ccea/</url>
       <mark_id>Kia</mark_id>
@@ -7554,6 +7550,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEGU411BK0013183/0/full.webp?v=1f1aec62ae00</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEGU411BK0013183/1/full.webp?v=24b573172175</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEGU411BK0013183/2/full.webp?v=d834110dd906</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEGU411BK0013183/3/full.webp?v=9705d6d1b678</image>
       </images>
     </car>
     <car>
@@ -7963,6 +7960,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWERH81BHM0000616/32/full.webp?v=9330b5c529c0</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWERH81BHM0000616/33/full.webp?v=06ba253cbcaf</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWERH81BHM0000616/34/full.webp?v=4204d110437c</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWERH81BHM0000616/35/full.webp?v=02a55b2ada1d</image>
       </images>
     </car>
     <car>
@@ -8056,6 +8054,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWFFN9E51C0000692/20/full.webp?v=f63f6265f7fc</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWFFN9E51C0000692/21/full.webp?v=379e26bec230</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWFFN9E51C0000692/22/full.webp?v=39344515086f</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWFFN9E51C0000692/23/full.webp?v=3ad31ffcf14b</image>
       </images>
     </car>
     <car>
@@ -8100,6 +8099,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A0TA508088/22/full.webp?v=a02ef7ce141d</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A0TA508088/23/full.webp?v=f2101b1f162e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A0TA508088/24/full.webp?v=65959f3490aa</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A0TA508088/25/full.webp?v=ac497b627193</image>
       </images>
     </car>
     <car>
@@ -8145,6 +8145,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A0TA508284/23/full.webp?v=8bbd07e72854</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A0TA508284/24/full.webp?v=aaaf73cc2a0e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A0TA508284/25/full.webp?v=7e073b78bc55</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A0TA508284/26/full.webp?v=19c00bc8a6c3</image>
       </images>
     </car>
     <car>
@@ -8353,6 +8354,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A2TA595119/12/full.webp?v=e0ed4e949cbb</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A2TA595119/13/full.webp?v=cca89319e90d</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A2TA595119/14/full.webp?v=df187f53b74f</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A2TA595119/15/full.webp?v=8e91e71b7337</image>
       </images>
     </car>
     <car>
@@ -8395,6 +8397,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A3TA508070/20/full.webp?v=f8da5144d2c0</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A3TA508070/21/full.webp?v=ad0ffeec2f9b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A3TA508070/22/full.webp?v=17e33b7488f3</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A3TA508070/23/full.webp?v=0d9bb1ccb5c2</image>
       </images>
     </car>
     <car>
@@ -8448,6 +8451,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A3TA596912/31/full.webp?v=f0c6c85295fd</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A3TA596912/32/full.webp?v=6f074eeea87e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A3TA596912/33/full.webp?v=0df7fa125284</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A3TA596912/34/full.webp?v=453a3e01963f</image>
       </images>
     </car>
     <car>
@@ -8538,6 +8542,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A4TA507235/22/full.webp?v=8567bbc36edf</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A4TA507235/23/full.webp?v=617f7e6a7c8e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A4TA507235/24/full.webp?v=121a3ce46369</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A4TA507235/25/full.webp?v=52e99dd52c1d</image>
       </images>
     </car>
     <car>
@@ -8572,6 +8577,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A5TA509141/12/full.webp?v=e8e71ac11aae</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A5TA509141/13/full.webp?v=2eec49aa7b79</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A5TA509141/14/full.webp?v=78aafb072710</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A5TA509141/15/full.webp?v=e946d6cbb8ee</image>
       </images>
     </car>
     <car>
@@ -8677,6 +8683,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A6TA503641/32/full.webp?v=5de134d9908f</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A6TA503641/33/full.webp?v=3f9a7be86b34</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A6TA503641/34/full.webp?v=f4961a9ac3e9</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A6TA503641/35/full.webp?v=86185c93e394</image>
       </images>
     </car>
     <car>
@@ -8711,6 +8718,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A6TA594023/12/full.webp?v=b073e307f9a4</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A6TA594023/13/full.webp?v=940989c8d75e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A6TA594023/14/full.webp?v=234602becbb3</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A6TA594023/15/full.webp?v=4a639f564502</image>
       </images>
     </car>
     <car>
@@ -10165,6 +10173,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A2TA588885/12/full.webp?v=a3eb27dbd51c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A2TA588885/13/full.webp?v=2597d4adf139</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A2TA588885/14/full.webp?v=418adb047004</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A2TA588885/15/full.webp?v=79268184df4f</image>
       </images>
     </car>
     <car>
@@ -10218,6 +10227,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A3TA502497/31/full.webp?v=9e9220d27e44</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A3TA502497/32/full.webp?v=ff50500e142b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A3TA502497/33/full.webp?v=488b7be0a7cc</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A3TA502497/34/full.webp?v=6b9c263f39fc</image>
       </images>
     </car>
     <car>
@@ -10530,6 +10540,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A3TA596736/34/full.webp?v=1979f4e99238</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A3TA596736/35/full.webp?v=49a565d32e4a</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A3TA596736/36/full.webp?v=802e864c65ae</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A3TA596736/37/full.webp?v=2c30996ae104</image>
       </images>
     </car>
     <car>
@@ -10759,6 +10770,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA599077/12/full.webp?v=1ab1168504e2</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA599077/13/full.webp?v=a6e5c83a9d51</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA599077/14/full.webp?v=cfe5c2b6a46d</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA599077/15/full.webp?v=3750b0b07333</image>
       </images>
     </car>
     <car>
@@ -10837,6 +10849,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A6TA598173/12/full.webp?v=2cac9d024e09</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A6TA598173/13/full.webp?v=76f6037f94a0</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A6TA598173/14/full.webp?v=dc2c43305d02</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A6TA598173/15/full.webp?v=a780c3493357</image>
       </images>
     </car>
     <car>
@@ -10941,6 +10954,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A8TA500678/30/full.webp?v=4ac6fc006265</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A8TA500678/31/full.webp?v=241021db4d0b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A8TA500678/32/full.webp?v=14c8361adee8</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A8TA500678/33/full.webp?v=3a360284771d</image>
       </images>
     </car>
     <car>
@@ -11121,6 +11135,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA502061/30/full.webp?v=ed98890f21ba</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA502061/31/full.webp?v=1045ee387cbd</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA502061/32/full.webp?v=9fcab04ccc29</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA502061/33/full.webp?v=26da3290a6bb</image>
       </images>
     </car>
     <car>
@@ -11228,6 +11243,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA503291/31/full.webp?v=c07cd5b815c6</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA503291/32/full.webp?v=983f681f2452</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA503291/33/full.webp?v=60037ebcd9c5</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA503291/34/full.webp?v=ddc2632d2c4f</image>
       </images>
     </car>
     <car>
@@ -11357,6 +11373,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA590030/12/full.webp?v=b18b6d2b06af</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA590030/13/full.webp?v=157cb4f5f305</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA590030/14/full.webp?v=64bb1f76abae</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA590030/15/full.webp?v=3d8f117dce91</image>
       </images>
     </car>
     <car>
@@ -11612,6 +11629,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA321840/28/full.webp?v=47bf1c6c35d9</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA321840/29/full.webp?v=eac14e6d84d4</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA321840/30/full.webp?v=1797dbd8662b</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA321840/31/full.webp?v=6ee3a342a78b</image>
       </images>
     </car>
     <car>
@@ -11808,6 +11826,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA943984/12/full.webp?v=b5d5dd108967</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA943984/13/full.webp?v=c812d1eb85a8</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA943984/14/full.webp?v=3887623830de</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA943984/15/full.webp?v=b98be7af9aa1</image>
       </images>
     </car>
     <car>
@@ -12125,6 +12144,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A6TA309691/36/full.webp?v=92223923372b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A6TA309691/37/full.webp?v=b5d102b2a48c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A6TA309691/38/full.webp?v=80766d43af7d</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A6TA309691/39/full.webp?v=908eebb4d248</image>
       </images>
     </car>
     <car>
@@ -12334,6 +12354,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A8TA938353/26/full.webp?v=b878173c87f0</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A8TA938353/27/full.webp?v=35271058747c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A8TA938353/28/full.webp?v=d799397f37b5</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A8TA938353/29/full.webp?v=747ccbfe2f81</image>
       </images>
     </car>
     <car>
@@ -12478,6 +12499,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA309466/28/full.webp?v=2a3370cb594b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA309466/29/full.webp?v=f65a7f86b5fa</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA309466/30/full.webp?v=76d35e3cbd74</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA309466/31/full.webp?v=de4b024cba39</image>
       </images>
     </car>
     <car>
@@ -12532,6 +12554,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA309693/32/full.webp?v=87d3a4209068</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA309693/33/full.webp?v=17ba82a77f3e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA309693/34/full.webp?v=742391f836d4</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06AXTA309693/35/full.webp?v=af58f1493c4d</image>
       </images>
     </car>
     <car>
@@ -12809,6 +12832,7 @@
       <description>Автомобиль Ford Focus, Titanium, 1.6 PowerShift (125 л.с.), 2018 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F5XXEEC5JL46577/0/full.webp?v=de91801ae89d</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F5XXEEC5JL46577/1/full.webp?v=c37ba78155fc</image>
       </images>
     </car>
     <car>
@@ -12829,6 +12853,7 @@
       <description>Автомобиль Ford Focus, 1.5 EcoBoost AT (150 л.с.), 2017 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F6XXEEC6HA35934/0/full.webp?v=e56440cb6c05</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F6XXEEC6HA35934/1/full.webp?v=373ea1970b31</image>
       </images>
     </car>
     <car>
@@ -13048,6 +13073,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NBBNY51CS000427/28/full.webp?v=3520d02b301d</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NBBNY51CS000427/29/full.webp?v=e4a2a7db07c5</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NBBNY51CS000427/30/full.webp?v=65ac98dc7bd4</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NBBNY51CS000427/31/full.webp?v=6f3e969510eb</image>
       </images>
     </car>
     <car>
@@ -13162,6 +13188,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/2/full.webp?v=9c6dcca83ea6</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/3/full.webp?v=7b1ccced5ff5</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/4/full.webp?v=801ed5197229</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/5/full.webp?v=e2538c98132a</image>
       </images>
     </car>
     <car>
@@ -13198,6 +13225,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTBNT32ES145399/14/full.webp?v=0fb36477aca3</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTBNT32ES145399/15/full.webp?v=f9d4b07fa41b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTBNT32ES145399/16/full.webp?v=283482dce676</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTBNT32ES145399/17/full.webp?v=9e927eb7d3e7</image>
       </images>
     </car>
     <car>
@@ -13456,6 +13484,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41ABHR436695/0/full.webp?v=5296d6f67e54</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41ABHR436695/1/full.webp?v=796d187628e9</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41ABHR436695/2/full.webp?v=c6fc0bb014f0</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41ABHR436695/3/full.webp?v=b5b94b7d6c68</image>
       </images>
     </car>
     <car>
@@ -13478,6 +13507,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41BAGR357255/0/full.webp?v=2da8948c85df</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41BAGR357255/1/full.webp?v=51b21080a08e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41BAGR357255/2/full.webp?v=5d33a3cd1562</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41BAGR357255/3/full.webp?v=56b230d5db13</image>
       </images>
     </car>
     <car>
@@ -13576,6 +13606,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/2/full.webp?v=c85dd83b7bc6</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/3/full.webp?v=c4cad3f3b835</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/4/full.webp?v=75dace94b30e</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/5/full.webp?v=cf0a85750d62</image>
       </images>
     </car>
     <car>
@@ -13703,6 +13734,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z9M1679595L003829/30/full.webp?v=470573551c6b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z9M1679595L003829/31/full.webp?v=73c7d186ef58</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z9M1679595L003829/32/full.webp?v=7b94c8b187f0</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z9M1679595L003829/33/full.webp?v=d4958dd444f6</image>
       </images>
     </car>
   </cars>
