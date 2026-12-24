@@ -7433,6 +7433,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>Z94G2813DMR273259</id>
+    <link>https://avtosalon2000.ru/cars/hyundai-creta-20-4wd-at-150-hp-grey-2020-used-e9c7098a2d50b987/</link>
+    <brand>Hyundai</brand>
+    <model>Creta</model>
+    <year>2020</year>
+    <title>Hyundai Creta 2020</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94G2813DMR273259/0/full.webp?v=db9566451e73</image_link>
+    <price>1990000 RUB</price>
+    <sale_price>1990000 RUB</sale_price>
+    <min_price>1990000 RUB</min_price>
+    <max_price>1990000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Hyundai Creta, 2.0 4WD AT (150 л.с.), 2020 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>94900</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Z94G2813DMR273259</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>Z94K241BBJR012471</id>
     <link>https://avtosalon2000.ru/cars/hyundai-solaris-14-at-100-hp-comfort-blue-2017-used-320c744238074075/</link>
     <brand>Hyundai</brand>
