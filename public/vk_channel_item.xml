@@ -3093,10 +3093,10 @@
     <year>2022</year>
     <title>Porsche Macan S S 2022</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/WP1AG2955NLB36123/0/full.webp?v=517e33130a5a</image_link>
-    <price>8550000 RUB</price>
-    <sale_price>8550000 RUB</sale_price>
-    <min_price>8550000 RUB</min_price>
-    <max_price>8550000 RUB</max_price>
+    <price>8300000 RUB</price>
+    <sale_price>8300000 RUB</sale_price>
+    <min_price>8300000 RUB</min_price>
+    <max_price>8300000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Porsche Macan S, S, 2.9 4WD PDK (380 л.с.), 2022 г.</description>
     <exterior_color>Чёрный</exterior_color>
@@ -3337,29 +3337,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>X7LHSRDVN47972531</id>
-    <link>https://avtosalon2000.ru/cars/renault-duster-15-dci-4wd-mt-90-hp-privilege-red-2012-used-0ef3fb78ec0fa84d/</link>
-    <brand>Renault</brand>
-    <model>Duster</model>
-    <year>2012</year>
-    <title>Renault Duster Privilege 2012</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/X7LHSRDVN47972531/0/full.webp?v=db316b7d191d</image_link>
-    <price>1090000 RUB</price>
-    <sale_price>1090000 RUB</sale_price>
-    <min_price>1090000 RUB</min_price>
-    <max_price>1090000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Renault Duster, Privilege, 1.5 dCi 4WD MT (90 л.с.), 2012 г.</description>
-    <exterior_color>Красный</exterior_color>
-    <mileage>
-      <value>152988</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>X7LHSRDVN47972531</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>X7LHSREE467826111</id>
     <link>https://avtosalon2000.ru/cars/renault-duster-16-4wd-mt-117-hp-drive-white-2021-used-64b1f0cbea279c52/</link>
     <brand>Renault</brand>
@@ -3482,10 +3459,10 @@
     <year>2018</year>
     <title>Ваз (Lada) 4x4 (Нива) 2018</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA213100J0197071/0/full.webp?v=10782b22c440</image_link>
-    <price>550000 RUB</price>
-    <sale_price>550000 RUB</sale_price>
-    <min_price>550000 RUB</min_price>
-    <max_price>550000 RUB</max_price>
+    <price>530000 RUB</price>
+    <sale_price>530000 RUB</sale_price>
+    <min_price>530000 RUB</min_price>
+    <max_price>530000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Ваз (Lada) 4x4 (Нива), 1.7 MT (83 л.с.), 2018 г.</description>
     <exterior_color>Серый</exterior_color>
@@ -3590,29 +3567,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XTA219140R0561753</id>
-    <link>https://avtosalon2000.ru/cars/vaz-lada-granta-16-mt-90-hp-gray-2024-used-489799afa367f7c2/</link>
-    <brand>Ваз (Lada)</brand>
-    <model>Granta</model>
-    <year>2024</year>
-    <title>Ваз (Lada) Granta 2024</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219140R0561753/0/full.webp?v=4dd58e5c9771</image_link>
-    <price>730000 RUB</price>
-    <sale_price>730000 RUB</sale_price>
-    <min_price>730000 RUB</min_price>
-    <max_price>730000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Ваз (Lada) Granta, 1.6 MT (90 л.с.), 2024 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>30020</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>лифтбек</body_style>
-    <vin>XTA219140R0561753</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XTAGFK110KY289662</id>
     <link>https://avtosalon2000.ru/cars/vaz-lada-vesta-16-mt-106-hp-comfort-white-2019-used-e11991f5f60a9a2d/</link>
     <brand>Ваз (Lada)</brand>
@@ -3679,29 +3633,6 @@
     </mileage>
     <body_style>sedan</body_style>
     <vin>XTAGFK210P0685750</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XTAGFK440MY538253</id>
-    <link>https://avtosalon2000.ru/cars/vaz-lada-vesta-cross-16-cvt-113-hp-black-white-2021-used-6e08cb07c7baf3b4/</link>
-    <brand>Ваз (Lada)</brand>
-    <model>Vesta Cross</model>
-    <year>2021</year>
-    <title>Ваз (Lada) Vesta Cross [BLACK] 2021</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTAGFK440MY538253/0/full.webp?v=83b99697fa72</image_link>
-    <price>1170000 RUB</price>
-    <sale_price>1170000 RUB</sale_price>
-    <min_price>1170000 RUB</min_price>
-    <max_price>1170000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Ваз (Lada) Vesta Cross, [BLACK], 1.6 CVT (113 л.с.), 2021 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>95578</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>wagon</body_style>
-    <vin>XTAGFK440MY538253</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
