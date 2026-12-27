@@ -4032,6 +4032,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XW8JC6NU6MH218269</id>
+    <link>https://avtosalon2000.ru/cars/skoda-karoq-14-tsi-at-150-hp-hockey-edition-grey-2021-used-a72d9881c61d3e7a/</link>
+    <brand>Skoda</brand>
+    <model>Karoq</model>
+    <year>2021</year>
+    <title>Skoda Karoq Hockey Edition 2021</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8JC6NU6MH218269/0/full.webp?v=93e2249af9c5</image_link>
+    <price>2150000 RUB</price>
+    <sale_price>2150000 RUB</sale_price>
+    <min_price>2150000 RUB</min_price>
+    <max_price>2150000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Skoda Karoq, Hockey Edition, 1.4 TSI AT (150 л.с.), 2021 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>108872</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>XW8JC6NU6MH218269</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XW8ZZZ5NZJG212066</id>
     <link>https://avtosalon2000.ru/cars/volkswagen-tiguan-20-tsi-4motion-dsg-180-hp-exclusive-white-2017-used-f47f92650e7f120e/</link>
     <brand>Volkswagen</brand>
@@ -4261,6 +4284,28 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XWEHN512BJ0042117</id>
+    <link>https://avtosalon2000.ru/cars/kia-ceed-16-at-130-hp-luxe-grey-2018-used-4387029ff1b32e29/</link>
+    <brand>Kia</brand>
+    <model>Ceed</model>
+    <year>2018</year>
+    <title>Kia Ceed Luxe 2018</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEHN512BJ0042117/0/full.webp?v=c4d9b47da76f</image_link>
+    <price>1250000 RUB</price>
+    <sale_price>1250000 RUB</sale_price>
+    <min_price>1250000 RUB</min_price>
+    <max_price>1250000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Kia Ceed, Luxe, 1.6 AT (130 л.с.), 2018 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>85000</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XWEHN512BJ0042117</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XWEJ3813DK0000088</id>
     <link>https://avtosalon2000.ru/cars/hyundai-tucson-20-4wd-at-150-hp-lifestyle-white-2018-used-74f5b5b36e5e6873/</link>
     <brand>Hyundai</brand>
@@ -4373,6 +4418,29 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>XWEPH813DK0003818</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XWEPH813DK0004717</id>
+    <link>https://avtosalon2000.ru/cars/kia-sorento-prime-24-4wd-at-188-hp-white-2019-used-91442297cdf5bda9/</link>
+    <brand>Kia</brand>
+    <model>Sorento Prime</model>
+    <year>2019</year>
+    <title>Kia Sorento Prime 2019</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEPH813DK0004717/0/full.webp?v=e04ff9404051</image_link>
+    <price>2100000 RUB</price>
+    <sale_price>2100000 RUB</sale_price>
+    <min_price>2100000 RUB</min_price>
+    <max_price>2100000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Kia Sorento Prime, 2.4 4WD AT (188 л.с.), 2019 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>195711</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>XWEPH813DK0004717</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -6723,10 +6791,10 @@
     <year>2023</year>
     <title>Geely Coolray Flagship Sport 2023</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Y4K8622Z4PB910079/0/full.webp?v=e50d161d621e</image_link>
-    <price>1770000 RUB</price>
-    <sale_price>1770000 RUB</sale_price>
-    <min_price>1770000 RUB</min_price>
-    <max_price>1770000 RUB</max_price>
+    <price>1750000 RUB</price>
+    <sale_price>1750000 RUB</sale_price>
+    <min_price>1750000 RUB</min_price>
+    <max_price>1750000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Geely Coolray, Flagship Sport, 1.5 AMT (150 л.с.), 2023 г.</description>
     <exterior_color>Синий</exterior_color>
@@ -6989,6 +7057,29 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>Z8NTANT32ES104096</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Z8NTANT32ES151864</id>
+    <link>https://avtosalon2000.ru/cars/nissan-x-trail-20-4wd-cvt-144-hp-se-plus-white-2021-used-22894a74a9b44639/</link>
+    <brand>Nissan</brand>
+    <model>X-Trail</model>
+    <year>2021</year>
+    <title>Nissan X-Trail SE+ 2021</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES151864/0/full.webp?v=3217f5452b62</image_link>
+    <price>2150000 RUB</price>
+    <sale_price>2150000 RUB</sale_price>
+    <min_price>2150000 RUB</min_price>
+    <max_price>2150000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Nissan X-Trail, SE+, 2.0 4WD CVT (144 л.с.), 2021 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>157162</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Z8NTANT32ES151864</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
