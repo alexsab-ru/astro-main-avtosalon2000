@@ -2029,29 +2029,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LGWEF4A56RK652605</id>
-    <link>https://avtosalon2000.ru/cars/haval-h3-15t-dct-143-hp-tech-plus-galactic-black-2024-used-1fca1024edabcbf4/</link>
-    <brand>Haval</brand>
-    <model>H3</model>
-    <year>2024</year>
-    <title>Haval H3 Tech+ 2024</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LGWEF4A56RK652605/0/full.webp?v=affe9638ae2f</image_link>
-    <price>2190000 RUB</price>
-    <sale_price>2190000 RUB</sale_price>
-    <min_price>2190000 RUB</min_price>
-    <max_price>2190000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval H3, Tech+, 1.5T DCT (143 л.с.), 2024 г.</description>
-    <exterior_color>Чёрный</exterior_color>
-    <mileage>
-      <value>55146</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWEF4A56RK652605</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LJ11PAB51RC020554</id>
     <link>https://avtosalon2000.ru/cars/jac-t9-20-4wd-at-224-hp-gray-2024-used-9b11b7953531193f/</link>
     <brand>Jac</brand>
@@ -3594,29 +3571,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XTA219040T1203500</id>
-    <link>https://avtosalon2000.ru/cars/vaz-lada-granta-16-mt-90-hp-luxe-silver-2025-used-1d7eaf14be4915a7/</link>
-    <brand>Ваз (Lada)</brand>
-    <model>Granta</model>
-    <year>2025</year>
-    <title>Ваз (Lada) Granta Luxe 2025</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219040T1203500/0/full.webp?v=62e3407d699e</image_link>
-    <price>820000 RUB</price>
-    <sale_price>820000 RUB</sale_price>
-    <min_price>820000 RUB</min_price>
-    <max_price>820000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Ваз (Lada) Granta, Luxe, 1.6 MT (90 л.с.), 2025 г.</description>
-    <exterior_color>Серебряный</exterior_color>
-    <mileage>
-      <value>8727</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>XTA219040T1203500</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XTA219070J0556251</id>
     <link>https://avtosalon2000.ru/cars/vaz-lada-granta-16-mt-106-hp-comfort-optima-silver-2018-used-03ff640866826922/</link>
     <brand>Ваз (Lada)</brand>
@@ -3692,7 +3646,7 @@
     <model>Vesta Cross</model>
     <year>2020</year>
     <title>Ваз (Lada) Vesta Cross Comfort 2020</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTAGFK110MY512245/0/full.webp?v=bfb2f9e9c90a</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTAGFK110MY512245/0/full.webp?v=0b98ef70b2e8</image_link>
     <price>825000 RUB</price>
     <sale_price>825000 RUB</sale_price>
     <min_price>825000 RUB</min_price>
@@ -6850,7 +6804,7 @@
     <model>X-Trail</model>
     <year>2021</year>
     <title>Nissan X-Trail SE+ 2021</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES151864/0/full.webp?v=5ad00160767b</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES151864/0/full.webp?v=6584a937c1bd</image_link>
     <price>2150000 RUB</price>
     <sale_price>2150000 RUB</sale_price>
     <min_price>2150000 RUB</min_price>
@@ -7149,10 +7103,10 @@
     <year>2017</year>
     <title>Hyundai Solaris Comfort 2017</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/0/full.webp?v=b9910336ddcb</image_link>
-    <price>1290000 RUB</price>
-    <sale_price>1290000 RUB</sale_price>
-    <min_price>1290000 RUB</min_price>
-    <max_price>1290000 RUB</max_price>
+    <price>1270000 RUB</price>
+    <sale_price>1270000 RUB</sale_price>
+    <min_price>1270000 RUB</min_price>
+    <max_price>1270000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Hyundai Solaris, Comfort, 1.4 AT (100 л.с.), 2017 г.</description>
     <exterior_color>Голубой</exterior_color>
