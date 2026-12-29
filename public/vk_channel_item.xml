@@ -3486,10 +3486,10 @@
     <year>2022</year>
     <title>Ваз (Lada) Niva Travel Classic 2022</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA212300P0829125/0/full.webp?v=9cf5017c75c6</image_link>
-    <price>899000 RUB</price>
-    <sale_price>899000 RUB</sale_price>
-    <min_price>899000 RUB</min_price>
-    <max_price>899000 RUB</max_price>
+    <price>855000 RUB</price>
+    <sale_price>855000 RUB</sale_price>
+    <min_price>855000 RUB</min_price>
+    <max_price>855000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Ваз (Lada) Niva Travel, Classic, 1.7 MT (80 л.с.), 2022 г.</description>
     <exterior_color>Зелёный</exterior_color>
@@ -3641,18 +3641,18 @@
   </item>
   <item>
     <id>XTAGFK110MY512245</id>
-    <link>https://avtosalon2000.ru/cars/vaz-lada-vesta-cross-16-mt-106-hp-grey-2020-used-65e74eb4fd9c2a78/</link>
+    <link>https://avtosalon2000.ru/cars/vaz-lada-vesta-cross-16-mt-106-hp-comfort-grey-2020-used-65e74eb4fd9c2a78/</link>
     <brand>Ваз (Lada)</brand>
     <model>Vesta Cross</model>
     <year>2020</year>
-    <title>Ваз (Lada) Vesta Cross 2020</title>
+    <title>Ваз (Lada) Vesta Cross Comfort 2020</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTAGFK110MY512245/0/full.webp?v=0b98ef70b2e8</image_link>
     <price>825000 RUB</price>
     <sale_price>825000 RUB</sale_price>
     <min_price>825000 RUB</min_price>
     <max_price>825000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Ваз (Lada) Vesta Cross, 1.6 MT (106 л.с.), 2020 г.</description>
+    <description>Автомобиль Ваз (Lada) Vesta Cross, Comfort, 1.6 MT (106 л.с.), 2020 г.</description>
     <exterior_color>Серый</exterior_color>
     <mileage>
       <value>180826</value>
@@ -4416,29 +4416,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>XWEPH81ADG0004035</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XWERH81BHM0000616</id>
-    <link>https://avtosalon2000.ru/cars/kia-sorento-22-srdi-4wd-dct-199-hp-premium-plus-blue-2020-used-fd18f1664b0a4155/</link>
-    <brand>Kia</brand>
-    <model>Sorento</model>
-    <year>2020</year>
-    <title>Kia Sorento Premium+ 2020</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWERH81BHM0000616/0/full.webp?v=448512cef9ec</image_link>
-    <price>3550000 RUB</price>
-    <sale_price>3550000 RUB</sale_price>
-    <min_price>3550000 RUB</min_price>
-    <max_price>3550000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Kia Sorento, Premium+, 2.2 SRDi 4WD DCT (199 л.с.), 2020 г.</description>
-    <exterior_color>Синий</exterior_color>
-    <mileage>
-      <value>103045</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XWERH81BHM0000616</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -6804,7 +6781,7 @@
     <model>X-Trail</model>
     <year>2021</year>
     <title>Nissan X-Trail SE+ 2021</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES151864/0/full.webp?v=a1da1147363c</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES151864/0/full.webp?v=c9c44f330fe6</image_link>
     <price>2150000 RUB</price>
     <sale_price>2150000 RUB</sale_price>
     <min_price>2150000 RUB</min_price>
