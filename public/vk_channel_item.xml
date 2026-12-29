@@ -3555,10 +3555,10 @@
     <year>2023</year>
     <title>Ваз (Lada) Granta Стандарт Плюс 2023</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTA219040R1000053/0/full.webp?v=48ce802bb8ed</image_link>
-    <price>790000 RUB</price>
-    <sale_price>790000 RUB</sale_price>
-    <min_price>790000 RUB</min_price>
-    <max_price>790000 RUB</max_price>
+    <price>750000 RUB</price>
+    <sale_price>750000 RUB</sale_price>
+    <min_price>750000 RUB</min_price>
+    <max_price>750000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Ваз (Lada) Granta, Стандарт Плюс, 1.6 MT (90 л.с.), 2023 г.</description>
     <exterior_color>Белый</exterior_color>
@@ -3641,18 +3641,18 @@
   </item>
   <item>
     <id>XTAGFK110MY512245</id>
-    <link>https://avtosalon2000.ru/cars/vaz-lada-vesta-cross-16-mt-106-hp-comfort-grey-2020-used-65e74eb4fd9c2a78/</link>
+    <link>https://avtosalon2000.ru/cars/vaz-lada-vesta-cross-16-mt-106-hp-grey-2020-used-65e74eb4fd9c2a78/</link>
     <brand>Ваз (Lada)</brand>
     <model>Vesta Cross</model>
     <year>2020</year>
-    <title>Ваз (Lada) Vesta Cross Comfort 2020</title>
+    <title>Ваз (Lada) Vesta Cross 2020</title>
     <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTAGFK110MY512245/0/full.webp?v=0b98ef70b2e8</image_link>
     <price>825000 RUB</price>
     <sale_price>825000 RUB</sale_price>
     <min_price>825000 RUB</min_price>
     <max_price>825000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Ваз (Lada) Vesta Cross, Comfort, 1.6 MT (106 л.с.), 2020 г.</description>
+    <description>Автомобиль Ваз (Lada) Vesta Cross, 1.6 MT (106 л.с.), 2020 г.</description>
     <exterior_color>Серый</exterior_color>
     <mileage>
       <value>180826</value>
@@ -6804,7 +6804,7 @@
     <model>X-Trail</model>
     <year>2021</year>
     <title>Nissan X-Trail SE+ 2021</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES151864/0/full.webp?v=6584a937c1bd</image_link>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES151864/0/full.webp?v=a1da1147363c</image_link>
     <price>2150000 RUB</price>
     <sale_price>2150000 RUB</sale_price>
     <min_price>2150000 RUB</min_price>
