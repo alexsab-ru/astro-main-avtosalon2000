@@ -2792,6 +2792,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>LVVDB21B0PD991149</id>
+    <link>https://avtosalon2000.ru/cars/chery-tiggo-4-pro-15-cvt-147-hp-grey-2023-used-ca5b811e2aa55cbd/</link>
+    <brand>Chery</brand>
+    <model>Tiggo 4 Pro</model>
+    <year>2023</year>
+    <title>Chery Tiggo 4 Pro 2023</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/0/full.webp?v=f795d96034e3</image_link>
+    <price>1490000 RUB</price>
+    <sale_price>1490000 RUB</sale_price>
+    <min_price>1490000 RUB</min_price>
+    <max_price>1490000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Chery Tiggo 4 Pro, 1.5 CVT (147 л.с.), 2023 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>30232</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LVVDB21B0PD991149</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LVVDB21B3ND375183</id>
     <link>https://avtosalon2000.ru/cars/omoda-c5-15-cvt-147-hp-lifestyle-black-2022-used-37d522033298d318/</link>
     <brand>Omoda</brand>
@@ -4076,6 +4099,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XWEDB41CAK0002241</id>
+    <link>https://avtosalon2000.ru/cars/hyundai-elantra-16-mt-128-hp-active-white-2019-used-196673ffa90171f5/</link>
+    <brand>Hyundai</brand>
+    <model>Elantra</model>
+    <year>2019</year>
+    <title>Hyundai Elantra Active 2019</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEDB41CAK0002241/0/full.webp?v=310cbc5b9906</image_link>
+    <price>1730000 RUB</price>
+    <sale_price>1730000 RUB</sale_price>
+    <min_price>1730000 RUB</min_price>
+    <max_price>1730000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Hyundai Elantra, Active, 1.6 MT (128 л.с.), 2019 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>47775</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>XWEDB41CAK0002241</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XWEE251ADJ0000518</id>
     <link>https://avtosalon2000.ru/cars/kia-stinger-20-4wd-at-197-hp-prestige-white-2018-used-c4b389b2fcd87227/</link>
     <brand>Kia</brand>
@@ -4724,29 +4770,6 @@
     <body_style>suv</body_style>
     <vin>XZGEE04A6TA596306</vin>
     <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGEF04A0PA625804</id>
-    <link>https://avtosalon2000.ru/cars/haval-f7x-15-amt-150-hp-elite-noble-agate-2023-used-73ff8cfca48b768e/</link>
-    <brand>Haval</brand>
-    <model>F7x</model>
-    <year>2023</year>
-    <title>Haval F7x Elite 2023</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/XZGEF04A0PA625804/0/full.webp?v=504fe9fedb1c</image_link>
-    <price>1900000 RUB</price>
-    <sale_price>1900000 RUB</sale_price>
-    <min_price>1900000 RUB</min_price>
-    <max_price>1900000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval F7x, Elite, 1.5 AMT (150 л.с.), 2023 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>45348</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>XZGEF04A0PA625804</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -6499,29 +6522,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>Y4K8622Z6LB901703</id>
-    <link>https://avtosalon2000.ru/cars/geely-coolray-15-amt-150-hp-luxury-bright-vermilion-2020-used-d0504c5254529870/</link>
-    <brand>Geely</brand>
-    <model>Coolray</model>
-    <year>2020</year>
-    <title>Geely Coolray Luxury 2020</title>
-    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Y4K8622Z6LB901703/0/full.webp?v=f43ee7dd3d83</image_link>
-    <price>1530000 RUB</price>
-    <sale_price>1530000 RUB</sale_price>
-    <min_price>1530000 RUB</min_price>
-    <max_price>1530000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Geely Coolray, Luxury, 1.5 AMT (150 л.с.), 2020 г.</description>
-    <exterior_color>Красный</exterior_color>
-    <mileage>
-      <value>68073</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>Y4K8622Z6LB901703</vin>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>Z6F5XXEEC5JL46577</id>
     <link>https://avtosalon2000.ru/cars/ford-focus-16-powershift-125-hp-titanium-grey-2018-used-0d9e3660d6b0de98/</link>
     <brand>Ford</brand>
@@ -6726,6 +6726,29 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>Z8NTAAT32ES151450</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Z8NTANT32ES104096</id>
+    <link>https://avtosalon2000.ru/cars/nissan-x-trail-20-4wd-cvt-144-hp-grey-2019-used-183b38c7c8cb955f/</link>
+    <brand>Nissan</brand>
+    <model>X-Trail</model>
+    <year>2019</year>
+    <title>Nissan X-Trail 2019</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/0/full.webp?v=980341d949c0</image_link>
+    <price>2050000 RUB</price>
+    <sale_price>2050000 RUB</sale_price>
+    <min_price>2050000 RUB</min_price>
+    <max_price>2050000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Nissan X-Trail, 2.0 4WD CVT (144 л.с.), 2019 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>117565</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Z8NTANT32ES104096</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -7070,6 +7093,29 @@
     </mileage>
     <body_style>sedan</body_style>
     <vin>Z94K241CBJR020698</vin>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Z94K241CBLR191900</id>
+    <link>https://avtosalon2000.ru/cars/hyundai-solaris-16-at-123-hp-comfort-blue-2019-used-3a8ea57c69dfa03a/</link>
+    <brand>Hyundai</brand>
+    <model>Solaris</model>
+    <year>2019</year>
+    <title>Hyundai Solaris Comfort 2019</title>
+    <image_link>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241CBLR191900/0/full.webp?v=77aba4c0bf56</image_link>
+    <price>1490000 RUB</price>
+    <sale_price>1490000 RUB</sale_price>
+    <min_price>1490000 RUB</min_price>
+    <max_price>1490000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Hyundai Solaris, Comfort, 1.6 AT (123 л.с.), 2019 г.</description>
+    <exterior_color>Синий</exterior_color>
+    <mileage>
+      <value>90275</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>sedan</body_style>
+    <vin>Z94K241CBLR191900</vin>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
