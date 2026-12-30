@@ -616,6 +616,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A52TA035743/6/full.webp?v=3d27cadf6fda</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A52TA035743/7/full.webp?v=11315f0b880b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A52TA035743/8/full.webp?v=1880e84bd33c</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A52TA035743/9/full.webp?v=799ec7f1b449</image>
       </images>
     </car>
     <car>
@@ -644,6 +645,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A52TA035757/6/full.webp?v=d2e7e0439485</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A52TA035757/7/full.webp?v=2dad313838d9</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A52TA035757/8/full.webp?v=7aa449fd0af8</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A52TA035757/9/full.webp?v=e6ecad80acbd</image>
       </images>
     </car>
     <car>
@@ -812,6 +814,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A53TA035654/6/full.webp?v=bda1a40095f4</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A53TA035654/7/full.webp?v=38192629fd39</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A53TA035654/8/full.webp?v=ac7b8e63d459</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A53TA035654/9/full.webp?v=9069d39c698a</image>
       </images>
     </car>
     <car>
@@ -1118,6 +1121,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A54TA035744/6/full.webp?v=2757bfc2d8ba</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A54TA035744/7/full.webp?v=641f5a6adf71</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A54TA035744/8/full.webp?v=ad469b47b28a</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A54TA035744/9/full.webp?v=05de12789868</image>
       </images>
     </car>
     <car>
@@ -1428,6 +1432,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A56TA035664/6/full.webp?v=de8cc58feecc</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A56TA035664/7/full.webp?v=b8d78077a2e8</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A56TA035664/8/full.webp?v=b14078cd7c91</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A56TA035664/9/full.webp?v=63fec65baa5d</image>
       </images>
     </car>
     <car>
@@ -1546,6 +1551,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA035642/6/full.webp?v=d127d5c9161f</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA035642/7/full.webp?v=ee52b0e60b6b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA035642/8/full.webp?v=54298255bd5b</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA035642/9/full.webp?v=9c2b24433799</image>
       </images>
     </car>
     <car>
@@ -1574,6 +1580,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA035656/6/full.webp?v=66da074a01b5</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA035656/7/full.webp?v=7300908e11b0</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA035656/8/full.webp?v=8332b1ccd4bf</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A57TA035656/9/full.webp?v=f6561bf961d9</image>
       </images>
     </car>
     <car>
@@ -1834,6 +1841,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A58TA035651/6/full.webp?v=ac077462ac3a</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A58TA035651/7/full.webp?v=cbdf29b7b576</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A58TA035651/8/full.webp?v=183a7fc9c3ec</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A58TA035651/9/full.webp?v=292cc92482d1</image>
       </images>
     </car>
     <car>
@@ -1862,6 +1870,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A58TA035665/6/full.webp?v=3cc48b507ad8</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A58TA035665/7/full.webp?v=f34255403e61</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A58TA035665/8/full.webp?v=24aba5add732</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A58TA035665/9/full.webp?v=f51d818381ea</image>
       </images>
     </car>
     <car>
@@ -1890,6 +1899,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A59TA035657/6/full.webp?v=8b941b717ab7</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A59TA035657/7/full.webp?v=cf015c254908</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A59TA035657/8/full.webp?v=67bf169d2be8</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/EC2EF4A59TA035657/9/full.webp?v=6269d3974478</image>
       </images>
     </car>
     <car>
@@ -2498,6 +2508,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE5TA026345/12/full.webp?v=05a595134bae</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE5TA026345/13/full.webp?v=9bb117010ce9</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE5TA026345/14/full.webp?v=79f8153ca2bc</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE5TA026345/15/full.webp?v=c0497f3c52e7</image>
       </images>
     </car>
     <car>
@@ -2531,6 +2542,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE6TA020098/11/full.webp?v=112b60e941eb</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE6TA020098/12/full.webp?v=a649356bbe0d</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE6TA020098/13/full.webp?v=3af33b19fe15</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE6TA020098/14/full.webp?v=256f4b41470c</image>
       </images>
     </car>
     <car>
@@ -2565,6 +2577,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE7TA017114/12/full.webp?v=0a4262439702</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE7TA017114/13/full.webp?v=1f7086cafcbe</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE7TA017114/14/full.webp?v=62bf1e24d0c2</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKE7TA017114/15/full.webp?v=9503016417e5</image>
       </images>
     </car>
     <car>
@@ -2672,11 +2685,12 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKEXTA021285/12/full.webp?v=9e5a5c61ce73</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKEXTA021285/13/full.webp?v=ab086ee65bd0</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKEXTA021285/14/full.webp?v=18c24818cbb4</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3A3DKEXTA021285/15/full.webp?v=3391d4d5fb7e</image>
       </images>
     </car>
     <car>
       <unique_id>ED3BSE2E4TA005032</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs35-max-15t-dct-147-hp-tech-black-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs35-max-15t-dct-147-hp-techno-black-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS35 Max</folder_id>
       <year>2026</year>
@@ -2689,7 +2703,7 @@
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS35 Max, Tech, 1.5T DCT (147 л.с.), 2026 г., черный</description>
+      <description>Автомобиль Changan CS35 Max, Техно, 1.5T DCT (147 л.с.), 2026 г., черный</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3BSE2E4TA005032/0/full.webp?v=e5e9d54e5ce2</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3BSE2E4TA005032/1/full.webp?v=e497615d272d</image>
@@ -2708,11 +2722,12 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3BSE2E4TA005032/14/full.webp?v=2fc9044af66e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3BSE2E4TA005032/15/full.webp?v=8577eafa449c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3BSE2E4TA005032/16/full.webp?v=e1fe67377eb2</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3BSE2E4TA005032/17/full.webp?v=7320a3c15b52</image>
       </images>
     </car>
     <car>
       <unique_id>ED3STHFM0S0006098</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-pearl-white-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-techno-pearl-white-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>UNI-S</folder_id>
       <year>2026</year>
@@ -2725,7 +2740,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan UNI-S, Tech, 1.5T DCT (181 л.с.), 2026 г., белый</description>
+      <description>Автомобиль Changan UNI-S, Техно, 1.5T DCT (181 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0S0006098/0/full.webp?v=584821097cb4</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0S0006098/1/full.webp?v=90fcae12a760</image>
@@ -2767,7 +2782,7 @@
     </car>
     <car>
       <unique_id>ED3STHFM0S0009583</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-deep-black-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-techno-deep-black-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>UNI-S</folder_id>
       <year>2026</year>
@@ -2780,7 +2795,7 @@
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan UNI-S, Tech, 1.5T DCT (181 л.с.), 2026 г., черный</description>
+      <description>Автомобиль Changan UNI-S, Техно, 1.5T DCT (181 л.с.), 2026 г., черный</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0S0009583/0/full.webp?v=7171a22737f5</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0S0009583/1/full.webp?v=6647923c1c25</image>
@@ -2821,7 +2836,7 @@
     </car>
     <car>
       <unique_id>ED3STHFM0T0011562</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-spark-red-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-techno-spark-red-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>UNI-S</folder_id>
       <year>2026</year>
@@ -2834,7 +2849,7 @@
       <color>красный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan UNI-S, Tech, 1.5T DCT (181 л.с.), 2026 г., красный</description>
+      <description>Автомобиль Changan UNI-S, Техно, 1.5T DCT (181 л.с.), 2026 г., красный</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0T0011562/0/full.webp?v=10009ab30cae</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM0T0011562/1/full.webp?v=4775c89a90bf</image>
@@ -2867,7 +2882,7 @@
     </car>
     <car>
       <unique_id>ED3STHFM1T0010355</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-star-grey-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-techno-star-grey-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>UNI-S</folder_id>
       <year>2026</year>
@@ -2880,7 +2895,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan UNI-S, Tech, 1.5T DCT (181 л.с.), 2026 г., серый</description>
+      <description>Автомобиль Changan UNI-S, Техно, 1.5T DCT (181 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM1T0010355/0/full.webp?v=adbc0e9a62b8</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM1T0010355/1/full.webp?v=38c1fe4c197b</image>
@@ -2914,7 +2929,7 @@
     </car>
     <car>
       <unique_id>ED3STHFM4T0010494</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-star-grey-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-techno-star-grey-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>UNI-S</folder_id>
       <year>2026</year>
@@ -2927,7 +2942,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan UNI-S, Tech, 1.5T DCT (181 л.с.), 2026 г., серый</description>
+      <description>Автомобиль Changan UNI-S, Техно, 1.5T DCT (181 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM4T0010494/0/full.webp?v=1bb0a89268dc</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM4T0010494/1/full.webp?v=5d0c52f4cc53</image>
@@ -2961,7 +2976,7 @@
     </car>
     <car>
       <unique_id>ED3STHFM7S0001383</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-pearl-white-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-techno-pearl-white-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>UNI-S</folder_id>
       <year>2026</year>
@@ -2974,7 +2989,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan UNI-S, Tech, 1.5T DCT (181 л.с.), 2026 г., белый</description>
+      <description>Автомобиль Changan UNI-S, Техно, 1.5T DCT (181 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM7S0001383/0/full.webp?v=02d16c076910</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM7S0001383/1/full.webp?v=d845bfde72a9</image>
@@ -3016,7 +3031,7 @@
     </car>
     <car>
       <unique_id>ED3STHFM8S0008634</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-tech-star-grey-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-uni-s-15t-dct-181-hp-techno-star-grey-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>UNI-S</folder_id>
       <year>2026</year>
@@ -3029,7 +3044,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan UNI-S, Tech, 1.5T DCT (181 л.с.), 2026 г., серый</description>
+      <description>Автомобиль Changan UNI-S, Техно, 1.5T DCT (181 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM8S0008634/0/full.webp?v=9eaf7b4989e4</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/ED3STHFM8S0008634/1/full.webp?v=d5b269dd9c88</image>
@@ -3698,7 +3713,7 @@
     </car>
     <car>
       <unique_id>LS4ASE2A0SA701427</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-uni-k-20-4wd-at-226-hp-tech-plus-star-grey-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-uni-k-20-4wd-at-226-hp-techno-plus-star-grey-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>UNI-K</folder_id>
       <year>2025</year>
@@ -3711,7 +3726,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan UNI-K, Tech+, 2.0 4WD AT (226 л.с.), 2025 г., серый</description>
+      <description>Автомобиль Changan UNI-K, Техно+, 2.0 4WD AT (226 л.с.), 2025 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SA701427/0/full.webp?v=ef471b2d693e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SA701427/1/full.webp?v=44b4bfb6e728</image>
@@ -3757,7 +3772,7 @@
     </car>
     <car>
       <unique_id>LS4ASE2A0SD009716</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-luxe-bezhevyy-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-luxury-bezhevyy-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS75 Plus</folder_id>
       <year>2025</year>
@@ -3770,7 +3785,7 @@
       <color>бежевый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS75 Plus, Luxe, 2.0 4WD AT (235 л.с.), 2025 г., бежевый</description>
+      <description>Автомобиль Changan CS75 Plus, Люкс, 2.0 4WD AT (235 л.с.), 2025 г., бежевый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SD009716/0/full.webp?v=5410927bc371</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SD009716/1/full.webp?v=f03265457064</image>
@@ -3808,7 +3823,7 @@
     </car>
     <car>
       <unique_id>LS4ASE2A0SD011661</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-tech-mountain-grey-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-techno-mountain-grey-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS75 Plus</folder_id>
       <year>2025</year>
@@ -3821,7 +3836,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS75 Plus, Tech, 2.0 4WD AT (235 л.с.), 2025 г., серый</description>
+      <description>Автомобиль Changan CS75 Plus, Техно, 2.0 4WD AT (235 л.с.), 2025 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SD011661/0/full.webp?v=cdd3331ea6d0</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SD011661/1/full.webp?v=51071786c828</image>
@@ -3841,7 +3856,7 @@
     </car>
     <car>
       <unique_id>LS4ASE2A0SD013944</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-tech-crystal-white-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-techno-crystal-white-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS75 Plus</folder_id>
       <year>2025</year>
@@ -3854,7 +3869,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS75 Plus, Tech, 2.0 4WD AT (235 л.с.), 2025 г., белый</description>
+      <description>Автомобиль Changan CS75 Plus, Техно, 2.0 4WD AT (235 л.с.), 2025 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SD013944/0/full.webp?v=0f3779330d29</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SD013944/1/full.webp?v=383361d1a05a</image>
@@ -3895,7 +3910,7 @@
     </car>
     <car>
       <unique_id>LS4ASE2A0SD014494</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-tech-crystal-white-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-techno-crystal-white-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS75 Plus</folder_id>
       <year>2025</year>
@@ -3908,7 +3923,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS75 Plus, Tech, 2.0 4WD AT (235 л.с.), 2025 г., белый</description>
+      <description>Автомобиль Changan CS75 Plus, Техно, 2.0 4WD AT (235 л.с.), 2025 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SD014494/0/full.webp?v=0a594c57c3f6</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A0SD014494/1/full.webp?v=b14ee6c72b8f</image>
@@ -3949,7 +3964,7 @@
     </car>
     <car>
       <unique_id>LS4ASE2A1SD009112</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-tech-deep-black-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-techno-deep-black-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS75 Plus</folder_id>
       <year>2025</year>
@@ -3962,7 +3977,7 @@
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS75 Plus, Tech, 2.0 4WD AT (235 л.с.), 2025 г., черный</description>
+      <description>Автомобиль Changan CS75 Plus, Техно, 2.0 4WD AT (235 л.с.), 2025 г., черный</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A1SD009112/0/full.webp?v=1def9d12993d</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A1SD009112/1/full.webp?v=54f2af558124</image>
@@ -3992,7 +4007,7 @@
     </car>
     <car>
       <unique_id>LS4ASE2A5RD008295</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-at-233-hp-tech-crystal-white-2024/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-at-233-hp-techno-crystal-white-2024/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS75 Plus</folder_id>
       <year>2024</year>
@@ -4005,7 +4020,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS75 Plus, Tech, 2.0 AT (233 л.с.), 2024 г., белый</description>
+      <description>Автомобиль Changan CS75 Plus, Техно, 2.0 AT (233 л.с.), 2024 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A5RD008295/0/full.webp?v=fc939cf3b961</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A5RD008295/1/full.webp?v=ce2f2d02d6a5</image>
@@ -4040,7 +4055,7 @@
     </car>
     <car>
       <unique_id>LS4ASE2A6SD009963</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-tech-mountain-grey-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-4wd-at-235-hp-techno-mountain-grey-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS75 Plus</folder_id>
       <year>2025</year>
@@ -4053,7 +4068,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS75 Plus, Tech, 2.0 4WD AT (235 л.с.), 2025 г., серый</description>
+      <description>Автомобиль Changan CS75 Plus, Техно, 2.0 4WD AT (235 л.с.), 2025 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A6SD009963/0/full.webp?v=cccdd1b2da80</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A6SD009963/1/full.webp?v=8a280951eb32</image>
@@ -4095,7 +4110,7 @@
     </car>
     <car>
       <unique_id>LS4ASE2A6SD910508</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-at-233-hp-tech-mountain-grey-2024/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs75-plus-20-at-233-hp-techno-mountain-grey-2024/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS75 Plus</folder_id>
       <year>2024</year>
@@ -4108,7 +4123,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS75 Plus, Tech, 2.0 AT (233 л.с.), 2024 г., серый</description>
+      <description>Автомобиль Changan CS75 Plus, Техно, 2.0 AT (233 л.с.), 2024 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A6SD910508/0/full.webp?v=8fa9f421a5e2</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2A6SD910508/1/full.webp?v=b367b8644b7c</image>
@@ -4424,7 +4439,7 @@
     </car>
     <car>
       <unique_id>LS4ASE2E7TB087295</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs35-max-15t-dct-147-hp-tech-white-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs35-max-15t-dct-147-hp-techno-white-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS35 Max</folder_id>
       <year>2026</year>
@@ -4437,7 +4452,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS35 Max, Tech, 1.5T DCT (147 л.с.), 2026 г., белый</description>
+      <description>Автомобиль Changan CS35 Max, Техно, 1.5T DCT (147 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E7TB087295/0/full.webp?v=a444de6dabbe</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS4ASE2E7TB087295/1/full.webp?v=3e0e0ba449c1</image>
@@ -4641,7 +4656,7 @@
     </car>
     <car>
       <unique_id>LS5A3DKEXSA700162</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-uni-t-15t-dct-167-hp-techno-25my-sky-blue-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-uni-t-15t-dct-167-hp-techno_25-sky-blue-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>UNI-T</folder_id>
       <year>2025</year>
@@ -4654,7 +4669,7 @@
       <color>синий</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan UNI-T, Техно 25MY, 1.5T DCT (167 л.с.), 2025 г., синий</description>
+      <description>Автомобиль Changan UNI-T, Техно_25, 1.5T DCT (167 л.с.), 2025 г., синий</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKEXSA700162/0/full.webp?v=7d689dd65509</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKEXSA700162/1/full.webp?v=682ff76f926d</image>
@@ -4682,7 +4697,7 @@
     </car>
     <car>
       <unique_id>LS5A3DKR0SA006034</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs35-plus-14t-dct-150-hp-tech-crystal-white-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs35-plus-14t-dct-150-hp-techno-crystal-white-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS35 Plus</folder_id>
       <year>2025</year>
@@ -4695,7 +4710,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS35 Plus, Tech, 1.4T DCT (150 л.с.), 2025 г., белый</description>
+      <description>Автомобиль Changan CS35 Plus, Техно, 1.4T DCT (150 л.с.), 2025 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR0SA006034/0/full.webp?v=d8b55c07e8e7</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR0SA006034/1/full.webp?v=f99eb1a7e59c</image>
@@ -4738,7 +4753,7 @@
     </car>
     <car>
       <unique_id>LS5A3DKR2SA005435</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs35-plus-14t-dct-150-hp-tech-ashen-grey-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs35-plus-14t-dct-150-hp-techno-ashen-grey-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS35 Plus</folder_id>
       <year>2025</year>
@@ -4751,7 +4766,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS35 Plus, Tech, 1.4T DCT (150 л.с.), 2025 г., серый</description>
+      <description>Автомобиль Changan CS35 Plus, Техно, 1.4T DCT (150 л.с.), 2025 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR2SA005435/0/full.webp?v=08bc386b0f7a</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR2SA005435/1/full.webp?v=dfa3eab83c06</image>
@@ -4785,11 +4800,12 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR2SA005435/29/full.webp?v=cb6a00ae778c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR2SA005435/30/full.webp?v=e5d2ae52b673</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR2SA005435/31/full.webp?v=9be5c28145d6</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR2SA005435/32/full.webp?v=fc00407a1db3</image>
       </images>
     </car>
     <car>
       <unique_id>LS5A3DKR4SA004562</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs35-plus-14t-dct-150-hp-tech-ashen-grey-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs35-plus-14t-dct-150-hp-techno-ashen-grey-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS35 Plus</folder_id>
       <year>2025</year>
@@ -4802,7 +4818,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS35 Plus, Tech, 1.4T DCT (150 л.с.), 2025 г., серый</description>
+      <description>Автомобиль Changan CS35 Plus, Техно, 1.4T DCT (150 л.с.), 2025 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR4SA004562/0/full.webp?v=807c4b648484</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR4SA004562/1/full.webp?v=699aeee21981</image>
@@ -4836,11 +4852,12 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR4SA004562/29/full.webp?v=03a61bd2f54f</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR4SA004562/30/full.webp?v=832315d6c91f</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR4SA004562/31/full.webp?v=a81593eb12db</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR4SA004562/32/full.webp?v=ff7f7b8f4c7a</image>
       </images>
     </car>
     <car>
       <unique_id>LS5A3DKR5SA004604</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-cs35-plus-14t-dct-150-hp-tech-spark-red-2025/</url>
+      <url>https://avtosalon2000.ru/cars/changan-cs35-plus-14t-dct-150-hp-techno-spark-red-2025/</url>
       <mark_id>Changan</mark_id>
       <folder_id>CS35 Plus</folder_id>
       <year>2025</year>
@@ -4853,7 +4870,7 @@
       <color>красный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Changan CS35 Plus, Tech, 1.4T DCT (150 л.с.), 2025 г., красный</description>
+      <description>Автомобиль Changan CS35 Plus, Техно, 1.4T DCT (150 л.с.), 2025 г., красный</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR5SA004604/0/full.webp?v=662177c8478d</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LS5A3DKR5SA004604/1/full.webp?v=2df28ddc09b7</image>
@@ -4888,7 +4905,7 @@
     </car>
     <car>
       <unique_id>LSCBBZ2A0TG802059</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-hunter-plus-20-4wd-at-226-hp-luxe-snowy-white-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-hunter-plus-20-4wd-at-226-hp-luxury-snowy-white-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>Hunter Plus</folder_id>
       <year>2026</year>
@@ -4901,7 +4918,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Пикап</body_type>
-      <description>Автомобиль Changan Hunter Plus, Luxe, 2.0 4WD AT (226 л.с.), 2026 г., белый</description>
+      <description>Автомобиль Changan Hunter Plus, Люкс, 2.0 4WD AT (226 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2A0TG802059/0/full.webp?v=537ee49fdcf7</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2A0TG802059/1/full.webp?v=7e5078209a86</image>
@@ -4927,7 +4944,7 @@
     </car>
     <car>
       <unique_id>LSCBBZ2A1TG803382</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-hunter-plus-20-4wd-at-226-hp-luxe-snowy-white-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-hunter-plus-20-4wd-at-226-hp-luxury-snowy-white-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>Hunter Plus</folder_id>
       <year>2026</year>
@@ -4940,7 +4957,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Пикап</body_type>
-      <description>Автомобиль Changan Hunter Plus, Luxe, 2.0 4WD AT (226 л.с.), 2026 г., белый</description>
+      <description>Автомобиль Changan Hunter Plus, Люкс, 2.0 4WD AT (226 л.с.), 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2A1TG803382/0/full.webp?v=54efb183407d</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2A1TG803382/1/full.webp?v=c5a51794db6a</image>
@@ -4966,7 +4983,7 @@
     </car>
     <car>
       <unique_id>LSCBBZ2A1TG803740</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-hunter-plus-20-4wd-at-226-hp-luxe-silver-grey-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-hunter-plus-20-4wd-at-226-hp-luxury-silver-grey-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>Hunter Plus</folder_id>
       <year>2026</year>
@@ -4979,7 +4996,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Пикап</body_type>
-      <description>Автомобиль Changan Hunter Plus, Luxe, 2.0 4WD AT (226 л.с.), 2026 г., серый</description>
+      <description>Автомобиль Changan Hunter Plus, Люкс, 2.0 4WD AT (226 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2A1TG803740/0/full.webp?v=9aba1a4866df</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2A1TG803740/1/full.webp?v=026eeb667c64</image>
@@ -4998,7 +5015,7 @@
     </car>
     <car>
       <unique_id>LSCBBZ2A2TG803116</unique_id>
-      <url>https://avtosalon2000.ru/cars/changan-hunter-plus-20-4wd-at-226-hp-luxe-silver-grey-2026/</url>
+      <url>https://avtosalon2000.ru/cars/changan-hunter-plus-20-4wd-at-226-hp-luxury-silver-grey-2026/</url>
       <mark_id>Changan</mark_id>
       <folder_id>Hunter Plus</folder_id>
       <year>2026</year>
@@ -5011,7 +5028,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Пикап</body_type>
-      <description>Автомобиль Changan Hunter Plus, Luxe, 2.0 4WD AT (226 л.с.), 2026 г., серый</description>
+      <description>Автомобиль Changan Hunter Plus, Люкс, 2.0 4WD AT (226 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2A2TG803116/0/full.webp?v=1feb5dd68268</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/LSCBBZ2A2TG803116/1/full.webp?v=b410349c09c4</image>
@@ -5164,49 +5181,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LVVDB21B0PD991149</unique_id>
-      <url>https://avtosalon2000.ru/cars/chery-tiggo-4-pro-15-cvt-147-hp-style-grey-2023-used-ca5b811e2aa55cbd/</url>
-      <mark_id>Chery</mark_id>
-      <folder_id>Tiggo 4 Pro</folder_id>
-      <year>2023</year>
-      <vin>LVVDB21B0PD991149</vin>
-      <price>1490000</price>
-      <sale_price>1490000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>серый</color>
-      <body_type>Внедорожник</body_type>
-      <run>30232</run>
-      <description>Автомобиль Chery Tiggo 4 Pro, Style, 1.5 CVT (147 л.с.), 2023 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/0/full.webp?v=f795d96034e3</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/1/full.webp?v=a954ea2b40a0</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/2/full.webp?v=a8a7ae763ba7</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/3/full.webp?v=e9274ec5acb5</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/4/full.webp?v=d3e6f2f73ecc</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/5/full.webp?v=027d17c491a4</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/6/full.webp?v=2e241202a6ad</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/7/full.webp?v=c5cf3da82db6</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/8/full.webp?v=ad37b825b2b4</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/9/full.webp?v=679ef8fbfbcd</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/10/full.webp?v=0f79749dd7c5</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/11/full.webp?v=c69227bcdbc5</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/12/full.webp?v=4ee565939f07</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/13/full.webp?v=5593b9feb2f5</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/14/full.webp?v=a13fe65de046</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/15/full.webp?v=bf3a23adab03</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/16/full.webp?v=ea809ede14fe</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/17/full.webp?v=5ec6b10874f1</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/18/full.webp?v=3edc4c307505</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/19/full.webp?v=d124ef7eaf40</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/20/full.webp?v=2553ca62e1d9</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/21/full.webp?v=54e76be7a8b7</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/22/full.webp?v=7877c23fafaa</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/LVVDB21B0PD991149/23/full.webp?v=bf15062036f6</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LVVDB21B3ND375183</unique_id>
       <url>https://avtosalon2000.ru/cars/omoda-c5-15-cvt-147-hp-lifestyle-black-2022-used-37d522033298d318/</url>
       <mark_id>Omoda</mark_id>
@@ -5298,8 +5272,8 @@
       <folder_id>Arrizo 8</folder_id>
       <year>2023</year>
       <vin>LVVDC21B2PD307635</vin>
-      <price>1900000</price>
-      <sale_price>1900000</sale_price>
+      <price>1870000</price>
+      <sale_price>1870000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>0</max_benefit>
@@ -6419,6 +6393,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/X9FLXXEEBLDU88792/14/full.webp?v=7280acb01e3e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/X9FLXXEEBLDU88792/15/full.webp?v=2c00867b20a7</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/X9FLXXEEBLDU88792/16/full.webp?v=ceda801e37bb</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/X9FLXXEEBLDU88792/17/full.webp?v=24f5536679e6</image>
       </images>
     </car>
     <car>
@@ -6688,6 +6663,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTAGFK110MY512245/0/full.webp?v=0b98ef70b2e8</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTAGFK110MY512245/1/full.webp?v=33ca6ca3281b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTAGFK110MY512245/2/full.webp?v=058f689cbef4</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XTAGFK110MY512245/3/full.webp?v=50e889dd2b71</image>
       </images>
     </car>
     <car>
@@ -6840,6 +6816,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUFTF69EJDN012681/12/full.webp?v=467f4bc77dc9</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUFTF69EJDN012681/13/full.webp?v=0f47059532b5</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUFTF69EJDN012681/14/full.webp?v=6fa6a355b7a2</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XUFTF69EJDN012681/15/full.webp?v=63222c82f050</image>
       </images>
     </car>
     <car>
@@ -7076,6 +7053,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AC4NE0GH010924/12/full.webp?v=908993002724</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AC4NE0GH010924/13/full.webp?v=37801f38e29e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AC4NE0GH010924/14/full.webp?v=26734a162e5f</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8AC4NE0GH010924/15/full.webp?v=336de1ffd5f8</image>
       </images>
     </car>
     <car>
@@ -7183,6 +7161,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8JC6NU6MH218269/2/full.webp?v=fc82b680bbe8</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8JC6NU6MH218269/3/full.webp?v=b1b0a6ad494e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8JC6NU6MH218269/4/full.webp?v=713de53c0692</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8JC6NU6MH218269/5/full.webp?v=31d40cdb40e1</image>
       </images>
     </car>
     <car>
@@ -7383,6 +7362,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ61ZKG000063/14/full.webp?v=56c7736d0d61</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ61ZKG000063/15/full.webp?v=8c8dea6a07ce</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ61ZKG000063/16/full.webp?v=d32f901980f7</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XW8ZZZ61ZKG000063/17/full.webp?v=df93f5be72a8</image>
       </images>
     </car>
     <car>
@@ -7564,6 +7544,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEGU411BK0013183/12/full.webp?v=852cd0a571c5</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEGU411BK0013183/13/full.webp?v=e4c54ec33394</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEGU411BK0013183/14/full.webp?v=e434c4a0d003</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEGU411BK0013183/15/full.webp?v=469641de0e5e</image>
       </images>
     </car>
     <car>
@@ -7622,6 +7603,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEHN512BJ0042117/2/full.webp?v=fa25f3e2a5a8</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEHN512BJ0042117/3/full.webp?v=c4c191d5dcb0</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEHN512BJ0042117/4/full.webp?v=831c39468037</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEHN512BJ0042117/5/full.webp?v=054e8af8c06d</image>
       </images>
     </car>
     <car>
@@ -7845,6 +7827,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEPH813DK0004717/2/full.webp?v=b528d520b70b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEPH813DK0004717/3/full.webp?v=f9dfe69cf24a</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEPH813DK0004717/4/full.webp?v=871f1eff7a77</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/XWEPH813DK0004717/5/full.webp?v=b4a5354387cb</image>
       </images>
     </car>
     <car>
@@ -8413,6 +8396,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A4TA507235/34/full.webp?v=4fa71dd8c9d1</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A4TA507235/35/full.webp?v=5238f54164b2</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A4TA507235/36/full.webp?v=5d3d75f4f237</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A4TA507235/37/full.webp?v=884533a74b39</image>
       </images>
     </car>
     <car>
@@ -8459,6 +8443,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A5TA509141/24/full.webp?v=32e822bda0ff</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A5TA509141/25/full.webp?v=ae23f6218994</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A5TA509141/26/full.webp?v=e5d9b37f679d</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEE04A5TA509141/27/full.webp?v=8fa42b921112</image>
       </images>
     </car>
     <car>
@@ -9134,6 +9119,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A9TA324264/1/full.webp?v=9ba36413d00f</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A9TA324264/2/full.webp?v=32b75e904169</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A9TA324264/3/full.webp?v=032696024f43</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGEF04A9TA324264/4/full.webp?v=b5752b412594</image>
       </images>
     </car>
     <car>
@@ -9211,6 +9197,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A0TA508922/1/full.webp?v=664dcb6ebdb5</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A0TA508922/2/full.webp?v=f82e4073e92c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A0TA508922/3/full.webp?v=1f3c90a03175</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A0TA508922/4/full.webp?v=97491a51fde4</image>
       </images>
     </car>
     <car>
@@ -9365,6 +9352,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A1TA510078/6/full.webp?v=3a6a852a7c10</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A1TA510078/7/full.webp?v=f839170b7d5b</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A1TA510078/8/full.webp?v=c89c14dcf7b3</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A1TA510078/9/full.webp?v=98c2f70be113</image>
       </images>
     </car>
     <car>
@@ -9994,6 +9982,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA508924/1/full.webp?v=697a924f3e0c</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA508924/2/full.webp?v=54ba39de7031</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA508924/3/full.webp?v=36d92c585555</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA508924/4/full.webp?v=66dac4dcf4a5</image>
       </images>
     </car>
     <car>
@@ -10094,6 +10083,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA599077/24/full.webp?v=d6466fb8df84</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA599077/25/full.webp?v=7edba494badd</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA599077/26/full.webp?v=f095257aaab6</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A4TA599077/27/full.webp?v=a1a8a5f85da4</image>
       </images>
     </car>
     <car>
@@ -10184,6 +10174,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A6TA598173/24/full.webp?v=9df97a3047fb</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A6TA598173/25/full.webp?v=ec567e3179ca</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A6TA598173/26/full.webp?v=800ef7f33d90</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A6TA598173/27/full.webp?v=50aefa2f48f9</image>
       </images>
     </car>
     <car>
@@ -10207,6 +10198,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A7TA505614/1/full.webp?v=87983000868f</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A7TA505614/2/full.webp?v=26db23db64e9</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A7TA505614/3/full.webp?v=c3ea4a052b8a</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04A7TA505614/4/full.webp?v=dc1a7db051f1</image>
       </images>
     </car>
     <car>
@@ -10700,6 +10692,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA590030/24/full.webp?v=5b07a2d5661e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA590030/25/full.webp?v=aedcd1e0a933</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA590030/26/full.webp?v=6a41293d3829</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFE04AXTA590030/27/full.webp?v=15a1be719c59</image>
       </images>
     </car>
     <car>
@@ -11172,6 +11165,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA943984/24/full.webp?v=88de3c153520</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA943984/25/full.webp?v=7ea244c50a20</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA943984/26/full.webp?v=9f37af194b66</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A2TA943984/27/full.webp?v=b93ae756116c</image>
       </images>
     </car>
     <car>
@@ -11520,6 +11514,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A6TA945088/6/full.webp?v=660fbc6d1e6d</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A6TA945088/7/full.webp?v=d30c7b193c32</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A6TA945088/8/full.webp?v=b4f820f992e2</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/new/XZGFF06A6TA945088/9/full.webp?v=4445fd7bb546</image>
       </images>
     </car>
     <car>
@@ -12033,6 +12028,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F5XXEEC5JL46577/10/full.webp?v=3c3364ae0fd7</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F5XXEEC5JL46577/11/full.webp?v=3e35c441d072</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F5XXEEC5JL46577/12/full.webp?v=9190dbaab137</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F5XXEEC5JL46577/13/full.webp?v=a100cbb94522</image>
       </images>
     </car>
     <car>
@@ -12065,6 +12061,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F6XXEEC6HA35934/10/full.webp?v=8bb11104e0f0</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F6XXEEC6HA35934/11/full.webp?v=30345173633e</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F6XXEEC6HA35934/12/full.webp?v=99de819d9d47</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z6F6XXEEC6HA35934/13/full.webp?v=4a94d5dd5337</image>
       </images>
     </car>
     <car>
@@ -12380,42 +12377,6 @@
       </images>
     </car>
     <car>
-      <unique_id>Z8NTANT32ES104096</unique_id>
-      <url>https://avtosalon2000.ru/cars/nissan-x-trail-20-4wd-cvt-144-hp-le-plus-grey-2019-used-183b38c7c8cb955f/</url>
-      <mark_id>Nissan</mark_id>
-      <folder_id>X-Trail</folder_id>
-      <year>2019</year>
-      <vin>Z8NTANT32ES104096</vin>
-      <price>2050000</price>
-      <sale_price>2050000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>серый</color>
-      <body_type>Внедорожник</body_type>
-      <run>117565</run>
-      <description>Автомобиль Nissan X-Trail, LE+, 2.0 4WD CVT (144 л.с.), 2019 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/0/full.webp?v=980341d949c0</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/1/full.webp?v=a51f9385b652</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/2/full.webp?v=9c6dcca83ea6</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/3/full.webp?v=7b1ccced5ff5</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/4/full.webp?v=801ed5197229</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/5/full.webp?v=e2538c98132a</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/6/full.webp?v=a96f9a2a72b7</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/7/full.webp?v=8cac2a59e416</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/8/full.webp?v=7c63f9149014</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/9/full.webp?v=9798db43c70f</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/10/full.webp?v=e715ca73e0c3</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/11/full.webp?v=4664e4eec79c</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/12/full.webp?v=e409384e4a46</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/13/full.webp?v=6cc48912ced8</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/14/full.webp?v=ad85b9e0076a</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/15/full.webp?v=aa692122f1aa</image>
-        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES104096/16/full.webp?v=a09aef361164</image>
-      </images>
-    </car>
-    <car>
       <unique_id>Z8NTANT32ES151864</unique_id>
       <url>https://avtosalon2000.ru/cars/nissan-x-trail-20-4wd-cvt-144-hp-se-plus-white-2021-used-22894a74a9b44639/</url>
       <mark_id>Nissan</mark_id>
@@ -12433,6 +12394,7 @@
       <description>Автомобиль Nissan X-Trail, SE+, 2.0 4WD CVT (144 л.с.), 2021 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES151864/0/full.webp?v=c9c44f330fe6</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z8NTANT32ES151864/1/full.webp?v=b1886aa6bafc</image>
       </images>
     </car>
     <car>
@@ -12778,6 +12740,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41BAGR357255/12/full.webp?v=21e7b7a6e236</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41BAGR357255/13/full.webp?v=390aa9af33a0</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41BAGR357255/14/full.webp?v=0866c29a0436</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94CB41BAGR357255/15/full.webp?v=93197105f94e</image>
       </images>
     </car>
     <car>
@@ -12882,6 +12845,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94G2813DMR273259/8/full.webp?v=23f06e685a66</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94G2813DMR273259/9/full.webp?v=6d33971668af</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94G2813DMR273259/10/full.webp?v=d436fcd6c0d6</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94G2813DMR273259/11/full.webp?v=8d5b68147357</image>
       </images>
     </car>
     <car>
@@ -12918,6 +12882,7 @@
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/14/full.webp?v=98c05e1c5ac4</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/15/full.webp?v=89c8fcb79b2d</image>
         <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/16/full.webp?v=84eaa2fb0974</image>
+        <image>https://img.upspace.ru/cars/avtosalon2000.ru/used/Z94K241BBJR012471/17/full.webp?v=c609c40eac02</image>
       </images>
     </car>
     <car>
